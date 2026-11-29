@@ -15872,5 +15872,43 @@
     "notes": null,
     "found_by": "ai",
     "first_seen": "2026-11-29"
+  },
+  {
+    "retailer": "Victoria's Secret",
+    "via": null,
+    "category": "Fashion",
+    "title": "Victoria's Secret Black Friday: 40% off everything",
+    "item": false,
+    "discount_pct": 40,
+    "original_price": null,
+    "sale_price": null,
+    "code": null,
+    "starts": null,
+    "ends": "2026-12-02",
+    "link": "https://www.victoriassecret.com/us/vs/black-friday",
+    "source": "https://www.victoriassecret.com/us/vs/black-friday",
+    "last_checked": "2026-11-29",
+    "notes": null,
+    "found_by": "ai",
+    "first_seen": "2026-11-29"
+  },
+  {
+    "retailer": "PINK",
+    "via": null,
+    "category": "Fashion",
+    "title": "PINK Black Friday: 40% off everything online and in store",
+    "item": false,
+    "discount_pct": 40,
+    "original_price": null,
+    "sale_price": null,
+    "code": null,
+    "starts": null,
+    "ends": "2026-12-02",
+    "link": "https://www.victoriassecret.com/us/pink/black-friday/shop-all",
+    "source": "https://www.victoriassecret.com/us/pink/black-friday/shop-all",
+    "last_checked": "2026-11-29",
+    "notes": null,
+    "found_by": "ai",
+    "first_seen": "2026-11-29"
   }
 ]
