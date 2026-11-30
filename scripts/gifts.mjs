@@ -66,16 +66,25 @@ for (const person of guide.people) {
   if (ONLY.length && !ONLY.includes(person.id)) { if (before) out.people.push(before); continue; }
   console.log(`\n== ${person.title}`);
   const gifts = [];
+  // Ideas whose page we can't open are dropped before checking.
+  const checkable = (g) => !UNCHECKABLE.some((d) => (cleanUrl(g.url) || "").includes(d));
   // 1. Nina's own links first, then gifts already in the guide (re-checked, free).
   const seedUrls = person.items.filter((x) => /^https?:\/\//.test(x)).map((u) => ({ url: u, seed: true }));
   addUnique(gifts, await confirmAll(seedUrls, person));
-  const kept = (before?.gifts || []).filter((g) => !gifts.some((x) => x.url === g.url) && !/\bused\b/i.test(g.name) && !UNCHECKABLE.some((d) => g.url.includes(d))).map((g) => ({ ...g, old: g }));
+  // Nina's link didn't open (store blocks our checker): find the same product at another store.
+  for (const seed of seedUrls) {
+    if (gifts.some((g) => g.seed) || before?.gifts?.some((g) => g.pick) || !canAsk) break;
+    const words = (new URL(seed.url).pathname.split("/").filter((p) => p.includes("-")).sort((a, b) => b.length - a.length)[0] || "").replace(/-/g, " ");
+    if (words.split(" ").length < 3) continue;
+    let found = [];
+    try { found = await findGiftIdeas(`Find this exact product on its brand's own US site or another US store (not ${new URL(seed.url).hostname.replace(/^www\./, "")}): "${words}". Search first. Return 1 to 3 product pages for it.`, { maxSearches: 3, maxTokens: 16000, fast: false }); } catch {}
+    addUnique(gifts, (await confirmAll(found.filter(checkable).map((g) => ({ ...g, seed: true })), person)).slice(0, 1));
+  }
+  const kept = (before?.gifts || []).filter((g) => !gifts.some((x) => x.url === g.url) && !/\bused\b/i.test(g.name) && !UNCHECKABLE.some((d) => g.url.includes(d))).map((g) => ({ ...g, old: g, seed: !!g.pick }));
   addUnique(gifts, await confirmAll(kept, person));
   // 2. Ask the gift finder for the rest.
   const ideas = person.items.filter((x) => !/^https?:\/\//.test(x));
   const blocked = new Set();
-  // Ideas whose page we can't open are dropped before checking.
-  const checkable = (g) => !UNCHECKABLE.some((d) => (cleanUrl(g.url) || "").includes(d));
   for (let round = 0; round < 3 && gifts.length < TARGET && canAsk; round++) {
     const need = TARGET - gifts.length;
     const have = gifts.map((g) => g.name).join("; ");
