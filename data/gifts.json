@@ -438,18 +438,6 @@
           "checked": "2026-11-30",
           "image": "/gifts/baker-le-creuset-heritage-3-piece-rectangular-baking-dis.webp",
           "image_kind": "plain"
-        },
-        {
-          "name": "Perfectly Tender Flatbread Mix Kit",
-          "brand": "King Arthur Baking Company",
-          "store": "King Arthur Baking Company",
-          "url": "https://shop.kingarthurbaking.com/items/perfectly-tender-flatbread-mix-kit",
-          "price": 7.95,
-          "original_price": null,
-          "why": "Yeast, flour and za'atar blend in one kit for quick flatbread.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-king-arthur-baking-company-perfectly-tender-flatbr.webp",
-          "image_kind": "plain"
         }
       ]
     },
@@ -588,16 +576,16 @@
           "image_kind": "cut"
         },
         {
-          "name": "AirPods Pro 3",
-          "brand": "Apple",
-          "store": "Apple",
-          "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
-          "price": 249,
+          "name": "Paz 28L Backpack",
+          "brand": "BAGSMART",
+          "store": "BAGSMART",
+          "url": "https://www.bagsmart.com/products/paz-backpack-28l?_psid=1cb1ff3f4",
+          "price": 67.99,
           "original_price": null,
-          "why": "Strong noise cancelling and an in-ear fit for long, noisy commutes.",
+          "why": "Roomy laptop backpack for a daily commute with lunch and a gym bag.",
           "checked": "2026-11-30",
-          "image": "/gifts/commuter-apple-airpods-pro-3.webp",
-          "image_kind": "plain"
+          "image": "/gifts/commuter-bagsmart-paz-28l-backpack.webp",
+          "image_kind": "cut"
         },
         {
           "name": "Peak Design Tech Pouch Small (Coyote X-Pac)",
