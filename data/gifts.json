@@ -340,6 +340,20 @@
           "pick": true
         },
         {
+          "name": "Missing Person Body Oil",
+          "brand": "Phlur",
+          "store": "Free People",
+          "url": "https://www.freepeople.com/shop/phlur-body-oil/",
+          "price": 45,
+          "original_price": null,
+          "why": "Phlur's cult skin-scent in a 4 oz body oil: soft, warm and close to the skin. Pick the Missing Person scent.",
+          "checked": "2026-11-30",
+          "hand": true,
+          "image": "/gifts/good-smells-phlur-missing-person-body-oil.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
           "name": "Paris Collection Reed Diffuser Duo",
           "brand": "Hotel Collection",
           "store": "Hotel Collection",
