@@ -21,6 +21,20 @@
           "pick": true
         },
         {
+          "name": "Shiatsu Foot Massager Premium (Remote)",
+          "brand": "RENPHO",
+          "store": "RENPHO",
+          "url": "https://renpho.com/products/shiatsu-foot-massager-premium-black-with-remote",
+          "price": 149.99,
+          "original_price": null,
+          "why": "Three heat levels, air compression and remote, with Black Friday savings on the brand site.",
+          "checked": "2026-11-30",
+          "want": "a well-reviewed shiatsu foot massager with heat (e.g. Cloud Massage, Renpho, Nekteck, Medisana, Homedics, Brookstone), from a store we can check",
+          "image": "/gifts/mom-relax-renpho-shiatsu-foot-massager-premium-remote.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
           "name": "Eclipse Washable Silk Mini Robe in Fizz",
           "brand": "Negative Underwear",
           "store": "Negative",
@@ -92,18 +106,6 @@
           "why": "Gentle weighted pressure helps her unwind after a busy day.",
           "checked": "2026-11-30",
           "image": "/gifts/mom-relax-nodpod-nodpod-mineralized-silk-gentle-pressure-sle.webp",
-          "image_kind": "plain"
-        },
-        {
-          "name": "Warming Joy Luxury Gift Set",
-          "brand": "Tea Forté",
-          "store": "Tea Forte",
-          "url": "https://teaforte.com/products/tea-gifts-warming-joy-luxury-gift-set-610995",
-          "price": 45,
-          "original_price": null,
-          "why": "A limited-edition tea set with a cup and tray for slow evening rituals.",
-          "checked": "2026-11-30",
-          "image": "/gifts/mom-relax-tea-fort-warming-joy-luxury-gift-set.webp",
           "image_kind": "plain"
         }
       ]
