@@ -64,6 +64,20 @@
       ]
     },
     {
+      "id": "sleep",
+      "title": "For the one who lives in bed",
+      "blurb": "Better sleep and slow mornings.",
+      "icon": "M3 18v-6h18v6M3 14h18M6 12V9h5v3",
+      "brief": "someone always lounging in bed, or who needs better sleep",
+      "items": [
+        "must: memory foam mattress topper (well reviewed, e.g. Tempur-Pedic, Tuft & Needle, ViscoSoft, Sleep Number, Lucid, Linenspa, Brooklinen)",
+        "a silk sleep mask or weighted eye mask",
+        "a sunrise alarm clock or sound machine (e.g. Hatch, Loftie)",
+        "a cooling or plush pillow",
+        "a breakfast-in-bed tray or bed reading pillow"
+      ]
+    },
+    {
       "id": "baker",
       "title": "For the friend who bakes",
       "blurb": "Tools that earn their counter space.",
