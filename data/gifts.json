@@ -216,9 +216,94 @@
     {
       "id": "beauty-lover",
       "title": "For the beauty lover",
-      "blurb": "Cult favorites in giftable sets.",
+      "blurb": "Allure Best of Beauty winners, in giftable sizes.",
       "icon": "M10 3h4v6h-4zM8 9h8v12H8z",
-      "gifts": []
+      "gifts": [
+        {
+          "name": "Tube Job Lash Augmenting Tubing Mascara in Auburn",
+          "brand": "Urban Decay",
+          "store": "Ulta",
+          "url": "https://www.ulta.com/p/tube-job-lash-augmenting-tubing-mascara-pimprod2055991?sku=2649984",
+          "price": 17.5,
+          "original_price": 25,
+          "why": "Allure 2026 Best Tubing Mascara, long-wearing lift with no-scrub removal and a warm auburn shade.",
+          "checked": "2026-11-30",
+          "want": "an Allure Best of Beauty 2026 winning mascara or eye makeup, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+          "image": "/gifts/beauty-lover-urban-decay-tube-job-lash-augmenting-tubing-mascar.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Vanilla Verve Vitamin C Body Oil (4.2 fl oz)",
+          "brand": "CYKLAR",
+          "store": "Cyklar",
+          "url": "https://cyklar.com/products/vanilla-verve-vitamin-c-body-oil",
+          "price": 38,
+          "original_price": null,
+          "why": "Allure 2026 Best Body Oil; silky, fast-absorbing, warm vanilla scent.",
+          "checked": "2026-11-30",
+          "want": "an Allure Best of Beauty 2026 winning body care (body wash, lotion or oil), sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+          "image": "/gifts/beauty-lover-cyklar-vanilla-verve-vitamin-c-body-oil-4-2-fl-oz.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Honey Glaze Collagen Therapy Lip Mask",
+          "brand": "Gisou",
+          "store": "Gisou EU",
+          "url": "https://gisou.com/products/honey-glaze-collagen-therapy-lip-mask",
+          "price": 26,
+          "original_price": null,
+          "why": "Allure 2026 Best Lip Balm for Night; a rich overnight mask with a honey scent.",
+          "checked": "2026-11-30",
+          "want": "an Allure Best of Beauty 2026 winning lip product (balm, gloss, oil or lipstick), sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+          "image": "/gifts/beauty-lover-gisou-honey-glaze-collagen-therapy-lip-mask.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "Advanced Pro-Collagen+ Peptide Cream (Full Size, 50ml)",
+          "brand": "Medik8",
+          "store": "Medik8",
+          "url": "https://us.medik8.com/products/advanced-peptide-cream",
+          "price": 69.3,
+          "original_price": 99,
+          "why": "Allure's Best Rich Facial Moisturizer; plush texture with peptides for firmness and smoothness.",
+          "checked": "2026-11-30",
+          "want": "an Allure Best of Beauty 2026 winning face moisturizer or serum, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+          "image": "/gifts/beauty-lover-medik8-advanced-pro-collagen-peptide-cream-full-si.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "COCOA BLANCO Perfume Mist",
+          "brand": "Ellis Brooklyn",
+          "store": "Ellis Brooklyn",
+          "url": "https://www.ellisbrooklyn.com/products/cocoa-blanco-perfume-mist",
+          "price": 26,
+          "original_price": null,
+          "why": "A sweet, wearable gourmand mist for someone who likes dessert-style scents.",
+          "checked": "2026-11-30",
+          "want": "an Allure Best of Beauty 2026 winning fragrance or body mist, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+          "image": "/gifts/beauty-lover-ellis-brooklyn-cocoa-blanco-perfume-mist.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "Talc-Free Powder Blush (Orgasm)",
+          "brand": "NARS",
+          "store": "Nars",
+          "url": "https://www.narscosmetics.com/USA/powder-blush/999NAC0000192.html",
+          "price": 36,
+          "original_price": null,
+          "why": "Allure's Best Powder Blush winner; long wear with a silky, blendable finish.",
+          "checked": "2026-11-30",
+          "want": "an Allure Best of Beauty 2026 winning blush, bronzer or highlighter, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+          "image": "/gifts/beauty-lover-nars-talc-free-powder-blush-orgasm.webp",
+          "image_kind": "plain",
+          "pick": true
+        }
+      ]
     },
     {
       "id": "good-smells",
