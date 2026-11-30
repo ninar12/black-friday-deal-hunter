@@ -1,0 +1,158 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
+
+const BUDGETS = [
+  { id: "any", label: "Any budget" },
+  { id: "u25", label: "Under $25" },
+  { id: "25-100", label: "$25–$100" },
+  { id: "100-250", label: "$100–$250" },
+  { id: "250", label: "$250+" },
+];
+const EXAMPLES = [
+  "my sister who's into pilates and matcha",
+  "a dad who grills every weekend",
+  "a coworker, something small",
+  "a teen who loves K-pop",
+  "a friend who just got a puppy",
+  "my boyfriend who's into vinyl and coffee",
+  "a grandma who gardens",
+  "a new mom who never sleeps",
+  "a friend who's always cold",
+  "someone who just moved into their first apartment",
+  "a nurse working night shifts",
+  "a brother who plays golf",
+];
+
+const money = (n) => (n == null ? "" : `$${Number(n).toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`);
+const fmtDay = (s) => (s ? new Date(`${s}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "");
+
+function Icon({ d }) {
+  return (<svg className="caticon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d={d} /></svg>);
+}
+
+const letters = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const sameName = (a, b) => { const x = letters(a), y = letters(b); return !!x && !!y && (x.includes(y) || y.includes(x)); };
+
+function Gift({ g }) {
+  const pct = g.original_price ? Math.round(((g.original_price - g.price) / g.original_price) * 100) : null;
+  return (
+    <article className="gift">
+      <a className="gift-pic stretch" href={g.url} target="_blank" rel="noopener noreferrer" aria-label={`${g.name} at ${g.store}`}>
+        <span className="gift-frame">{g.image ? <img src={g.image} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} /> : null}</span>
+        {pct ? <span className="gift-off">-{pct}%</span> : null}
+      </a>
+      <div className="gift-body">
+        <p className="gift-store">{g.brand && !sameName(g.brand, g.store) ? <>{g.brand} <span>at {g.store}</span></> : g.store}{g.pick ? <span className="gift-pick"> · ★ Nina’s pick</span> : null}</p>
+        <h3 className="gift-name">{g.name}</h3>
+        {g.why ? <p className="gift-why">{g.why}</p> : null}
+        <p className="gift-price"><b>{money(g.price)}</b>{g.original_price ? <s>{money(g.original_price)}</s> : null}</p>
+        <div className="card-foot">
+          <span className="go">Shop at {g.store} <span aria-hidden="true">→</span></span>
+          <span className="mini" title="We opened the product page and found this price on it.">Price checked {fmtDay(g.checked)}</span>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+export default function GiftsApp({ people = [], updated }) {
+  const [who, setWho] = useState("");
+  const [budget, setBudget] = useState("any");
+  const [state, setState] = useState({ status: "idle", gifts: [], asked: "", error: "" });
+  const [examples, setExamples] = useState(EXAMPLES.slice(0, 5));
+  const results = useRef(null);
+  useEffect(() => { setExamples([...EXAMPLES].sort(() => Math.random() - 0.5).slice(0, 5)); }, []);
+
+  async function find(text = who, b = budget) {
+    const q = text.trim();
+    if (q.length < 3 || state.status === "loading") return;
+    setWho(q);
+    setState({ status: "loading", gifts: [], asked: q, error: "" });
+    setTimeout(() => results.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+    try {
+      const r = await fetch("/api/gifts", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ who: q, budget: b }) });
+      const j = await r.json().catch(() => ({}));
+      setState({ status: "done", gifts: j.gifts || [], asked: q, error: j.error || "" });
+    } catch {
+      setState({ status: "done", gifts: [], asked: q, error: "The gift finder hit a snag. Try again in a minute." });
+    }
+  }
+
+  return (
+    <>
+    <nav className="topbar">
+      <div className="tb-left">
+        <Link href="/#deals">Deals</Link>
+        <Link href="/gifts" aria-current="page">Gifts</Link>
+      </div>
+      <Link href="/" className="wordmark" aria-label="Black Friday Hunter home"><svg className="logo" viewBox="0 0 32 32" aria-hidden="true"><g transform="rotate(-24 16 16)"><path d="M11 6h14.5a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H11L3.5 16z" fill="#14b8a6" stroke="#0f766e" strokeWidth="1.6" strokeLinejoin="round" /><circle cx="10" cy="16" r="1.9" fill="#fff" stroke="#0f766e" strokeWidth="1.2" /><path d="M19.5 20.2s-4.3-2.6-4.3-5.3a2.2 2.2 0 0 1 4.3-.7 2.2 2.2 0 0 1 4.3.7c0 2.7-4.3 5.3-4.3 5.3z" fill="#fff" /></g></svg><b className="wm-text">BLACKFRIDAY<span>hunter</span></b></Link>
+      <div className="tb-right">
+        <button type="button" onClick={() => document.getElementById("who")?.focus()}>Find a gift</button>
+        <Link href="/about">About</Link>
+      </div>
+    </nav>
+    <main className="wrap gifts-page">
+      <header className="hero">
+        <p className="eyebrow">Gift guide · Every price checked on the store’s own page</p>
+        <form className="search" onSubmit={(e) => { e.preventDefault(); find(); }}>
+          <label htmlFor="who" className="sr-only">Who are you shopping for?</label>
+          <input id="who" value={who} onChange={(e) => setWho(e.target.value)} placeholder="Who are you shopping for?" maxLength={160} autoComplete="off" />
+          {who ? <button type="button" className="clear" aria-label="Clear" onClick={() => setWho("")}>×</button> : null}
+        </form>
+        <div className="budgets" role="radiogroup" aria-label="Budget">
+          {BUDGETS.map((b) => (
+            <button key={b.id} type="button" role="radio" aria-checked={budget === b.id} className={`chip${budget === b.id ? " on" : ""}`} onClick={() => { setBudget(b.id); if (state.asked) find(state.asked, b.id); }}>{b.label}</button>
+          ))}
+        </div>
+        <div className="gift-go">
+          <button type="button" className="find" disabled={who.trim().length < 3 || state.status === "loading"} onClick={() => find()}>
+            {state.status === "loading" ? <span className="dots">Shopping around</span> : "Find gifts"}
+          </button>
+        </div>
+        <div className="pills">
+          {examples.map((x) => (<button key={x} type="button" className="pill" onClick={() => find(x)}>{x}</button>))}
+        </div>
+        {people.length ? (
+          <nav className="for-nav" aria-label="Gift guide sections">
+            {people.map((p) => (<a key={p.id} href={`#${p.id}`}><Icon d={p.icon} />{p.title.replace(/^For (the )?/, "")}</a>))}
+          </nav>
+        ) : null}
+      </header>
+
+      <section ref={results} className="gift-results" aria-live="polite">
+        {state.status === "loading" ? (
+          <p className="gift-status">Finding gifts for “{state.asked}” and checking each price on the store’s page. This takes about 20 seconds.</p>
+        ) : null}
+        {state.status === "done" ? (
+          <>
+            <div className="for-head">
+              <h2>Gifts for “{state.asked}”</h2>
+              <p>{state.gifts.length ? `${state.gifts.length} gifts, each with its product page and a checked price.` : state.error || "We couldn’t confirm a price on any product page for that one. Try describing them another way, or pick a different budget."}</p>
+            </div>
+            {state.gifts.length ? <div className="grid gift-grid">{state.gifts.map((g) => <Gift key={g.url} g={g} />)}</div> : null}
+          </>
+        ) : null}
+      </section>
+
+      {people.map((p) => (
+        <section key={p.id} id={p.id} className="for">
+          <div className="for-head">
+            <h2><Icon d={p.icon} />{p.title}</h2>
+            <p>{p.blurb}</p>
+            <button type="button" className="mini more" onClick={() => find(p.title.replace(/^For /, ""))}>More ideas like this</button>
+          </div>
+          <div className="grid gift-grid">{p.gifts.map((g) => <Gift key={g.url} g={g} />)}</div>
+        </section>
+      ))}
+      {!people.length ? <p className="gift-status">The gift guide is being put together. Try the gift finder above.</p> : null}
+
+      <footer className="foot">
+        <p>We only list a gift when its link opens the product’s own page and the price is printed there{updated ? ` (guide checked ${fmtDay(updated)})` : ""}. Prices change fast during sales, so confirm at checkout. Some links may be affiliate links.</p>
+        <Link href="/">Back to the deals</Link>
+      </footer>
+    </main>
+    </>
+  );
+}
