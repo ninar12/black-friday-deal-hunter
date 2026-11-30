@@ -15910,5 +15910,43 @@
     "notes": null,
     "found_by": "ai",
     "first_seen": "2026-11-29"
+  },
+  {
+    "original_price": null,
+    "sale_price": null,
+    "code": null,
+    "starts": null,
+    "last_checked": "2026-11-30",
+    "found_by": "hand",
+    "first_seen": "2026-11-30",
+    "item": false,
+    "category": "Fashion",
+    "retailer": "Online Ceramics",
+    "via": null,
+    "title": "Sale: up to 30% off select items, plus Mystery Tees and Fleece",
+    "discount_pct": 30,
+    "ends": null,
+    "link": "https://www.online-ceramics.com/",
+    "source": "https://www.online-ceramics.com/",
+    "notes": "Added by hand from the Online Ceramics site. End date not announced."
+  },
+  {
+    "original_price": null,
+    "sale_price": null,
+    "code": null,
+    "starts": null,
+    "last_checked": "2026-11-30",
+    "found_by": "hand",
+    "first_seen": "2026-11-30",
+    "item": false,
+    "category": "Fashion",
+    "retailer": "Praying",
+    "via": "ESSX NYC",
+    "title": "Praying at ESSX NYC Black Friday sale, up to 50% off",
+    "discount_pct": 50,
+    "ends": "2026-11-30",
+    "link": "https://essxnyc.com/collections/praying-1",
+    "source": "https://essxnyc.com/collections/praying-1",
+    "notes": "ESSX BFCM sale Nov 19 to Nov 30. Praying hoodies 20% off, some items half off; limited sizes."
   }
 ]
