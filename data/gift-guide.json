@@ -81,6 +81,9 @@
         "a plush spa robe or headband set",
         "a gua sha or ice roller",
         "a bath soak or bath oil set"
+      ],
+      "skip": [
+        "Ascend Gua Sha & Ice Roller Set"
       ]
     },
     {
