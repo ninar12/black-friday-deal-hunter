@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { useGiftLists, shareUrl, readShared } from "./giftLists";
 
 const BUDGETS = [
   { id: "any", label: "Any budget" },
@@ -35,7 +36,7 @@ function Icon({ d }) {
 const letters = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const sameName = (a, b) => { const x = letters(a), y = letters(b); return !!x && !!y && (x.includes(y) || y.includes(x)); };
 
-function Gift({ g }) {
+function Gift({ g, saved, onSave }) {
   const pct = g.original_price ? Math.round(((g.original_price - g.price) / g.original_price) * 100) : null;
   return (
     <article className="gift">
@@ -43,6 +44,11 @@ function Gift({ g }) {
         <span className="gift-frame">{g.image ? <img src={g.image} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} /> : null}</span>
         {pct ? <span className="gift-off">-{pct}%</span> : null}
       </a>
+      {onSave ? (
+        <button type="button" className={`heart gift-heart${saved ? " on" : ""}`} onClick={() => onSave(g)} aria-pressed={!!saved} title={saved ? "Remove from your gift list" : "Save to your gift list"}>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" /></svg>
+        </button>
+      ) : null}
       <div className="gift-body">
         <p className="gift-store">{g.brand && !sameName(g.brand, g.store) ? <>{g.brand} <span>at {g.store}</span></> : g.store}{g.pick ? <span className="gift-pick"> · ★ Nina’s pick</span> : null}</p>
         <h3 className="gift-name">{g.name}</h3>
@@ -92,12 +98,92 @@ function AddGift({ ownerKey, people }) {
   );
 }
 
+const sum = (gifts) => gifts.reduce((n, g) => n + (Number(g.price) || 0), 0);
+
+// "My gift lists": hearted gifts, one list per person, with a share link.
+function MyLists({ L, heart, onClose }) {
+  const [adding, setAdding] = useState(false);
+  const [name, setName] = useState("");
+  const [renaming, setRenaming] = useState(false);
+  const [note, setNote] = useState("");
+  const a = L.active;
+  if (!a) return null;
+  async function share() {
+    const url = shareUrl(a);
+    try {
+      if (navigator.share && /Mobi|Android|iPhone|iPad/.test(navigator.userAgent)) { await navigator.share({ title: `Gift list: ${a.name}`, url }); return; }
+      await navigator.clipboard.writeText(url);
+      setNote("Link copied. Anyone with it can see this list.");
+    } catch { window.prompt("Copy this link", url); }
+    setTimeout(() => setNote(""), 4000);
+  }
+  return (
+    <section id="my-list" className="my-list" aria-label="My gift lists">
+      <div className="ml-head">
+        <h2>My gift lists</h2>
+        <button type="button" className="mini" onClick={onClose}>Close</button>
+      </div>
+      <div className="ml-tabs" role="tablist">
+        {L.lists.map((l) => (
+          <button key={l.id} type="button" role="tab" aria-selected={l.id === a.id} className={`chip${l.id === a.id ? " on" : ""}`} onClick={() => { L.setActive(l.id); setRenaming(false); }}>{l.name} <span>{l.gifts.length}</span></button>
+        ))}
+        {adding ? (
+          <form className="ml-new" onSubmit={(e) => { e.preventDefault(); if (name.trim()) { L.add(name); setName(""); setAdding(false); } }}>
+            <input autoFocus placeholder="Who's it for? (Mom, Sam…)" value={name} maxLength={60} onChange={(e) => setName(e.target.value)} onBlur={() => { if (!name.trim()) setAdding(false); }} />
+            <button type="submit" className="mini">Add</button>
+          </form>
+        ) : <button type="button" className="chip ml-plus" onClick={() => setAdding(true)}>+ New list</button>}
+      </div>
+      <div className="ml-bar">
+        {renaming ? (
+          <form className="ml-new" onSubmit={(e) => { e.preventDefault(); L.rename(a.id, name); setRenaming(false); setName(""); }}>
+            <input autoFocus defaultValue={a.name} maxLength={60} onChange={(e) => setName(e.target.value)} />
+            <button type="submit" className="mini">Save</button>
+          </form>
+        ) : (
+          <p>{a.gifts.length ? <>{a.gifts.length} {a.gifts.length === 1 ? "gift" : "gifts"} · <b>{money(sum(a.gifts))}</b> total</> : <>Tap ♡ on any gift below to save it to “{a.name}”.</>}</p>
+        )}
+        <div className="ml-actions">
+          {a.gifts.length ? <button type="button" className="go" onClick={share}>Share list</button> : null}
+          {!renaming ? <button type="button" className="mini" onClick={() => { setName(a.name); setRenaming(true); }}>Rename</button> : null}
+          <button type="button" className="mini" onClick={() => { if (!a.gifts.length || window.confirm(`Delete “${a.name}”?`)) L.remove(a.id); }}>Delete</button>
+        </div>
+      </div>
+      {note ? <p className="ml-note">{note}</p> : null}
+      {a.gifts.length ? <div className="grid gift-grid">{a.gifts.map((g) => <Gift key={g.url} g={g} saved onSave={heart} />)}</div> : null}
+    </section>
+  );
+}
+
+// Someone else's list, opened from a share link.
+function SharedList({ list, onSave, onClose }) {
+  return (
+    <section className="my-list shared" aria-label="Shared gift list">
+      <div className="ml-head">
+        <h2>Gift list: {list.name}</h2>
+        <button type="button" className="mini" onClick={onClose}>Close</button>
+      </div>
+      <div className="ml-bar">
+        <p>{list.gifts.length} {list.gifts.length === 1 ? "gift" : "gifts"} · <b>{money(sum(list.gifts))}</b> total. Prices were checked when the list was made, so confirm at checkout.</p>
+        <div className="ml-actions"><button type="button" className="go" onClick={onSave}>Save to my lists</button></div>
+      </div>
+      <div className="grid gift-grid">{list.gifts.map((g) => <Gift key={g.url} g={g} />)}</div>
+    </section>
+  );
+}
+
 export default function GiftsApp({ people = [], updated }) {
   const [who, setWho] = useState("");
   const [budget, setBudget] = useState("any");
   const [state, setState] = useState({ status: "idle", gifts: [], asked: "", error: "" });
   const [examples, setExamples] = useState(EXAMPLES.slice(0, 5));
   const results = useRef(null);
+  const L = useGiftLists();
+  const [listOpen, setListOpen] = useState(false);
+  const [shared, setShared] = useState(null);
+  const heart = (g) => L.toggle(g);
+  const openList = () => { setListOpen(true); setTimeout(() => document.getElementById("my-list")?.scrollIntoView({ behavior: "smooth", block: "start" }), 50); };
+  const closeShared = () => { setShared(null); const u = new URL(window.location.href); u.searchParams.delete("list"); window.history.replaceState(null, "", u.pathname + u.search + u.hash); };
   const [ownerKey, setOwnerKey] = useState("");
   const [used, setUsed] = useState(false);
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
@@ -109,6 +195,8 @@ export default function GiftsApp({ people = [], updated }) {
     if (k) { store.set("bfh-owner-key", k); url.searchParams.delete("key"); window.history.replaceState(null, "", url.pathname + url.search + url.hash); }
     setOwnerKey(k || store.get("bfh-owner-key") || "");
     setUsed(store.get("bfh-gift-used") === "1");
+    const sl = url.searchParams.get("list");
+    if (sl) setShared(readShared(sl));
     // Bring back the visitor's saved gift guide.
     try { const saved = JSON.parse(store.get("bfh-gift-guide") || "null"); if (saved?.gifts?.length) setState({ status: "done", gifts: saved.gifts, asked: saved.asked, error: "" }); } catch {}
   }, []);
@@ -148,8 +236,9 @@ export default function GiftsApp({ people = [], updated }) {
       </div>
       <Link href="/" className="wordmark" aria-label="Black Friday Hunter home"><svg className="logo" viewBox="0 0 32 32" aria-hidden="true"><g transform="rotate(-24 16 16)"><path d="M11 6h14.5a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H11L3.5 16z" fill="#14b8a6" stroke="#0f766e" strokeWidth="1.6" strokeLinejoin="round" /><circle cx="10" cy="16" r="1.9" fill="#fff" stroke="#0f766e" strokeWidth="1.2" /><path d="M19.5 20.2s-4.3-2.6-4.3-5.3a2.2 2.2 0 0 1 4.3-.7 2.2 2.2 0 0 1 4.3.7c0 2.7-4.3 5.3-4.3 5.3z" fill="#fff" /></g></svg><b className="wm-text">BLACKFRIDAY<span>hunter</span></b></Link>
       <div className="tb-right">
-        <button type="button" onClick={() => document.getElementById("who")?.focus()}>Find a gift</button>
-        <Link href="/about">About</Link>
+        <button type="button" className="tb-wide" onClick={() => document.getElementById("who")?.focus()}>Find a gift</button>
+        <button type="button" onClick={() => (listOpen ? setListOpen(false) : openList())} aria-expanded={listOpen} className="tb-list">My list{L.count ? ` (${L.count})` : ""}</button>
+        <Link href="/about" className="tb-wide">About</Link>
       </div>
     </nav>
     <main className="wrap gifts-page">
@@ -181,6 +270,8 @@ export default function GiftsApp({ people = [], updated }) {
       </header>
 
       {ownerKey ? <AddGift ownerKey={ownerKey} people={people} /> : null}
+      {shared ? <SharedList list={shared} onClose={closeShared} onSave={() => { L.add(shared.name, shared.gifts); closeShared(); openList(); }} /> : null}
+      {listOpen ? <MyLists L={L} heart={heart} onClose={() => setListOpen(false)} /> : null}
 
       <section ref={results} className="gift-results" aria-live="polite">
         {state.status === "loading" ? (
@@ -192,7 +283,7 @@ export default function GiftsApp({ people = [], updated }) {
               <h2>Gifts for “{state.asked}”</h2>
               <p>{state.gifts.length ? `${state.gifts.length} gifts, each with its product page and a checked price.` : state.error || "We couldn’t confirm a price on any product page for that one. Try describing them another way, or pick a different budget."}</p>
             </div>
-            {state.gifts.length ? <div className="grid gift-grid">{state.gifts.map((g) => <Gift key={g.url} g={g} />)}</div> : null}
+            {state.gifts.length ? <div className="grid gift-grid">{state.gifts.map((g) => <Gift key={g.url} g={g} saved={L.isSaved(g.url)} onSave={heart} />)}</div> : null}
           </>
         ) : null}
       </section>
@@ -204,7 +295,7 @@ export default function GiftsApp({ people = [], updated }) {
             <p>{p.blurb}</p>
             {locked ? null : <button type="button" className="mini more" onClick={() => find(p.title.replace(/^For /, ""))}>More ideas like this</button>}
           </div>
-          <div className="grid gift-grid">{p.gifts.map((g) => <Gift key={g.url} g={g} />)}</div>
+          <div className="grid gift-grid">{p.gifts.map((g) => <Gift key={g.url} g={g} saved={L.isSaved(g.url)} onSave={heart} />)}</div>
         </section>
       ))}
       {!people.length ? <p className="gift-status">The gift guide is being put together. Try the gift finder above.</p> : null}
