@@ -53,7 +53,7 @@
       "brief": "a homebody who loves being cozy, reading and staying in",
       "items": [
         "https://frankiesbikinis.com/products/x-barefoot-dreams-sunrise-knit-tank-top-cotton-candy",
-        "must: wearable heated blanket",
+        "must: wearable heated blanket (a blanket you wear, with sleeves or a hood, that heats up; e.g. Brookstone, Beautyrest, Sunbeam, Bedsure, Serta, Shavel, Uncommon Goods, Kohl's)",
         "Barefoot Dreams CozyChic throw blanket",
         "UGG Tasman or Scuffette slippers",
         "Kindle Paperwhite",
@@ -76,6 +76,20 @@
         "a digital kitchen scale (e.g. OXO or Escali)",
         "a heavy rimmed baking sheet (e.g. Nordic Ware or Great Jones Holy Sheet)",
         "a KitchenAid stand mixer or mini mixer"
+      ]
+    },
+    {
+      "id": "host",
+      "title": "For the friend who loves to host",
+      "blurb": "Pretty things for the table and the bar cart.",
+      "icon": "M4 14h16M6 14l1 6h10l1-6M9 10c0-2 1-3 3-3s3 1 3 3M12 4v3",
+      "brief": "someone who loves hosting dinner parties and having friends over",
+      "items": [
+        "https://www.uncommongoods.com/product/tunisian-tiled-snack-tray",
+        "a beautiful cheese board or serving board set",
+        "a cocktail or mocktail kit",
+        "a set of nice wine or cocktail glasses",
+        "a table candle set or candle holders"
       ]
     },
     {
