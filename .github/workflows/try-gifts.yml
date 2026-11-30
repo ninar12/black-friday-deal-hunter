@@ -1,0 +1,23 @@
+name: Try gift finder
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/project-thread-52842j]
+    paths: [lib/gifts.mjs, scripts/try-gifts.mjs]
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/try-gifts.mjs "a dad who grills every weekend"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - run: node scripts/try-gifts.mjs "a teen who loves K-pop" "u25"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
