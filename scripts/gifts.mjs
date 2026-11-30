@@ -10,7 +10,7 @@
 //   DRY_RUN=1 ...                       print only
 import fs from "node:fs";
 import path from "node:path";
-import { cleanUrl, confirmGift, findGiftIdeas, giftUsage, pool } from "../lib/gifts.mjs";
+import { cleanUrl, confirmGift, findGiftIdeas, giftUsage, pool, UNCHECKABLE } from "../lib/gifts.mjs";
 import { bestCutout } from "../lib/cutout.mjs";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
@@ -23,7 +23,8 @@ const TARGET = guide.target || 6;
 const MAX = TARGET + 2;
 const ONLY = (process.env.ONLY || "").split(",").map((s) => s.trim()).filter(Boolean);
 const DRY = !!process.env.DRY_RUN;
-const canAsk = !!process.env.ANTHROPIC_API_KEY;
+// Scheduled runs only re-check (free); the AI is asked when someone runs it by hand.
+const canAsk = !!process.env.ANTHROPIC_API_KEY && process.env.ASK !== "0";
 const today = new Date().toISOString().slice(0, 10);
 const year = new Date().getFullYear();
 
@@ -73,7 +74,9 @@ for (const person of guide.people) {
   // 2. Ask the gift finder for the rest.
   const ideas = person.items.filter((x) => !/^https?:\/\//.test(x));
   const blocked = new Set();
-  for (let round = 0; round < 2 && gifts.length < TARGET && canAsk; round++) {
+  // Ideas whose page we can't open are dropped before checking.
+  const checkable = (g) => !UNCHECKABLE.some((d) => (cleanUrl(g.url) || "").includes(d));
+  for (let round = 0; round < 3 && gifts.length < TARGET && canAsk; round++) {
     const need = TARGET - gifts.length;
     const have = gifts.map((g) => g.name).join("; ");
     const avoid = [...blocked].join(", ");
@@ -85,7 +88,7 @@ Search first. Return ${need + 3} to ${need + 5} gifts.`;
     let found = [];
     try { found = await findGiftIdeas(prompt, { maxSearches: 5, maxTokens: 8000, fast: false }); } catch (e) { console.log("gift finder failed:", e.message); break; }
     console.log(`finder round ${round + 1}: ${found.length} ideas`);
-    const fresh = found.filter((g) => !gifts.some((x) => nameKey(x.name) === nameKey(g.name) || x.url === cleanUrl(g.url)));
+    const fresh = found.filter(checkable).filter((g) => !gifts.some((x) => nameKey(x.name) === nameKey(g.name) || x.url === cleanUrl(g.url)));
     const n0 = skips.length;
     addUnique(gifts, await confirmAll(fresh, person));
     for (const s of skips.slice(n0)) if (/blocked|timeout/.test(s.why)) try { blocked.add(new URL(s.url).hostname.replace(/^www\./, "")); } catch {}

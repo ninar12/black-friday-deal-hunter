@@ -32,6 +32,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ONLY: ${{ github.event.inputs.only }}
+          ASK: ${{ github.event_name == 'schedule' && '0' || '1' }}
       - name: Commit gift guide
         run: |
           git config user.name "deal-hunter-bot"
