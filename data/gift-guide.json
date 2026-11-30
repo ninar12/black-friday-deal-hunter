@@ -52,6 +52,37 @@
       ]
     },
     {
+      "id": "working-woman",
+      "title": "For the working woman",
+      "blurb": "Polished, practical and a little treat for the 9 to 5.",
+      "icon": "M4 8h16v11H4zM9 8V5h6v3",
+      "brief": "a stylish working woman who wants nice things for her commute, desk and work-from-home days",
+      "items": [
+        "https://us.poppyandpeonies.com/products/avenue-tote-bundle-espresso-suede",
+        "must: Incipio portable lap desk with cushion base, oak (or the same lap desk from a store we can check)",
+        "must: a Quince gift card, from quince.com",
+        "https://rstyle.me/+Z68Qr5oa39pM5nB-HWlImg",
+        "https://go.shopmy.us/p-101994651",
+        "https://shop.minimaldesksetups.com/products/flow-timer"
+      ]
+    },
+    {
+      "id": "home-spa",
+      "title": "For the home spa lover",
+      "blurb": "Facials, glow and quiet time without leaving the house.",
+      "icon": "M12 3c3 4 5 7 5 10a5 5 0 01-10 0c0-3 2-6 5-10z",
+      "brief": "someone who wants a spa day at home: face tools, LED masks, bath and body rituals",
+      "items": [
+        "https://www.quince.com/beauty-&-wellness/theraface-depuffing-wand-by-therabody",
+        "https://www.quince.com/beauty-&-wellness/theraface-mask-glo-by-therabody",
+        "https://www.amazon.com/dp/B0C8PR4W22",
+        "https://www.amazon.com/dp/B08C72V1LB",
+        "a plush spa robe or headband set",
+        "a gua sha or ice roller",
+        "a bath soak or bath oil set"
+      ]
+    },
+    {
       "id": "good-smells",
       "title": "For the one who loves good smells",
       "blurb": "A home that smells like a nice hotel.",
