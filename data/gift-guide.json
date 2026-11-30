@@ -37,14 +37,17 @@
     {
       "id": "beauty-lover",
       "title": "For the beauty lover",
-      "blurb": "Cult favorites in giftable sets.",
+      "blurb": "Allure Best of Beauty winners, in giftable sizes.",
       "icon": "M10 3h4v6h-4zM8 9h8v12H8z",
-      "brief": "someone who loves skincare, makeup and fragrance",
+      "brief": "someone who loves skincare, makeup and fragrance; only pick products that won Allure's 2026 Best of Beauty awards",
       "items": [
-        "Laneige Lip Sleeping Mask or a lip set",
-        "a Sol de Janeiro fragrance mist gift set",
-        "a Rare Beauty Soft Pinch liquid blush",
-        "a heatless curling or hair tool set"
+        "must: an Allure Best of Beauty 2026 winning lip product (balm, gloss, oil or lipstick), sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning face moisturizer or serum, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning fragrance or body mist, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning hair care or hair tool, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning blush, bronzer or highlighter, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning mascara or eye makeup, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning body care (body wash, lotion or oil), sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)"
       ]
     },
     {
