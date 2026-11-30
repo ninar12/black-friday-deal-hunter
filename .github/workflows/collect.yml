@@ -8,6 +8,10 @@ on:
         description: "Only hunt these brands (comma separated). Leave empty for the full daily hunt."
         required: false
         default: ""
+      item_limit:
+        description: "Most single items to look up product pages for in this run."
+        required: false
+        default: "120"
 permissions:
   contents: write
 concurrency:
@@ -28,6 +32,12 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ONLY_BRANDS: ${{ github.event.inputs.brands }}
+      - name: Single items - find each product page and check the price on it
+        run: node scripts/items.mjs
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ITEM_LIMIT: ${{ github.event.inputs.item_limit || '120' }}
       - name: Check shop links and brand websites
         run: node scripts/sites.mjs
         continue-on-error: true

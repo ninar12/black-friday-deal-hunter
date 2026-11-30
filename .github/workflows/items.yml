@@ -1,0 +1,43 @@
+name: Single item links
+# Finds each single item's own product page and checks the price on it; items
+# without both are taken off the site. The daily hunt does the same; this runs it on demand.
+# Cost: about $0.10 per 8 items looked up (Claude + web search). Free for items that already have a good link.
+on:
+  workflow_dispatch:
+    inputs:
+      item_limit:
+        description: "Most single items to look up with Claude in this run."
+        required: false
+        default: "250"
+permissions:
+  contents: write
+concurrency:
+  group: deal-hunt
+  cancel-in-progress: false
+jobs:
+  items:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/items.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ITEM_LIMIT: ${{ github.event.inputs.item_limit }}
+      - name: Commit
+        run: |
+          git config user.name "deal-hunter-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && exit 0
+          git commit -m "Single item links $(date -u +%F)"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
