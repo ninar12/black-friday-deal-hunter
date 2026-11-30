@@ -90,18 +90,6 @@
           "checked": "2026-11-30",
           "image": "/gifts/mom-relax-tea-fort-warming-joy-luxury-gift-set.webp",
           "image_kind": "plain"
-        },
-        {
-          "name": "Layla Weighted Blanket",
-          "brand": "Layla",
-          "store": "Layla Sleep",
-          "url": "https://laylasleep.com/product/weighted-blanket/",
-          "price": 122,
-          "original_price": 244,
-          "why": "A weighted blanket that helps her settle and sleep after busy days.",
-          "checked": "2026-11-30",
-          "image": "/gifts/mom-relax-layla-layla-weighted-blanket.webp",
-          "image_kind": "photo"
         }
       ]
     },
@@ -422,30 +410,6 @@
           "checked": "2026-11-30",
           "image": "/gifts/baker-le-creuset-classic-pie-dish-flame.webp",
           "image_kind": "plain"
-        },
-        {
-          "name": "Baker's Bundle: Danish Dough Whisk, Bread Scoring Lame, Dough Cutter",
-          "brand": "Robyn on the Farm",
-          "store": "Robyn on the Farm",
-          "url": "https://robynonthefarm.com/products/bakers-set-danish-dough-whisk-bread-lame-dough-cutter-bench-scrape",
-          "price": 24.95,
-          "original_price": null,
-          "why": "A simple three-piece kit for everyday loaves, with a measured bench scraper.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-robyn-on-the-farm-baker-s-bundle-danish-dough-whis.webp",
-          "image_kind": "photo"
-        },
-        {
-          "name": "Bread Proofing Baskets Set (9-inch Round and 10-inch Oval)",
-          "brand": "Benicci",
-          "store": "Benicci",
-          "url": "https://benicci.com/products/complete-bread-proofing-baskets-set-premium-quality-kit-for-sourdough-bread-making-includes-9-10-banneton-basket-w-all-needed-bread-baking-supplies-perfect-tools-for-baking-enthusiasts",
-          "price": 49,
-          "original_price": null,
-          "why": "Round and oval rattan baskets suit both boules and batards for shaping.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-benicci-bread-proofing-baskets-set-9-inch-round-an.webp",
-          "image_kind": "photo"
         }
       ]
     },
@@ -513,6 +477,18 @@
           "why": "A whodunit puzzle with a maze and logic grids for a horror mystery fan.",
           "checked": "2026-11-30",
           "image": "/gifts/horror-fan-murdle-murdle-mystery-jigsaw-puzzle.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Frights to Tell at Night Scary Story Collection",
+          "brand": "Gibbs Smith",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/frights-to-tell-at-night-scary-story-collection",
+          "price": 25,
+          "original_price": null,
+          "why": "Glow-in-the-dark hardcover of illustrated folklore horror tales for a bookshelf collector.",
+          "checked": "2026-11-30",
+          "image": "/gifts/horror-fan-gibbs-smith-frights-to-tell-at-night-scary-story-c.webp",
           "image_kind": "cut"
         }
       ]
