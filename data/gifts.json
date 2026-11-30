@@ -100,6 +100,19 @@
       "icon": "M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12",
       "gifts": [
         {
+          "name": "Nike x Hyperice Nike Air Zoom Hyperslide - Orewood Brown (M 8 / W 9)",
+          "brand": "Hyperice",
+          "store": "Hyperice",
+          "url": "https://hyperice.com/products/hyperslide-orewood",
+          "price": 249,
+          "original_price": null,
+          "why": "Exact M8/W9 size in Orewood, sold direct by Hyperice with pods included.",
+          "checked": "2026-11-30",
+          "image": "/gifts/dad-workout-hyperice-nike-x-hyperice-nike-air-zoom-hyperslide-.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
           "name": "Theragun Mini 3rd Gen (Black)",
           "brand": "Therabody",
           "store": "Therabody",
@@ -486,7 +499,7 @@
           "url": "https://www.uncommongoods.com/product/frights-to-tell-at-night-scary-story-collection",
           "price": 25,
           "original_price": null,
-          "why": "Glow-in-the-dark hardcover of illustrated folklore horror tales for a bookshelf collector.",
+          "why": "Glow-in-the-dark illustrated scary stories with a fright-level scale for a horror reader.",
           "checked": "2026-11-30",
           "image": "/gifts/horror-fan-gibbs-smith-frights-to-tell-at-night-scary-story-c.webp",
           "image_kind": "cut"
