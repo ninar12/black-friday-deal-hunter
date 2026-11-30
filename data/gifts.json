@@ -361,6 +361,20 @@
       "icon": "M12 3c3 4 5 7 5 10a5 5 0 01-10 0c0-3 2-6 5-10z",
       "gifts": [
         {
+          "name": "TheraFace Mask Glo LED light mask",
+          "brand": "Therabody",
+          "store": "Therabody",
+          "url": "https://www.therabody.com/products/theraface-mask-glo-led-light-mask",
+          "price": 279.99,
+          "original_price": 379.99,
+          "why": "Buying direct from the maker, with a 30-day return window and 1-year warranty.",
+          "checked": "2026-11-30",
+          "want": "TheraFace Mask Glo by Therabody, from therabody.com",
+          "image": "/gifts/home-spa-therabody-theraface-mask-glo-led-light-mask.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
           "name": "TheraFace Depuffing Wand, White",
           "brand": "Therabody",
           "store": "Therabody",
@@ -719,6 +733,19 @@
           "pick": true
         },
         {
+          "name": "Sur La Table Pastry Blender and Cutter",
+          "brand": "Sur La Table",
+          "store": "Sur La Table",
+          "url": "https://www.surlatable.com/product/sur-la-table-pastry-blender-and-cutter/7210669",
+          "price": 21.95,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-sur-la-table-sur-la-table-pastry-blender-and-cutte.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
           "name": "Kale & Herb Razor",
           "brand": null,
           "store": "Uncommon Goods",
@@ -728,6 +755,34 @@
           "why": null,
           "checked": "2026-11-30",
           "image": "/gifts/baker-kale-herb-razor.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "Sur La Table Stainless Steel Bench Scraper",
+          "brand": "Sur La Table",
+          "store": "Sur La Table",
+          "url": "https://www.surlatable.com/product/sur-la-table-stainless-steel-bench-scraper/289637",
+          "price": 12.86,
+          "original_price": 12.95,
+          "why": "Sturdy 6 by 4 inch blade, well reviewed, and a good everyday dough tool.",
+          "checked": "2026-11-30",
+          "want": "a stainless steel bench scraper (e.g. OXO Good Grips or Sur La Table)",
+          "image": "/gifts/baker-sur-la-table-sur-la-table-stainless-steel-bench-sc.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "FRP-1 Maple French Rolling Pin, 20.5 in",
+          "brand": "J.K. Adams",
+          "store": "Kitchen & Company",
+          "url": "https://kitchenandcompany.com/products/j-k-adams-20-5-french-rolling-pin",
+          "price": 19.99,
+          "original_price": null,
+          "why": "The classic French dowel from a Vermont maker, favored by bakers for generations.",
+          "checked": "2026-11-30",
+          "want": "a wooden French rolling pin (e.g. J.K. Adams or Sur La Table)",
+          "image": "/gifts/baker-j-k-adams-frp-1-maple-french-rolling-pin-20-5-in.webp",
           "image_kind": "plain",
           "pick": true
         },
@@ -765,30 +820,6 @@
           "why": "A proven loaf setup: double Dutch oven, scrub brush and heat-safe potholders.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-lodge-bread-baking-set.webp",
-          "image_kind": "plain"
-        },
-        {
-          "name": "10.35 Inch Enameled Cast Iron Bread Oven, Oyster",
-          "brand": "Lodge",
-          "store": "Lodge Cast Iron",
-          "url": "https://www.lodgecastiron.com/products/enameled-cast-iron-bread-oven",
-          "price": 79.9,
-          "original_price": 99.95,
-          "why": "A round enameled oven that holds steam for a crisp, bakery-style crust.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-lodge-10-35-inch-enameled-cast-iron-bread-oven-oys.webp",
-          "image_kind": "plain"
-        },
-        {
-          "name": "Heritage 3-Piece Rectangular Baking Dish Set",
-          "brand": "Le Creuset",
-          "store": "Lecreusetusa",
-          "url": "https://lecreusetusa.com/product/heritage-3-piece-rectangular-baking-dish-set-le-creuset-st0098/",
-          "price": 62.1,
-          "original_price": 207,
-          "why": "Stoneware set for pies, cakes and roasts, with a nonstick glaze.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-le-creuset-heritage-3-piece-rectangular-baking-dis.webp",
           "image_kind": "plain"
         }
       ]
