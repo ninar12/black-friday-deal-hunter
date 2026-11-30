@@ -53,6 +53,7 @@
       "brief": "someone who loves candles, home fragrance and perfume",
       "items": [
         "must: Pura Home Plus smart home fragrance diffuser, from pura.com",
+        "must: Hotel Collection Cabana scent (the diffuser oil or a Cabana candle/diffuser set), from hotelcollection.com",
         "a luxury candle (e.g. Boy Smells, Diptyque, Otherland, Homesick)",
         "a reed diffuser or room spray",
         "a perfume discovery or sampler set"
@@ -142,6 +143,20 @@
         "Apple AirPods Pro 2 or 3",
         "a MagSafe power bank (e.g. Anker)",
         "noise cancelling over-ear headphones (e.g. Sony WH-1000XM5 or Bose QuietComfort)"
+      ]
+    },
+    {
+      "id": "prepared",
+      "title": "For the one who's never prepared",
+      "blurb": "The kit they'll be glad they had.",
+      "icon": "M4 8h16v12H4zM9 8V5h6v3M12 11v6M9 14h6",
+      "brief": "someone who is never prepared for emergencies, power outages, flat tires or bad weather",
+      "items": [
+        "must: an emergency preparedness kit from the American Red Cross store (redcross.org/store)",
+        "a hand-crank emergency radio with phone charger (e.g. Red Cross, Midland, Eton)",
+        "a car emergency kit or portable jump starter",
+        "a compact first aid kit",
+        "a rechargeable lantern or power bank for outages"
       ]
     }
   ]
