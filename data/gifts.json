@@ -1,0 +1,203 @@
+{
+  "updated": "2026-11-30",
+  "people": [
+    {
+      "id": "mom-relax",
+      "title": "For the mom who needs to relax",
+      "blurb": "Soft, slow and a little indulgent.",
+      "icon": "M4 18c3-6 13-6 16 0M8 10a4 4 0 008 0 4 4 0 00-8 0",
+      "gifts": [
+        {
+          "name": "CozyChic Lite Ribbed Robe",
+          "brand": "Barefoot Dreams",
+          "store": "Shopcharlottesweb",
+          "url": "https://shopcharlottesweb.com/products/ccl-heathered-ribbed-robe",
+          "price": 124,
+          "original_price": null,
+          "why": "Plush, machine-washable robe for slow weekend mornings and easy evenings in.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-barefoot-dreams-cozychic-lite-ribbed-robe.webp",
+          "image_kind": "cut"
+        }
+      ]
+    },
+    {
+      "id": "dad-workout",
+      "title": "For the dad who works out",
+      "blurb": "Recovery gear he'll actually use.",
+      "icon": "M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12",
+      "gifts": []
+    },
+    {
+      "id": "beauty-lover",
+      "title": "For the beauty lover",
+      "blurb": "Cult favorites in giftable sets.",
+      "icon": "M10 3h4v6h-4zM8 9h8v12H8z",
+      "gifts": [
+        {
+          "name": "Midnight Minis Hydrating Lip Sleeping Mask Treatment 5 pc. Gift Set",
+          "brand": "LANEIGE",
+          "store": "Laneige",
+          "url": "https://us.laneige.com/products/midnight-minis",
+          "price": 23,
+          "original_price": null,
+          "why": "A lip mask sampler with overnight hydration for a skincare and lip-care lover.",
+          "checked": "2026-11-30",
+          "image": "/gifts/beauty-lover-laneige-midnight-minis-hydrating-lip-sleeping-mask.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Soft Pinch Liquid Blush (Happy)",
+          "brand": "Rare Beauty",
+          "store": "Ulta",
+          "url": "https://www.ulta.com/p/soft-pinch-liquid-blush-pimprod2055883?sku=2647881",
+          "price": 23.75,
+          "original_price": 25,
+          "why": "A buildable, long-wearing cheek color that layers over foundation or bare skin.",
+          "checked": "2026-11-30",
+          "image": "/gifts/beauty-lover-rare-beauty-soft-pinch-liquid-blush-happy.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Chocolate XL Satin Heatless Curling Set",
+          "brand": "Kitsch",
+          "store": "Mykitsch",
+          "url": "https://www.mykitsch.com/products/xl-satin-heatless-curling-set-chocolate",
+          "price": 20,
+          "original_price": null,
+          "why": "Overnight curls with no heat damage, a gentle gift for daily styling.",
+          "checked": "2026-11-30",
+          "image": "/gifts/beauty-lover-kitsch-chocolate-xl-satin-heatless-curling-set.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Cheirosa All the Way Mini Perfume Mist Gift Set",
+          "brand": "Sol de Janeiro",
+          "store": "Ulta",
+          "url": "https://www.ulta.com/p/cheirosa-all-way-mini-perfume-mist-gift-set-pimprod2061914?sku=2661471",
+          "price": 34.3,
+          "original_price": null,
+          "why": "Six travel-size mists in one limited set for a fragrance collector.",
+          "checked": "2026-11-30",
+          "image": "/gifts/beauty-lover-sol-de-janeiro-cheirosa-all-the-way-mini-perfume-m.webp",
+          "image_kind": "cut"
+        }
+      ]
+    },
+    {
+      "id": "homebody",
+      "title": "For the cozy homebody",
+      "blurb": "Blankets, slippers and long nights in.",
+      "icon": "M4 11l8-7 8 7v9H4zM10 20v-5h4v5",
+      "gifts": [
+        {
+          "name": "Barefoot Dreams CozyChic Throw, 54\" x 72\"",
+          "brand": "Barefoot Dreams",
+          "store": "Zappos",
+          "url": "https://www.zappos.com/p/barefoot-dreams-cozychic-throw/product/9487594",
+          "price": 158,
+          "original_price": null,
+          "why": "Oversized, machine washable throw for long afternoons on the couch with a book.",
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-barefoot-dreams-barefoot-dreams-cozychic-throw-54-.webp",
+          "image_kind": "cut"
+        }
+      ]
+    },
+    {
+      "id": "baker",
+      "title": "For the friend who bakes",
+      "blurb": "Tools that earn their counter space.",
+      "icon": "M5 14a7 4 0 0014 0zM5 14V11h14v3M9 8c0-2 2-2 2-4M13 8c0-2 2-2 2-4",
+      "gifts": [
+        {
+          "name": "Bread Baking Set",
+          "brand": "Lodge",
+          "store": "Lodgecastiron",
+          "url": "https://www.lodgecastiron.com/products/bread-baking-set",
+          "price": 79.95,
+          "original_price": 99.95,
+          "why": "A proven loaf setup: double Dutch oven, scrub brush and heat-safe potholders.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-lodge-bread-baking-set.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "10.35 Inch Enameled Cast Iron Bread Oven, Oyster",
+          "brand": "Lodge",
+          "store": "Lodgecastiron",
+          "url": "https://www.lodgecastiron.com/products/enameled-cast-iron-bread-oven",
+          "price": 79.9,
+          "original_price": 99.95,
+          "why": "A round enameled oven that holds steam for a crisp, bakery-style crust.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-lodge-10-35-inch-enameled-cast-iron-bread-oven-oys.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Classic Pie Dish, Flame",
+          "brand": "Le Creuset",
+          "store": "Lecreuset",
+          "url": "https://www.lecreuset.com/classic-pie-dish-flame-9-in/71109022090005.html",
+          "price": 60,
+          "original_price": null,
+          "why": "Stoneware heats evenly for flaky crusts and doubles as a serving dish.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-le-creuset-classic-pie-dish-flame.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Baker's Bundle: Danish Dough Whisk, Bread Scoring Lame, Dough Cutter",
+          "brand": "Robyn on the Farm",
+          "store": "Robynonthefarm",
+          "url": "https://robynonthefarm.com/products/bakers-set-danish-dough-whisk-bread-lame-dough-cutter-bench-scrape",
+          "price": 24.95,
+          "original_price": null,
+          "why": "A simple three-piece kit for everyday loaves, with a measured bench scraper.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-robyn-on-the-farm-baker-s-bundle-danish-dough-whis.webp",
+          "image_kind": "photo"
+        },
+        {
+          "name": "Bread Proofing Baskets Set (9-inch Round and 10-inch Oval)",
+          "brand": "Benicci",
+          "store": "Benicci",
+          "url": "https://benicci.com/products/complete-bread-proofing-baskets-set-premium-quality-kit-for-sourdough-bread-making-includes-9-10-banneton-basket-w-all-needed-bread-baking-supplies-perfect-tools-for-baking-enthusiasts",
+          "price": 49,
+          "original_price": null,
+          "why": "Round and oval rattan baskets suit both boules and batards for shaping.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-benicci-bread-proofing-baskets-set-9-inch-round-an.webp",
+          "image_kind": "photo"
+        }
+      ]
+    },
+    {
+      "id": "horror-fan",
+      "title": "For the horror fan",
+      "blurb": "For the friend who rewatches Halloween in December.",
+      "icon": "M12 3a7 7 0 00-7 7v11l2-2 2 2 3-2 3 2 2-2 2 2V10a7 7 0 00-7-7zM9 10h.01M15 10h.01",
+      "gifts": [
+        {
+          "name": "It (Special Edition): A Novel (used, like new hardcover)",
+          "brand": "Scribner",
+          "store": "Abebooks",
+          "url": "https://www.abebooks.com/Special-Edition-Novel-King-Stephen-Scribner/32491244161/bd",
+          "price": 55,
+          "original_price": null,
+          "why": "Stephen King's 40th anniversary hardcover of It, with new cover art and stained edges.",
+          "checked": "2026-11-30",
+          "image": "/gifts/horror-fan-scribner-it-special-edition-a-novel-used-like-new-.webp",
+          "image_kind": "cut"
+        }
+      ]
+    },
+    {
+      "id": "commuter",
+      "title": "For the commuter who's always plugged in",
+      "blurb": "Small tech that makes the trip better.",
+      "icon": "M4 5h16v11H4zM2 19h20",
+      "gifts": []
+    }
+  ]
+}
