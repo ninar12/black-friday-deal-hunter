@@ -15791,5 +15791,24 @@
     "notes": null,
     "found_by": "ai",
     "first_seen": "2026-11-30"
+  },
+  {
+    "original_price": null,
+    "sale_price": null,
+    "code": null,
+    "starts": null,
+    "last_checked": "2026-11-30",
+    "found_by": "hand",
+    "first_seen": "2026-11-30",
+    "item": false,
+    "category": "Fashion",
+    "retailer": "Buttercup",
+    "via": null,
+    "title": "Buttercup sale: up to 30% off bras, undies and loungewear",
+    "discount_pct": 30,
+    "ends": null,
+    "link": "https://ciaobuttercup.com/collections/all",
+    "source": "https://ciaobuttercup.com/collections/all",
+    "notes": "Most styles marked \"Save up to 30%\", no code needed (discount shows at checkout). End date not announced. E.g. Base Top $44.80 (was $64)."
   }
 ]
