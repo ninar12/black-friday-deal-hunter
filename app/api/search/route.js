@@ -6,6 +6,8 @@ import path from "node:path";
 import hidden from "@/data/hidden.json";
 import { makeIsHidden } from "@/lib/hidden.mjs";
 import { verifyDeals } from "@/lib/verify.mjs";
+import { isItemDeal, itemReady } from "@/lib/shop";
+import { confirmFromOwnLinks, pool } from "@/lib/items.mjs";
 
 const isHidden = makeIsHidden(hidden);
 
@@ -49,7 +51,9 @@ async function runSearch(q, exclude = []) {
   const norm = getNormalizer();
   // Open each source page and make sure item prices are really printed there (made-up ones are dropped).
   const checked = await verifyDeals(out.filter((d) => !isHidden(d)), { timeoutMs: 5000 });
-  return dedupeItems(checked.map(norm)).filter((d) => !isHidden(d));
+  // Single items only show with their own product page and the price checked on it.
+  const items = await pool(checked, 12, (d) => (!isItemDeal(d) || itemReady(d) ? d : confirmFromOwnLinks(d, { timeoutMs: 5000 })));
+  return dedupeItems(items.filter(Boolean).map(norm)).filter((d) => !isHidden(d));
 }
 const cache = new Map();
 const TTL = 12 * 60 * 60 * 1000;
