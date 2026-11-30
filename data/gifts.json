@@ -273,6 +273,19 @@
       "icon": "M4 11l8-7 8 7v9H4zM10 20v-5h4v5",
       "gifts": [
         {
+          "name": "x Barefoot Dreams Sunrise Knit Tank Top - Cotton Candy",
+          "brand": "Frankies Bikinis",
+          "store": "Frankies Bikinis",
+          "url": "https://frankiesbikinis.com/products/x-barefoot-dreams-sunrise-knit-tank-top-cotton-candy",
+          "price": 66.5,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-frankies-bikinis-x-barefoot-dreams-sunrise-knit-ta.webp",
+          "image_kind": "photo",
+          "pick": true
+        },
+        {
           "name": "Personalized Book Nook Reading Valet",
           "brand": "Uncommon Goods",
           "store": "Uncommon Goods",
@@ -340,6 +353,32 @@
       "blurb": "Tools that earn their counter space.",
       "icon": "M5 14a7 4 0 0014 0zM5 14V11h14v3M9 8c0-2 2-2 2-4M13 8c0-2 2-2 2-4",
       "gifts": [
+        {
+          "name": "Recipes By Mail Subscription",
+          "brand": null,
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/recipes-by-mail-subscription",
+          "price": 48,
+          "original_price": 117,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-recipes-by-mail-subscription.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Kale & Herb Razor",
+          "brand": null,
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/kale-herb-razor",
+          "price": 16,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-kale-herb-razor.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
         {
           "name": "Uncommon Cookie Collection",
           "brand": "Uncommon Goods",
@@ -410,30 +449,6 @@
           "why": "Yeast, flour and za'atar blend in one kit for quick flatbread.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-king-arthur-baking-company-perfectly-tender-flatbr.webp",
-          "image_kind": "plain"
-        },
-        {
-          "name": "Classic Pie Dish, Flame",
-          "brand": "Le Creuset",
-          "store": "Le Creuset",
-          "url": "https://www.lecreuset.com/classic-pie-dish-flame-9-in/71109022090005.html",
-          "price": 60,
-          "original_price": null,
-          "why": "Stoneware heats evenly for flaky crusts and doubles as a serving dish.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-le-creuset-classic-pie-dish-flame.webp",
-          "image_kind": "plain"
-        },
-        {
-          "name": "Stainless Steel Dough Blender & Bench Scraper Set, Black",
-          "brand": "Spring Chef",
-          "store": "Spring Chef",
-          "url": "https://www.springchef.com/products/spring-chef-dough-blender-stainless-steel-pastry-cutter-set-multipurpose-bench-scraper-great-as-dough-cutter-for-pastry-butter-and-pizza-dough-smooth-baking-dough-tools",
-          "price": 13.99,
-          "original_price": 26.97,
-          "why": "Cuts butter into pie dough and portions bread dough, a sturdy everyday tool.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-spring-chef-stainless-steel-dough-blender-bench-sc.webp",
           "image_kind": "plain"
         }
       ]
