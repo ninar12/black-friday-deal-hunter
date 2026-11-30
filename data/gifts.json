@@ -69,7 +69,7 @@
         },
         {
           "name": "Warming Joy Luxury Gift Set",
-          "brand": "Tea Fort\u00e9",
+          "brand": "Tea Forté",
           "store": "Tea Forte",
           "url": "https://teaforte.com/products/tea-gifts-warming-joy-luxury-gift-set-610995",
           "price": 45,
@@ -267,11 +267,122 @@
       ]
     },
     {
+      "id": "good-smells",
+      "title": "For the one who loves good smells",
+      "blurb": "A home that smells like a nice hotel.",
+      "icon": "M12 3c2 3 4 5 4 8a4 4 0 01-8 0c0-3 2-5 4-8zM8 21h8",
+      "gifts": [
+        {
+          "name": "Pura Home Plus Smart Home Fragrance Diffuser",
+          "brand": "Pura",
+          "store": "Pura",
+          "url": "https://pura.com/products/pura-plus",
+          "price": 55.99,
+          "original_price": 79.99,
+          "why": "Rated highly by thousands of owners, built for large open-concept rooms and vaulted ceilings.",
+          "checked": "2026-11-30",
+          "want": "Pura Home Plus smart home fragrance diffuser, from pura.com",
+          "image": "/gifts/good-smells-pura-pura-home-plus-smart-home-fragrance-diffuser.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Cabana Diffuser Oil",
+          "brand": "Hotel Collection",
+          "store": "Hotel Collection",
+          "url": "https://www.hotelcollection.com/collections/fragrance-oil/products/cabana",
+          "price": 54.95,
+          "original_price": null,
+          "why": "Most-reviewed Cabana pick at 4.9 stars; refills your own diffuser.",
+          "checked": "2026-11-30",
+          "want": "Hotel Collection Cabana scent (the diffuser oil or a Cabana candle/diffuser set), from hotelcollection.com",
+          "image": "/gifts/good-smells-hotel-collection-cabana-diffuser-oil.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Paris Collection Reed Diffuser Duo",
+          "brand": "Hotel Collection",
+          "store": "Hotel Collection",
+          "url": "https://www.hotelcollection.com/products/paris-collection-candle-trio-copy?_psid=0f2750b90",
+          "price": 79.95,
+          "original_price": null,
+          "why": "A budget-friendly reed diffuser that fills a room with a lasting scent.",
+          "checked": "2026-11-30",
+          "image": "/gifts/good-smells-hotel-collection-paris-collection-reed-diffuser-du.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Holiday Edition Set of 5 Miniature Candles",
+          "brand": "Diptyque",
+          "store": "Diptyque",
+          "url": "https://us.diptyqueparis.com/en-us/products/holiday-edition-set-of-5-miniature-candles-pre-composed-xm26cof5bg",
+          "price": 120,
+          "original_price": null,
+          "why": "Five iconic Diptyque scents in one limited holiday set for discovering favorites.",
+          "checked": "2026-11-30",
+          "image": "/gifts/good-smells-diptyque-holiday-edition-set-of-5-miniature-candle.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Holiday Mini Candle Surprise Set",
+          "brand": "Diptyque",
+          "store": "Diptyque",
+          "url": "https://us.diptyqueparis.com/en-us/products/surprise-set-with-3-miniature-candles-holiday-edition-xm26sethome",
+          "price": 72,
+          "original_price": null,
+          "why": "A giftable trio of mini candles that feels special without a large spend.",
+          "checked": "2026-11-30",
+          "image": "/gifts/good-smells-diptyque-holiday-mini-candle-surprise-set.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Discovery Set",
+          "brand": "Heretic Parfum",
+          "store": "Hereticparfum",
+          "url": "https://hereticparfum.com/products/discovery-set",
+          "price": 55,
+          "original_price": null,
+          "why": "Ten plant-based samples for a perfume lover who likes to experiment.",
+          "checked": "2026-11-30",
+          "image": "/gifts/good-smells-heretic-parfum-discovery-set.webp",
+          "image_kind": "plain"
+        }
+      ]
+    },
+    {
       "id": "homebody",
       "title": "For the cozy homebody",
       "blurb": "Blankets, slippers and long nights in.",
       "icon": "M4 11l8-7 8 7v9H4zM10 20v-5h4v5",
       "gifts": [
+        {
+          "name": "x Barefoot Dreams Sunrise Knit Tank Top - Cotton Candy",
+          "brand": "Frankies Bikinis",
+          "store": "Frankies Bikinis",
+          "url": "https://frankiesbikinis.com/products/x-barefoot-dreams-sunrise-knit-tank-top-cotton-candy",
+          "price": 66.5,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-frankies-bikinis-x-barefoot-dreams-sunrise-knit-ta.webp",
+          "image_kind": "photo",
+          "pick": true
+        },
+        {
+          "name": "Heated Wearable Blanket",
+          "brand": "Sharper Image",
+          "store": "Sharper Image",
+          "url": "https://sharperimage.com/products/heated-wearable-blanket-by-sharper-image",
+          "price": 90.99,
+          "original_price": 129.99,
+          "why": "Sleeves and foot pocket, with a Black Friday code on the brand's own site.",
+          "checked": "2026-11-30",
+          "want": "wearable heated blanket (a blanket you wear, with sleeves or a hood, that heats up; e.g. Brookstone, Beautyrest, Sunbeam, Bedsure, Serta, Shavel, Uncommon Goods, Kohl's)",
+          "image": "/gifts/homebody-sharper-image-heated-wearable-blanket.webp",
+          "image_kind": "photo",
+          "pick": true
+        },
         {
           "name": "Personalized Book Nook Reading Valet",
           "brand": "Uncommon Goods",
@@ -335,11 +446,143 @@
       ]
     },
     {
+      "id": "sleep",
+      "title": "For the one who lives in bed",
+      "blurb": "Better sleep and slow mornings.",
+      "icon": "M3 18v-6h18v6M3 14h18M6 12V9h5v3",
+      "gifts": [
+        {
+          "name": "Serenity by Tempur-Pedic 3 Inch Memory Foam Mattress Topper",
+          "brand": "Tempur-Pedic",
+          "store": "Costco Wholesale",
+          "url": "https://www.costco.com/p/-/serenity-by-tempur-pedic-3-memory-foam-mattress-topper/4000310278",
+          "price": 139.99,
+          "original_price": null,
+          "why": "A lower-cost Tempur-Pedic option that suits most mattresses and sleep styles.",
+          "checked": "2026-11-30",
+          "want": "memory foam mattress topper (well reviewed, e.g. Tempur-Pedic, Tuft & Needle, ViscoSoft, Sleep Number, Lucid, Linenspa, Brooklinen)",
+          "image": "/gifts/sleep-tempur-pedic-serenity-by-tempur-pedic-3-inch-memor.webp",
+          "image_kind": "photo",
+          "pick": true
+        },
+        {
+          "name": "Restore 3 Smart Sunrise Alarm Clock in Cocoa",
+          "brand": "Hatch",
+          "store": "Ulta",
+          "url": "https://www.ulta.com/p/restore-3-smart-sunrise-alarm-clock-pimprod2053905?sku=2647371",
+          "price": 135.99,
+          "original_price": 169.99,
+          "why": "Sunrise wake-up light and sound machine that helps someone ease out of bed.",
+          "checked": "2026-11-30",
+          "image": "/gifts/sleep-hatch-restore-3-smart-sunrise-alarm-clock-in-cocoa.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Weighted Eye Mask (Gray)",
+          "brand": "Mellow",
+          "store": "mellow",
+          "url": "https://mellowsleep.com/products/mellow-weighted-eyemask",
+          "price": 19.99,
+          "original_price": 44.99,
+          "why": "Strapless weighted mask that blocks light for anyone who naps or lounges in bed.",
+          "checked": "2026-11-30",
+          "image": "/gifts/sleep-mellow-weighted-eye-mask-gray.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Bamboo Pillowcases",
+          "brand": "Cozy Earth",
+          "store": "Cozy Earth",
+          "url": "https://cozyearth.com/products/bamboo-pillowcases?_psid=b899c4f41",
+          "price": 54,
+          "original_price": null,
+          "why": "Cooling bamboo pillowcases that suit a hot sleeper who stays in bed.",
+          "checked": "2026-11-30",
+          "image": "/gifts/sleep-cozy-earth-bamboo-pillowcases.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Women's Bamboo Stretch-Knit Long Sleeve Pajama Set",
+          "brand": "Cozy Earth",
+          "store": "Cozy Earth",
+          "url": "https://cozyearth.com/products/womens-bamboo-stretch-knit-long-sleeve-pajama-set?_psid=ca3c6753a",
+          "price": 154,
+          "original_price": null,
+          "why": "Soft, breathable pajamas for someone who lives in bed and runs warm.",
+          "checked": "2026-11-30",
+          "image": "/gifts/sleep-cozy-earth-women-s-bamboo-stretch-knit-long-sleeve.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Bamboo Viscose Comforter",
+          "brand": "Cozy Earth",
+          "store": "Cozy Earth",
+          "url": "https://cozyearth.com/products/comforter?_psid=b6f397840",
+          "price": 328,
+          "original_price": null,
+          "why": "Lightweight, temperature-regulating comforter for a bed that doubles as a lounge.",
+          "checked": "2026-11-30",
+          "image": "/gifts/sleep-cozy-earth-bamboo-viscose-comforter.webp",
+          "image_kind": "plain"
+        }
+      ]
+    },
+    {
       "id": "baker",
       "title": "For the friend who bakes",
       "blurb": "Tools that earn their counter space.",
       "icon": "M5 14a7 4 0 0014 0zM5 14V11h14v3M9 8c0-2 2-2 2-4M13 8c0-2 2-2 2-4",
       "gifts": [
+        {
+          "name": "Recipes By Mail Subscription",
+          "brand": null,
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/recipes-by-mail-subscription",
+          "price": 48,
+          "original_price": 117,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-recipes-by-mail-subscription.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Kale & Herb Razor",
+          "brand": null,
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/kale-herb-razor",
+          "price": 16,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-kale-herb-razor.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "Uncommon Cookie Collection",
+          "brand": "Uncommon Goods",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/uncommon-cookie-collection",
+          "price": 38,
+          "original_price": null,
+          "why": "Six gourmet cookies to taste-test flavors from another baker's kitchen.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-uncommon-goods-uncommon-cookie-collection.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Cookie Shot Gift Set",
+          "brand": "Uncommon Goods",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/cookie-shot-gift-set",
+          "price": 60,
+          "original_price": null,
+          "why": "Edible cookie cups in four flavors, a playful treat for a dessert lover.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-uncommon-goods-cookie-shot-gift-set.webp",
+          "image_kind": "cut"
+        },
         {
           "name": "Bread Baking Set",
           "brand": "Lodge",
@@ -375,29 +618,74 @@
           "checked": "2026-11-30",
           "image": "/gifts/baker-le-creuset-heritage-3-piece-rectangular-baking-dis.webp",
           "image_kind": "plain"
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "title": "For the friend who loves to host",
+      "blurb": "Pretty things for the table and the bar cart.",
+      "icon": "M4 14h16M6 14l1 6h10l1-6M9 10c0-2 1-3 3-3s3 1 3 3M12 4v3",
+      "gifts": [
+        {
+          "name": "Tunisian Tiled Snack Tray",
+          "brand": null,
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/tunisian-tiled-snack-tray",
+          "price": 30,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/host-tunisian-tiled-snack-tray.webp",
+          "image_kind": "cut",
+          "pick": true
         },
         {
-          "name": "Perfectly Tender Flatbread Mix Kit",
-          "brand": "King Arthur Baking Company",
-          "store": "King Arthur Baking Company",
-          "url": "https://shop.kingarthurbaking.com/items/perfectly-tender-flatbread-mix-kit",
-          "price": 7.95,
+          "name": "Ceramic Nonstick Always Pan 12.5\"",
+          "brand": "Our Place",
+          "store": "Our Place",
+          "url": "https://fromourplace.com/products/large-always-pan?_psid=1a4de2a1e",
+          "price": 115,
           "original_price": null,
-          "why": "Yeast, flour and za'atar blend in one kit for quick flatbread.",
+          "why": "One pan for braising, serving and sautéing, handy for cooking for a crowd.",
           "checked": "2026-11-30",
-          "image": "/gifts/baker-king-arthur-baking-company-perfectly-tender-flatbr.webp",
+          "image": "/gifts/host-our-place-ceramic-nonstick-always-pan-12-5.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Viking 7-Piece Acacia Wood Slate Cheese Board Set",
+          "brand": "Viking Culinary Products",
+          "store": "Viking Culinary Products",
+          "url": "https://www.vikingculinaryproducts.com/products/viking-acacia-2-piece-paddle-and-cutting-board-serving-set",
+          "price": 59.99,
+          "original_price": 179.99,
+          "why": "A full board set with slate insert, ramekins and knives for hosting spreads.",
+          "checked": "2026-11-30",
+          "image": "/gifts/host-viking-culinary-products-viking-7-piece-acacia-woo.webp",
           "image_kind": "plain"
         },
         {
-          "name": "Classic Pie Dish, Flame",
-          "brand": "Le Creuset",
-          "store": "Le Creuset",
-          "url": "https://www.lecreuset.com/classic-pie-dish-flame-9-in/71109022090005.html",
-          "price": 60,
+          "name": "Swirl Speckle Graphite 16 Piece Dinnerware Set, Service for 4",
+          "brand": "Mikasa",
+          "store": "Mikasa",
+          "url": "https://www.mikasa.com/products/swirl-speckle-graphite-16-piece-dinnerware-set-service-for-4?_psid=f288af218",
+          "price": 69.99,
           "original_price": null,
-          "why": "Stoneware heats evenly for flaky crusts and doubles as a serving dish.",
+          "why": "A full place setting for four that suits a host who entertains often.",
           "checked": "2026-11-30",
-          "image": "/gifts/baker-le-creuset-classic-pie-dish-flame.webp",
+          "image": "/gifts/host-mikasa-swirl-speckle-graphite-16-piece-dinnerware-.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Jade Serve Bowl",
+          "brand": "Mikasa",
+          "store": "Mikasa",
+          "url": "https://www.mikasa.com/products/jade-serve-bowl?_psid=45606119e",
+          "price": 10.99,
+          "original_price": null,
+          "why": "A glossy black serving bowl that works for salads, sides and appetizers.",
+          "checked": "2026-11-30",
+          "image": "/gifts/host-mikasa-jade-serve-bowl.webp",
           "image_kind": "plain"
         }
       ]
@@ -537,16 +825,16 @@
           "image_kind": "cut"
         },
         {
-          "name": "AirPods Pro 3",
-          "brand": "Apple",
-          "store": "Apple",
-          "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
-          "price": 249,
+          "name": "Paz 28L Backpack",
+          "brand": "BAGSMART",
+          "store": "BAGSMART",
+          "url": "https://www.bagsmart.com/products/paz-backpack-28l?_psid=1cb1ff3f4",
+          "price": 67.99,
           "original_price": null,
-          "why": "Strong noise cancelling and an in-ear fit for long, noisy commutes.",
+          "why": "Roomy laptop backpack for a daily commute with lunch and a gym bag.",
           "checked": "2026-11-30",
-          "image": "/gifts/commuter-apple-airpods-pro-3.webp",
-          "image_kind": "plain"
+          "image": "/gifts/commuter-bagsmart-paz-28l-backpack.webp",
+          "image_kind": "cut"
         },
         {
           "name": "Peak Design Tech Pouch Small (Coyote X-Pac)",
@@ -558,6 +846,74 @@
           "why": "Keeps chargers, cables and earbud cases tidy in a work bag.",
           "checked": "2026-11-30",
           "image": "/gifts/commuter-peak-design-peak-design-tech-pouch-small-coyote-x-.webp",
+          "image_kind": "plain"
+        }
+      ]
+    },
+    {
+      "id": "prepared",
+      "title": "For the one who's never prepared",
+      "blurb": "The kit they'll be glad they had.",
+      "icon": "M4 8h16v12H4zM9 8V5h6v3M12 11v6M9 14h6",
+      "gifts": [
+        {
+          "name": "MyFAK Standard First Aid Kit by MyMedic (Black)",
+          "brand": "MyMedic",
+          "store": "H3R Performance",
+          "url": "https://www.h3rperformance.com/products/myfak-standard-first-aid-kit-black",
+          "price": 170,
+          "original_price": null,
+          "why": "A full, ready-to-use kit for a household that never plans ahead.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-mymedic-myfak-standard-first-aid-kit-by-mymedic-bl.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Ultralight/Watertight Medical Kit - .5",
+          "brand": "Adventure Medical Kits",
+          "store": "Adventure Medical Kits",
+          "url": "https://adventuremedicalkits.com/products/ultralight-watertight-medical-kit-5?_psid=892d4c470",
+          "price": 31.99,
+          "original_price": null,
+          "why": "Small, waterproof kit that fits a glovebox, bag, or backpack.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-adventure-medical-kits-ultralight-watertight-medic.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "American Red Cross | Blackout Buddy H20 | Water Activated Flashlight",
+          "brand": "Eton",
+          "store": "Etón E",
+          "url": "https://etoncorp.com/products/american-red-cross-blackout-buddy-h20-water-activated-flashlight?_psid=663dc55ef",
+          "price": 14.99,
+          "original_price": null,
+          "why": "Plugs in or charges up, and lights the way automatically during a blackout.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-eton-american-red-cross-blackout-buddy-h20-water-a.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "MOLLE Bag Trauma Kit 0.5 (Black Bag)",
+          "brand": "Adventure Medical Kits",
+          "store": "Adventure Medical Kits",
+          "url": "https://adventuremedicalkits.com/products/molle-bag-trauma-kit-0-5-black-bag",
+          "price": 57.49,
+          "original_price": null,
+          "why": "Belt-clip trauma kit for bleeding control on the road or trail.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-adventure-medical-kits-molle-bag-trauma-kit-0-5-bl.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Sportsman Series Medical Kit - 100",
+          "brand": "Adventure Medical Kits",
+          "store": "Adventure Medical Kits",
+          "url": "https://adventuremedicalkits.com/products/sportsman-series-medical-kit-100?_psid=768ea9d50",
+          "price": 45.99,
+          "original_price": null,
+          "why": "A sturdy, larger kit to keep at home or in the car.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-adventure-medical-kits-sportsman-series-medical-ki.webp",
           "image_kind": "plain"
         }
       ]
