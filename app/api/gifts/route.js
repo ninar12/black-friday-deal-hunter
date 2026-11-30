@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import crypto from "node:crypto";
+import { isOwner } from "@/lib/owner.mjs";
 import { generateGifts, BUDGETS } from "@/lib/gifts.mjs";
 import { giftImageUrl } from "@/lib/sign.mjs";
 import { makeLimiter } from "@/lib/limits.mjs";
@@ -12,12 +12,7 @@ export const maxDuration = 60;
 const allowed = makeLimiter({ perIp: 6, windowMs: 10 * 60 * 1000, dailyCap: 60, label: "gift searches", resting: "The gift finder is resting for today. The gift guide below still works." });
 
 // For now each visitor gets ONE generated gift guide. Nina (the owner) is unlimited:
-// her private link /gifts?key=... saves the key in her browser, and only its hash lives here.
-const OWNER_HASH = "2a84e68b0da43a09d40919a151f5f06a30cbdc6f21a200637d45b9b89a6ebacc";
-const isOwner = (req) => {
-  const k = req.headers.get("x-owner-key") || "";
-  return !!k && crypto.createHash("sha256").update(k).digest("hex") === OWNER_HASH;
-};
+// her private link /gifts?key=... (see lib/owner.mjs).
 const USED_COOKIE = "bfh_gift_used";
 const usedIps = new Set();
 const ipOf = (req) => (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() || "unknown";

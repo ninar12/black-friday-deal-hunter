@@ -57,6 +57,41 @@ function Gift({ g }) {
   );
 }
 
+// Owner-only: add a gift to the guide by pasting its link.
+function AddGift({ ownerKey, people }) {
+  const [url, setUrl] = useState("");
+  const [section, setSection] = useState(people[0]?.id || "");
+  const [title, setTitle] = useState("");
+  const [st, setSt] = useState({ status: "idle", msg: "", gift: null });
+  async function add(e) {
+    e.preventDefault();
+    if (!url.trim() || st.status === "loading") return;
+    setSt({ status: "loading", msg: "", gift: null });
+    try {
+      const r = await fetch("/api/gifts/add", { method: "POST", headers: { "content-type": "application/json", "x-owner-key": ownerKey }, body: JSON.stringify({ url, section: section === "new" ? "" : section, title: section === "new" ? title : "" }) });
+      const j = await r.json().catch(() => ({}));
+      if (j.gift) { setSt({ status: "done", msg: `Added to “${j.section}”. It shows on the site after the next deploy, in about a minute.`, gift: j.gift }); setUrl(""); }
+      else setSt({ status: "error", msg: j.error || "That didn't work. Try again.", gift: null });
+    } catch { setSt({ status: "error", msg: "That didn't work. Try again.", gift: null }); }
+  }
+  return (
+    <section className="add-gift" aria-label="Add a gift">
+      <h2>Add a gift <span>Only you can see this</span></h2>
+      <form onSubmit={add}>
+        <input type="url" required placeholder="Paste the product link" value={url} onChange={(e) => setUrl(e.target.value)} />
+        <select value={section} onChange={(e) => setSection(e.target.value)} aria-label="Section">
+          {people.map((p) => <option key={p.id} value={p.id}>{p.title}</option>)}
+          <option value="new">New section…</option>
+        </select>
+        {section === "new" ? <input required placeholder="For the… (e.g. for the plant lover)" value={title} onChange={(e) => setTitle(e.target.value)} /> : null}
+        <button type="submit" className="find" disabled={st.status === "loading"}>{st.status === "loading" ? <span className="dots">Checking the page</span> : "Add gift"}</button>
+      </form>
+      {st.msg ? <p className={`add-msg ${st.status}`}>{st.msg}</p> : null}
+      {st.gift ? <div className="grid gift-grid add-preview"><Gift g={st.gift} /></div> : null}
+    </section>
+  );
+}
+
 export default function GiftsApp({ people = [], updated }) {
   const [who, setWho] = useState("");
   const [budget, setBudget] = useState("any");
@@ -144,6 +179,8 @@ export default function GiftsApp({ people = [], updated }) {
           </nav>
         ) : null}
       </header>
+
+      {ownerKey ? <AddGift ownerKey={ownerKey} people={people} /> : null}
 
       <section ref={results} className="gift-results" aria-live="polite">
         {state.status === "loading" ? (
