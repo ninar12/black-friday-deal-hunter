@@ -1,9 +1,6 @@
 name: Try gift finder
 on:
   workflow_dispatch: {}
-  push:
-    branches: [claude/project-thread-52842j]
-    paths: [lib/gifts.mjs, scripts/try-gifts.mjs]
 jobs:
   try:
     runs-on: ubuntu-latest
