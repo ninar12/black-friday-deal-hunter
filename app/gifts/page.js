@@ -14,5 +14,5 @@ function guide() {
 
 export default function Gifts() {
   const g = guide();
-  return <GiftsApp people={g.people.map((p) => ({ ...p, gifts: (p.gifts || []).filter((x) => x.image_kind !== "photo") })).filter((p) => p.gifts.length)} updated={g.updated} />;
+  return <GiftsApp people={g.people.map((p) => ({ ...p, gifts: (p.gifts || []).filter((x) => x.image_kind !== "photo" || x.pick) })).filter((p) => p.gifts.length)} updated={g.updated} />;
 }

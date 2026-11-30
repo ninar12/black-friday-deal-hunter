@@ -63,18 +63,42 @@ export default function GiftsApp({ people = [], updated }) {
   const [state, setState] = useState({ status: "idle", gifts: [], asked: "", error: "" });
   const [examples, setExamples] = useState(EXAMPLES.slice(0, 5));
   const results = useRef(null);
-  useEffect(() => { setExamples([...EXAMPLES].sort(() => Math.random() - 0.5).slice(0, 5)); }, []);
+  const [ownerKey, setOwnerKey] = useState("");
+  const [used, setUsed] = useState(false);
+  const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+  useEffect(() => {
+    setExamples([...EXAMPLES].sort(() => Math.random() - 0.5).slice(0, 5));
+    // Nina's private link (/gifts?key=...) unlocks unlimited guides in this browser.
+    const url = new URL(window.location.href);
+    const k = url.searchParams.get("key");
+    if (k) { store.set("bfh-owner-key", k); url.searchParams.delete("key"); window.history.replaceState(null, "", url.pathname + url.search + url.hash); }
+    setOwnerKey(k || store.get("bfh-owner-key") || "");
+    setUsed(store.get("bfh-gift-used") === "1");
+    // Bring back the visitor's saved gift guide.
+    try { const saved = JSON.parse(store.get("bfh-gift-guide") || "null"); if (saved?.gifts?.length) setState({ status: "done", gifts: saved.gifts, asked: saved.asked, error: "" }); } catch {}
+  }, []);
+  const locked = used && !ownerKey;
 
   async function find(text = who, b = budget) {
     const q = text.trim();
-    if (q.length < 3 || state.status === "loading") return;
+    if (q.length < 3 || state.status === "loading" || locked) return;
     setWho(q);
     setState({ status: "loading", gifts: [], asked: q, error: "" });
     setTimeout(() => results.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
     try {
-      const r = await fetch("/api/gifts", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ who: q, budget: b }) });
+      const r = await fetch("/api/gifts", { method: "POST", headers: { "content-type": "application/json", ...(ownerKey ? { "x-owner-key": ownerKey } : {}) }, body: JSON.stringify({ who: q, budget: b }) });
       const j = await r.json().catch(() => ({}));
-      setState({ status: "done", gifts: j.gifts || [], asked: q, error: j.error || "" });
+      if (j.used) { setUsed(true); store.set("bfh-gift-used", "1"); }
+      if (j.gifts?.length) {
+        setState({ status: "done", gifts: j.gifts, asked: q, error: "" });
+        store.set("bfh-gift-guide", JSON.stringify({ asked: q, gifts: j.gifts }));
+        if (!j.owner) { setUsed(true); store.set("bfh-gift-used", "1"); }
+      } else if (j.used) {
+        // Already used: keep showing their saved guide, with the note.
+        setState((s) => ({ ...s, status: "done", error: j.error }));
+      } else {
+        setState({ status: "done", gifts: [], asked: q, error: j.error || "" });
+      }
     } catch {
       setState({ status: "done", gifts: [], asked: q, error: "The gift finder hit a snag. Try again in a minute." });
     }
@@ -95,10 +119,10 @@ export default function GiftsApp({ people = [], updated }) {
     </nav>
     <main className="wrap gifts-page">
       <header className="hero">
-        <p className="eyebrow">Gift guide · Every price checked on the store’s own page</p>
+        <p className="eyebrow">Gift guide · Every price checked on the store’s own page{ownerKey ? " · Owner: unlimited guides" : ""}</p>
         <form className="search" onSubmit={(e) => { e.preventDefault(); find(); }}>
           <label htmlFor="who" className="sr-only">Who are you shopping for?</label>
-          <input id="who" value={who} onChange={(e) => setWho(e.target.value)} placeholder="Who are you shopping for?" maxLength={160} autoComplete="off" />
+          <input id="who" disabled={locked} value={who} onChange={(e) => setWho(e.target.value)} placeholder={locked ? "Your gift guide is below" : "Who are you shopping for?"} maxLength={160} autoComplete="off" />
           {who ? <button type="button" className="clear" aria-label="Clear" onClick={() => setWho("")}>×</button> : null}
         </form>
         <div className="budgets" role="radiogroup" aria-label="Budget">
@@ -107,12 +131,12 @@ export default function GiftsApp({ people = [], updated }) {
           ))}
         </div>
         <div className="gift-go">
-          <button type="button" className="find" disabled={who.trim().length < 3 || state.status === "loading"} onClick={() => find()}>
-            {state.status === "loading" ? <span className="dots">Shopping around</span> : "Find gifts"}
+          <button type="button" className="find" disabled={locked || who.trim().length < 3 || state.status === "loading"} onClick={() => find()}>
+            {state.status === "loading" ? <span className="dots">Shopping around</span> : locked ? "One guide per person for now" : "Find gifts"}
           </button>
         </div>
         <div className="pills">
-          {examples.map((x) => (<button key={x} type="button" className="pill" onClick={() => find(x)}>{x}</button>))}
+          {locked ? null : examples.map((x) => (<button key={x} type="button" className="pill" onClick={() => find(x)}>{x}</button>))}
         </div>
         {people.length ? (
           <nav className="for-nav" aria-label="Gift guide sections">
@@ -141,7 +165,7 @@ export default function GiftsApp({ people = [], updated }) {
           <div className="for-head">
             <h2><Icon d={p.icon} />{p.title}</h2>
             <p>{p.blurb}</p>
-            <button type="button" className="mini more" onClick={() => find(p.title.replace(/^For /, ""))}>More ideas like this</button>
+            {locked ? null : <button type="button" className="mini more" onClick={() => find(p.title.replace(/^For /, ""))}>More ideas like this</button>}
           </div>
           <div className="grid gift-grid">{p.gifts.map((g) => <Gift key={g.url} g={g} />)}</div>
         </section>
