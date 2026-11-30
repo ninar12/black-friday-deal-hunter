@@ -1,0 +1,96 @@
+{
+  "_about": "The default gift guide. Each person gets the gifts listed here (a link, or a short description the gift finder turns into a real product page), topped up to 'target' with its own ideas. Edit freely; scripts/gifts.mjs rebuilds data/gifts.json and only keeps gifts whose product page opens and shows the price.",
+  "target": 6,
+  "people": [
+    {
+      "id": "mom-relax",
+      "title": "For the mom who needs to relax",
+      "blurb": "Soft, slow and a little indulgent.",
+      "icon": "M4 18c3-6 13-6 16 0M8 10a4 4 0 008 0 4 4 0 00-8 0",
+      "brief": "a mom who needs to relax and unwind at home",
+      "items": [
+        "https://www.amazon.com/dp/B09GKQFTBC",
+        "a 100% mulberry silk pillowcase (e.g. Slip or Blissy)",
+        "a plush robe (e.g. Barefoot Dreams CozyChic robe or Parachute cloud cotton robe)",
+        "a calming candle or bath soak set"
+      ]
+    },
+    {
+      "id": "dad-workout",
+      "title": "For the dad who works out",
+      "blurb": "Recovery gear he'll actually use.",
+      "icon": "M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12",
+      "brief": "a dad who works out a lot and likes recovery and training gear",
+      "items": [
+        "https://www.bestbuy.com/product/hyperice-nike-air-zoom-hyperslide-m8-w9-orewood/J3GTV2W6TJ",
+        "a compact massage gun (e.g. Theragun Mini)",
+        "a big insulated water bottle (e.g. Owala FreeSip 40 oz)",
+        "wireless workout earbuds (e.g. Beats Powerbeats Pro 2)"
+      ]
+    },
+    {
+      "id": "beauty-lover",
+      "title": "For the beauty lover",
+      "blurb": "Cult favorites in giftable sets.",
+      "icon": "M10 3h4v6h-4zM8 9h8v12H8z",
+      "brief": "someone who loves skincare, makeup and fragrance",
+      "items": [
+        "Laneige Lip Sleeping Mask or a lip set",
+        "a Sol de Janeiro fragrance mist gift set",
+        "a Rare Beauty Soft Pinch liquid blush",
+        "a heatless curling or hair tool set"
+      ]
+    },
+    {
+      "id": "homebody",
+      "title": "For the cozy homebody",
+      "blurb": "Blankets, slippers and long nights in.",
+      "icon": "M4 11l8-7 8 7v9H4zM10 20v-5h4v5",
+      "brief": "a homebody who loves being cozy, reading and staying in",
+      "items": [
+        "Barefoot Dreams CozyChic throw blanket",
+        "UGG Tasman or Scuffette slippers",
+        "Kindle Paperwhite",
+        "a heated mug or mug warmer"
+      ]
+    },
+    {
+      "id": "baker",
+      "title": "For the friend who bakes",
+      "blurb": "Tools that earn their counter space.",
+      "icon": "M5 14a7 4 0 0014 0zM5 14V11h14v3M9 8c0-2 2-2 2-4M13 8c0-2 2-2 2-4",
+      "brief": "a home baker who makes bread, pies and cookies",
+      "items": [
+        "a Le Creuset stoneware pie dish",
+        "a digital kitchen scale (e.g. OXO or Escali)",
+        "a heavy rimmed baking sheet (e.g. Nordic Ware or Great Jones Holy Sheet)",
+        "a KitchenAid stand mixer or mini mixer"
+      ]
+    },
+    {
+      "id": "horror-fan",
+      "title": "For the horror fan",
+      "blurb": "For the friend who rewatches Halloween in December.",
+      "icon": "M12 3a7 7 0 00-7 7v11l2-2 2 2 3-2 3 2 2-2 2 2V10a7 7 0 00-7-7zM9 10h.01M15 10h.01",
+      "brief": "a horror movie and book fan who collects spooky things",
+      "items": [
+        "a horror movie Loungefly mini backpack",
+        "a horror 4K or Blu-ray collector's edition",
+        "a new Stephen King hardcover",
+        "a horror Funko Pop or figure"
+      ]
+    },
+    {
+      "id": "commuter",
+      "title": "For the commuter who's always plugged in",
+      "blurb": "Small tech that makes the trip better.",
+      "icon": "M4 5h16v11H4zM2 19h20",
+      "brief": "a commuter who's always on their phone and headphones",
+      "items": [
+        "Apple AirPods Pro 2 or 3",
+        "a MagSafe power bank (e.g. Anker)",
+        "noise cancelling over-ear headphones (e.g. Sony WH-1000XM5 or Bose QuietComfort)"
+      ]
+    }
+  ]
+}

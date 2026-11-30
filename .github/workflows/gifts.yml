@@ -1,0 +1,46 @@
+name: Gift guide
+on:
+  schedule:
+    - cron: "0 14 * * *"   # once a day, 6 AM Pacific (after the deal hunt)
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only rebuild these people (ids from data/gift-guide.json, comma separated). Leave empty for all."
+        required: false
+        default: ""
+  push:
+    branches: [claude/project-thread-52842j]
+    paths: [data/gift-guide.json, scripts/gifts.mjs, lib/gifts.mjs, lib/cutout.mjs]
+permissions:
+  contents: write
+concurrency:
+  group: deal-hunt
+  cancel-in-progress: false
+jobs:
+  gifts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Re-checks every gift's page and price (free); asks the AI only to fill gaps.
+      - run: node scripts/gifts.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ONLY: ${{ github.event.inputs.only }}
+      - name: Commit gift guide
+        run: |
+          git config user.name "deal-hunter-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/gifts.json public/gifts
+          git diff --cached --quiet && exit 0
+          git commit -m "Gift guide $(date -u +%F)"
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
