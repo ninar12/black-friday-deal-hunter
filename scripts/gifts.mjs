@@ -10,7 +10,7 @@
 //   DRY_RUN=1 ...                       print only
 import fs from "node:fs";
 import path from "node:path";
-import { cleanUrl, confirmGift, findGiftIdeas, giftUsage, pool, UNCHECKABLE, lastText } from "../lib/gifts.mjs";
+import { cleanUrl, confirmSmart, findGiftIdeas, giftUsage, pool, UNCHECKABLE, lastText } from "../lib/gifts.mjs";
 import { bestCutout } from "../lib/cutout.mjs";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
@@ -33,7 +33,7 @@ const nameKey = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, "").slice(0
 const skips = [];
 
 async function confirmAll(cands, person) {
-  const res = await pool(cands, 6, (g) => confirmGift(g, { timeoutMs: 12000, today }));
+  const res = await pool(cands, 6, (g) => confirmSmart(g, { timeoutMs: 12000, today }));
   const ok = [];
   res.forEach((r, i) => {
     if (r?.gift) ok.push({ ...r.gift, why: r.gift.why || cands[i].why || null, seed: !!cands[i].seed, want: cands[i].want || undefined, old: cands[i].old || null });
@@ -88,10 +88,14 @@ for (const person of guide.people) {
     const had = (before?.gifts || []).find((g) => g.want === want);
     if (had) { addUnique(gifts, await confirmAll([{ ...had, old: had, seed: true, want }], person)); if (gifts.some((g) => g.want === want)) continue; }
     if (!canAsk) continue;
-    let found = [];
-    try { found = await findGiftIdeas(`Find the best, most loved and well-reviewed ${want} you can buy in the US right now, sold on the brand's own site or a store we can check. Search first. Return your top 3 picks, best first, each with its product page.`, { maxSearches: 4, maxTokens: 16000, fast: false }); } catch {}
-    const ok = await confirmAll(found.filter(checkable).map((g) => ({ ...g, seed: true, want })), person);
-    addUnique(gifts, ok.slice(0, 1));
+    const tried = [];
+    for (let attempt = 0; attempt < 2 && !gifts.some((g) => g.want === want); attempt++) {
+      let found = [];
+      try { found = await findGiftIdeas(`Find the best, most loved and well-reviewed ${want} you can buy in the US right now, sold on the brand's own site or a store we can check. Search first. Return your top 4 picks, best first, each with its product page.${tried.length ? ` These didn't work, pick others: ${tried.join("; ")}.` : ""}`, { maxSearches: 4, maxTokens: 16000, fast: false }); } catch {}
+      tried.push(...found.map((g) => g.name));
+      const ok = await confirmAll(found.filter(checkable).map((g) => ({ ...g, seed: true, want })), person);
+      addUnique(gifts, ok.slice(0, 1));
+    }
   }
   const kept = (before?.gifts || []).filter((g) => !gifts.some((x) => x.url === g.url) && !/\bused\b/i.test(g.name) && !UNCHECKABLE.some((d) => g.url.includes(d))).filter((g) => !g.want).map((g) => ({ ...g, old: g, seed: !!g.pick }));
   addUnique(gifts, await confirmAll(kept, person));

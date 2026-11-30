@@ -10,7 +10,7 @@ on:
         default: ""
   push:
     branches: [claude/project-thread-52842j]
-    paths: [data/gift-guide.json]
+    paths: [data/gift-guide.json, scripts/gifts.mjs, lib/gifts.mjs]
 permissions:
   contents: write
 concurrency:
