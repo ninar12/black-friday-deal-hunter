@@ -208,7 +208,7 @@ a { color: inherit; text-decoration: none; }
 
 /* Follow a brand */
 .hero-right { display: inline-flex; align-items: center; gap: 8px; }
-.heart { position: relative; z-index: 1; display: inline-flex; padding: 2px; color: var(--mute); }
+.heart { position: relative; z-index: 1; display: inline-flex; padding: 8px; margin: -6px; color: var(--mute); }
 .heart svg { fill: none; stroke: currentColor; stroke-width: 1.7; }
 .heart:hover { color: var(--red); }
 .heart.on { color: var(--red); }
