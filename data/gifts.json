@@ -18,6 +18,54 @@
           "checked": "2026-11-30",
           "image": "/gifts/mom-relax-barefoot-dreams-cozychic-lite-ribbed-robe.webp",
           "image_kind": "cut"
+        },
+        {
+          "name": "Nodpod Mineralized Silk Gentle Pressure Sleep Mask (Willow)",
+          "brand": "nodpod",
+          "store": "Autastic®",
+          "url": "https://www.autastic.com/product/nodpod-weighted-silk-sleep-mask/",
+          "price": 51,
+          "original_price": null,
+          "why": "Gentle weighted pressure helps her unwind after a busy day.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-nodpod-nodpod-mineralized-silk-gentle-pressure-sle.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Let's Celebrate Bath Gift Set",
+          "brand": "ULTA Beauty Collection",
+          "store": "Ulta",
+          "url": "https://www.ulta.com/p/lets-celebrate-bath-gift-set-pimprod2046229?pr_rd_page=2",
+          "price": 13.2,
+          "original_price": 22,
+          "why": "A lotion, body wash and bath bomb set for an easy at-home soak.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-ulta-beauty-collection-let-s-celebrate-bath-gift-s.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Sleep Lavender + Vanilla Gift Set",
+          "brand": "Bath & Body Works",
+          "store": "Ulta",
+          "url": "https://www.ulta.com/p/sleep-lavender-vanilla-gift-set-pimprod2062575?sku=2662028",
+          "price": 38.95,
+          "original_price": null,
+          "why": "Lavender and vanilla wind-down set for evening baths and bedtime.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-bath-body-works-sleep-lavender-vanilla-gift-set.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Acupressure Neck Relief Cushion",
+          "brand": "UncommonGoods",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/acupressure-neck-relief-cushion?flow_experience=france&flow_feed_id=gss-1f1d1548b8e54c2c8fa9b6ccebf20ec1",
+          "price": 35,
+          "original_price": null,
+          "why": "Lie-down neck cushion that eases tension after long days on her feet.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-uncommongoods-acupressure-neck-relief-cushion.webp",
+          "image_kind": "cut"
         }
       ]
     },
@@ -26,7 +74,20 @@
       "title": "For the dad who works out",
       "blurb": "Recovery gear he'll actually use.",
       "icon": "M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12",
-      "gifts": []
+      "gifts": [
+        {
+          "name": "Theragun Mini 3rd Gen (Black)",
+          "brand": "Therabody",
+          "store": "Therabody US",
+          "url": "https://www.therabody.com/products/theragun-mini-gen-3-black",
+          "price": 154.99,
+          "original_price": 219.99,
+          "why": "Compact percussion tool for post-workout soreness, easy to pack for trips.",
+          "checked": "2026-11-30",
+          "image": "/gifts/dad-workout-therabody-theragun-mini-3rd-gen-black.webp",
+          "image_kind": "cut"
+        }
+      ]
     },
     {
       "id": "beauty-lover",
@@ -37,7 +98,7 @@
         {
           "name": "Midnight Minis Hydrating Lip Sleeping Mask Treatment 5 pc. Gift Set",
           "brand": "LANEIGE",
-          "store": "Laneige",
+          "store": "LANEIGE",
           "url": "https://us.laneige.com/products/midnight-minis",
           "price": 23,
           "original_price": null,
@@ -61,7 +122,7 @@
         {
           "name": "Chocolate XL Satin Heatless Curling Set",
           "brand": "Kitsch",
-          "store": "Mykitsch",
+          "store": "KITSCH",
           "url": "https://www.mykitsch.com/products/xl-satin-heatless-curling-set-chocolate",
           "price": 20,
           "original_price": null,
@@ -81,6 +142,30 @@
           "checked": "2026-11-30",
           "image": "/gifts/beauty-lover-sol-de-janeiro-cheirosa-all-the-way-mini-perfume-m.webp",
           "image_kind": "cut"
+        },
+        {
+          "name": "The Best of the Best Baked Face Palette",
+          "brand": "Laura Geller",
+          "store": "Laura Geller Beauty",
+          "url": "https://www.laurageller.com/products/the-best-of-the-best-baked-face-palette",
+          "price": 52,
+          "original_price": null,
+          "why": "Blush, bronzer, highlighter and eyeshadow in one travel-ready palette.",
+          "checked": "2026-11-30",
+          "image": "/gifts/beauty-lover-laura-geller-the-best-of-the-best-baked-face-palet.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Ultra Repair Firming Day Cream 1.7 oz",
+          "brand": "First Aid Beauty",
+          "store": "Dermstore",
+          "url": "https://www.dermstore.com/p/first-aid-beauty-ultra-repair-firming-day-cream-1.7-oz/17716502/",
+          "price": 49,
+          "original_price": null,
+          "why": "Firming day cream for someone building a firmer, anti-aging routine.",
+          "checked": "2026-11-30",
+          "image": "/gifts/beauty-lover-first-aid-beauty-ultra-repair-firming-day-cream-1-.webp",
+          "image_kind": "cut"
         }
       ]
     },
@@ -93,13 +178,73 @@
         {
           "name": "Barefoot Dreams CozyChic Throw, 54\" x 72\"",
           "brand": "Barefoot Dreams",
-          "store": "Zappos",
+          "store": "Zappos.com",
           "url": "https://www.zappos.com/p/barefoot-dreams-cozychic-throw/product/9487594",
           "price": 158,
           "original_price": null,
           "why": "Oversized, machine washable throw for long afternoons on the couch with a book.",
           "checked": "2026-11-30",
           "image": "/gifts/homebody-barefoot-dreams-barefoot-dreams-cozychic-throw-54-.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Book Nook Reading Valet, Original",
+          "brand": "Uncommon Goods",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/book-nook-reading-valet",
+          "price": 39.99,
+          "original_price": 50,
+          "why": "Holds a book, glasses, drink and phone for reading in bed or a chair.",
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-uncommon-goods-book-nook-reading-valet-original.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Personalized Book Nook Reading Valet",
+          "brand": "Uncommon Goods",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/personalized-book-nook-reading-valet",
+          "price": 68,
+          "original_price": null,
+          "why": "A personalized nameplate makes a reading spot feel like theirs.",
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-uncommon-goods-personalized-book-nook-reading-vale.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "No Blue Book Light, Rechargeable Amber",
+          "brand": "BlockBlueLight",
+          "store": "BlockBlueLight",
+          "url": "https://www.blockbluelight.com/products/no-blue-book-light",
+          "price": 20.26,
+          "original_price": 28.95,
+          "why": "Clip-on amber light for reading in bed without disturbing sleep.",
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-blockbluelight-no-blue-book-light-rechargeable-amb.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Women's Plush Lounge Calf Sock 3-Pack, Dusty Rose, Rouge, Burgundy",
+          "brand": "Cozy Earth",
+          "store": "Cozy Earth",
+          "url": "https://cozyearth.com/products/womens-plush-lounge-calf-sock-3-pack",
+          "price": 28.8,
+          "original_price": 48,
+          "why": "Soft bamboo-blend socks for lounging around the house all evening.",
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-cozy-earth-women-s-plush-lounge-calf-sock-3-pack-d.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Striped Plush Lounge Calf Sock, Hibiscus Stripe",
+          "brand": "Cozy Earth",
+          "store": "Cozy Earth",
+          "url": "https://cozyearth.com/products/striped-plush-lounge-calf-sock",
+          "price": 15.4,
+          "original_price": 22,
+          "why": "A cheerful pair of warm, ribbed socks for slow reading nights.",
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-cozy-earth-striped-plush-lounge-calf-sock-hibiscus.webp",
           "image_kind": "cut"
         }
       ]
@@ -113,7 +258,7 @@
         {
           "name": "Bread Baking Set",
           "brand": "Lodge",
-          "store": "Lodgecastiron",
+          "store": "Lodge Cast Iron",
           "url": "https://www.lodgecastiron.com/products/bread-baking-set",
           "price": 79.95,
           "original_price": 99.95,
@@ -125,13 +270,37 @@
         {
           "name": "10.35 Inch Enameled Cast Iron Bread Oven, Oyster",
           "brand": "Lodge",
-          "store": "Lodgecastiron",
+          "store": "Lodge Cast Iron",
           "url": "https://www.lodgecastiron.com/products/enameled-cast-iron-bread-oven",
           "price": 79.9,
           "original_price": 99.95,
           "why": "A round enameled oven that holds steam for a crisp, bakery-style crust.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-lodge-10-35-inch-enameled-cast-iron-bread-oven-oys.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Heritage 3-Piece Rectangular Baking Dish Set",
+          "brand": "Le Creuset",
+          "store": "Lecreusetusa",
+          "url": "https://lecreusetusa.com/product/heritage-3-piece-rectangular-baking-dish-set-le-creuset-st0098/",
+          "price": 62.1,
+          "original_price": 207,
+          "why": "Stoneware set for pies, cakes and roasts, with a nonstick glaze.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-le-creuset-heritage-3-piece-rectangular-baking-dis.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Perfectly Tender Flatbread Mix Kit",
+          "brand": "King Arthur Baking Company",
+          "store": "King Arthur Baking Company",
+          "url": "https://shop.kingarthurbaking.com/items/perfectly-tender-flatbread-mix-kit",
+          "price": 7.95,
+          "original_price": null,
+          "why": "Yeast, flour and za'atar blend in one kit for quick flatbread.",
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-king-arthur-baking-company-perfectly-tender-flatbr.webp",
           "image_kind": "cut"
         },
         {
@@ -149,7 +318,7 @@
         {
           "name": "Baker's Bundle: Danish Dough Whisk, Bread Scoring Lame, Dough Cutter",
           "brand": "Robyn on the Farm",
-          "store": "Robynonthefarm",
+          "store": "Robyn on the Farm",
           "url": "https://robynonthefarm.com/products/bakers-set-danish-dough-whisk-bread-lame-dough-cutter-bench-scrape",
           "price": 24.95,
           "original_price": null,
@@ -189,6 +358,30 @@
           "checked": "2026-11-30",
           "image": "/gifts/horror-fan-scribner-it-special-edition-a-novel-used-like-new-.webp",
           "image_kind": "cut"
+        },
+        {
+          "name": "Death for Dinner Horror Movie Cookbook",
+          "brand": "Rock Point",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/death-for-dinner-horror-movie-cookbook",
+          "price": 25,
+          "original_price": null,
+          "why": "Sixty plant-based horror-inspired recipes for a fan who loves movie nights and cooking.",
+          "checked": "2026-11-30",
+          "image": "/gifts/horror-fan-rock-point-death-for-dinner-horror-movie-cookbook.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Cocktails from the Crypt: Horror Film Libations",
+          "brand": "Uncommon Goods",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/cocktails-from-the-crypt-horror-film-libations",
+          "price": 24,
+          "original_price": null,
+          "why": "Sixty horror-themed cocktails paired with films and trivia for a movie marathon.",
+          "checked": "2026-11-30",
+          "image": "/gifts/horror-fan-uncommon-goods-cocktails-from-the-crypt-horror-fil.webp",
+          "image_kind": "cut"
         }
       ]
     },
@@ -197,7 +390,44 @@
       "title": "For the commuter who's always plugged in",
       "blurb": "Small tech that makes the trip better.",
       "icon": "M4 5h16v11H4zM2 19h20",
-      "gifts": []
+      "gifts": [
+        {
+          "name": "AirPods Pro 3",
+          "brand": "Apple",
+          "store": "Apple",
+          "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
+          "price": 249,
+          "original_price": null,
+          "why": "Strong noise cancelling and an in-ear fit for long, noisy commutes.",
+          "checked": "2026-11-30",
+          "image": "/gifts/commuter-apple-airpods-pro-3.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Anker MagGo 2 Pro Magnetic Power Bank (10K, Qi2 25W, Active Cooling)",
+          "brand": "Anker",
+          "store": "Anker",
+          "url": "https://www.anker.com/products/a110r-qi2-maggo-2-pro-magnetic-power-bank",
+          "price": 85.99,
+          "original_price": 109.99,
+          "why": "Magnetic battery that tops up an iPhone wirelessly between train stops.",
+          "checked": "2026-11-30",
+          "image": "/gifts/commuter-anker-anker-maggo-2-pro-magnetic-power-bank-10k-qi.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Peak Design Tech Pouch Small (Coyote X-Pac)",
+          "brand": "Peak Design",
+          "store": "The Camera Company",
+          "url": "https://www.cameracompany.com/products/peak-design-tech-pouch-small-coyote-small-coyote-x-pac",
+          "price": 29.97,
+          "original_price": 49.95,
+          "why": "Keeps chargers, cables and earbud cases tidy in a work bag.",
+          "checked": "2026-11-30",
+          "image": "/gifts/commuter-peak-design-peak-design-tech-pouch-small-coyote-x-.webp",
+          "image_kind": "cut"
+        }
+      ]
     }
   ]
 }
