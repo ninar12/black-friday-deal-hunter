@@ -32,6 +32,9 @@ function Icon({ d }) {
   return (<svg className="caticon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d={d} /></svg>);
 }
 
+const letters = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const sameName = (a, b) => { const x = letters(a), y = letters(b); return !!x && !!y && (x.includes(y) || y.includes(x)); };
+
 function Gift({ g }) {
   const pct = g.original_price ? Math.round(((g.original_price - g.price) / g.original_price) * 100) : null;
   return (
@@ -41,7 +44,7 @@ function Gift({ g }) {
         {pct ? <span className="gift-off">-{pct}%</span> : null}
       </a>
       <div className="gift-body">
-        <p className="gift-store">{g.brand && g.brand.toLowerCase() !== g.store.toLowerCase() ? <>{g.brand} <span>at {g.store}</span></> : g.store}{g.pick ? <span className="gift-pick"> · ★ Nina’s pick</span> : null}</p>
+        <p className="gift-store">{g.brand && !sameName(g.brand, g.store) ? <>{g.brand} <span>at {g.store}</span></> : g.store}{g.pick ? <span className="gift-pick"> · ★ Nina’s pick</span> : null}</p>
         <h3 className="gift-name">{g.name}</h3>
         {g.why ? <p className="gift-why">{g.why}</p> : null}
         <p className="gift-price"><b>{money(g.price)}</b>{g.original_price ? <s>{money(g.original_price)}</s> : null}</p>

@@ -10,7 +10,7 @@
 //   DRY_RUN=1 ...                       print only
 import fs from "node:fs";
 import path from "node:path";
-import { cleanUrl, confirmGift, findGiftIdeas, giftUsage, pool, UNCHECKABLE } from "../lib/gifts.mjs";
+import { cleanUrl, confirmGift, findGiftIdeas, giftUsage, pool, UNCHECKABLE, lastText } from "../lib/gifts.mjs";
 import { bestCutout } from "../lib/cutout.mjs";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
@@ -69,7 +69,7 @@ for (const person of guide.people) {
   // 1. Nina's own links first, then gifts already in the guide (re-checked, free).
   const seedUrls = person.items.filter((x) => /^https?:\/\//.test(x)).map((u) => ({ url: u, seed: true }));
   addUnique(gifts, await confirmAll(seedUrls, person));
-  const kept = (before?.gifts || []).filter((g) => !gifts.some((x) => x.url === g.url)).map((g) => ({ ...g, old: g }));
+  const kept = (before?.gifts || []).filter((g) => !gifts.some((x) => x.url === g.url) && !/\bused\b/i.test(g.name) && !UNCHECKABLE.some((d) => g.url.includes(d))).map((g) => ({ ...g, old: g }));
   addUnique(gifts, await confirmAll(kept, person));
   // 2. Ask the gift finder for the rest.
   const ideas = person.items.filter((x) => !/^https?:\/\//.test(x));
@@ -86,8 +86,9 @@ ${have ? `Already in the guide (don't repeat): ${have}.` : ""}
 ${avoid ? `Our price checker can't open these stores' pages, so pick other stores: ${avoid}.` : ""}
 Search first. Return ${need + 3} to ${need + 5} gifts.`;
     let found = [];
-    try { found = await findGiftIdeas(prompt, { maxSearches: 5, maxTokens: 8000, fast: false }); } catch (e) { console.log("gift finder failed:", e.message); break; }
+    try { found = await findGiftIdeas(prompt, { maxSearches: 5, maxTokens: 16000, fast: false }); } catch (e) { console.log("gift finder failed:", e.message); break; }
     console.log(`finder round ${round + 1}: ${found.length} ideas`);
+    if (found.length < 3) console.log("  finder said:", JSON.stringify(lastText().slice(0, 300)));
     const fresh = found.filter(checkable).filter((g) => !gifts.some((x) => nameKey(x.name) === nameKey(g.name) || x.url === cleanUrl(g.url)));
     const n0 = skips.length;
     addUnique(gifts, await confirmAll(fresh, person));
