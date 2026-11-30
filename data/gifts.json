@@ -286,6 +286,20 @@
           "pick": true
         },
         {
+          "name": "Heated Wearable Blanket",
+          "brand": "Sharper Image",
+          "store": "Sharper Image",
+          "url": "https://sharperimage.com/products/heated-wearable-blanket-by-sharper-image",
+          "price": 90.99,
+          "original_price": 129.99,
+          "why": "Sleeves and foot pocket, with a Black Friday code on the brand's own site.",
+          "checked": "2026-11-30",
+          "want": "wearable heated blanket (a blanket you wear, with sleeves or a hood, that heats up; e.g. Brookstone, Beautyrest, Sunbeam, Bedsure, Serta, Shavel, Uncommon Goods, Kohl's)",
+          "image": "/gifts/homebody-sharper-image-heated-wearable-blanket.webp",
+          "image_kind": "photo",
+          "pick": true
+        },
+        {
           "name": "Personalized Book Nook Reading Valet",
           "brand": "Uncommon Goods",
           "store": "Uncommon Goods",
@@ -437,6 +451,63 @@
           "why": "Stoneware set for pies, cakes and roasts, with a nonstick glaze.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-le-creuset-heritage-3-piece-rectangular-baking-dis.webp",
+          "image_kind": "plain"
+        }
+      ]
+    },
+    {
+      "id": "host",
+      "title": "For the friend who loves to host",
+      "blurb": "Pretty things for the table and the bar cart.",
+      "icon": "M4 14h16M6 14l1 6h10l1-6M9 10c0-2 1-3 3-3s3 1 3 3M12 4v3",
+      "gifts": [
+        {
+          "name": "Tunisian Tiled Snack Tray",
+          "brand": null,
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/tunisian-tiled-snack-tray",
+          "price": 30,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/host-tunisian-tiled-snack-tray.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Ceramic Nonstick Always Pan 12.5\"",
+          "brand": "Our Place",
+          "store": "Our Place",
+          "url": "https://fromourplace.com/products/large-always-pan?_psid=1a4de2a1e",
+          "price": 115,
+          "original_price": null,
+          "why": "One pan for braising, serving and sautéing, handy for cooking for a crowd.",
+          "checked": "2026-11-30",
+          "image": "/gifts/host-our-place-ceramic-nonstick-always-pan-12-5.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Viking 7-Piece Acacia Wood Slate Cheese Board Set",
+          "brand": "Viking Culinary Products",
+          "store": "Viking Culinary Products",
+          "url": "https://www.vikingculinaryproducts.com/products/viking-acacia-2-piece-paddle-and-cutting-board-serving-set",
+          "price": 59.99,
+          "original_price": 179.99,
+          "why": "A full board set with slate insert, ramekins and knives for hosting spreads.",
+          "checked": "2026-11-30",
+          "image": "/gifts/host-viking-culinary-products-viking-7-piece-acacia-woo.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Swirl Speckle Graphite 16 Piece Dinnerware Set, Service for 4",
+          "brand": "Mikasa",
+          "store": "Mikasa",
+          "url": "https://www.mikasa.com/products/swirl-speckle-graphite-16-piece-dinnerware-set-service-for-4?_psid=f288af218",
+          "price": 69.99,
+          "original_price": null,
+          "why": "A full place setting for four that suits a host who entertains often.",
+          "checked": "2026-11-30",
+          "image": "/gifts/host-mikasa-swirl-speckle-graphite-16-piece-dinnerware-.webp",
           "image_kind": "plain"
         }
       ]
