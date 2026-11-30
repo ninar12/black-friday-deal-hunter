@@ -8,9 +8,6 @@ on:
         description: "Only rebuild these people (ids from data/gift-guide.json, comma separated). Leave empty for all."
         required: false
         default: ""
-  push:
-    branches: [claude/project-thread-52842j]
-    paths: [data/gift-guide.json, scripts/gifts.mjs, lib/gifts.mjs]
 permissions:
   contents: write
 concurrency:
