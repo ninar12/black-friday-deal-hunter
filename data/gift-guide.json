@@ -1,5 +1,5 @@
 {
-  "_about": "The default gift guide. Each person gets the gifts listed here (a link, or a short description the gift finder turns into a real product page), topped up to 'target' with its own ideas. Edit freely; scripts/gifts.mjs rebuilds data/gifts.json and only keeps gifts whose product page opens and shows the price.",
+  "_about": "The default gift guide. Each person gets the gifts listed here (a link, or a short description the gift finder turns into a real product page), topped up to 'target' with its own ideas. Edit freely; scripts/gifts.mjs rebuilds data/gifts.json and only keeps gifts whose product page opens and shows the price. 'skip' lists gift names to leave out (e.g. a picture that doesn't cut out well).",
   "target": 6,
   "people": [
     {
@@ -13,6 +13,9 @@
         "a 100% mulberry silk pillowcase (e.g. Slip or Blissy)",
         "a plush robe (e.g. Barefoot Dreams CozyChic robe or Parachute cloud cotton robe)",
         "a calming candle or bath soak set"
+      ],
+      "skip": [
+        "CozyChic Lite Ribbed Robe"
       ]
     },
     {
@@ -53,6 +56,9 @@
         "UGG Tasman or Scuffette slippers",
         "Kindle Paperwhite",
         "a heated mug or mug warmer"
+      ],
+      "skip": [
+        "Book Nook Reading Valet, Original"
       ]
     },
     {

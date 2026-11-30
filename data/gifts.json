@@ -8,18 +8,6 @@
       "icon": "M4 18c3-6 13-6 16 0M8 10a4 4 0 008 0 4 4 0 00-8 0",
       "gifts": [
         {
-          "name": "CozyChic Lite Ribbed Robe",
-          "brand": "Barefoot Dreams",
-          "store": "Shopcharlottesweb",
-          "url": "https://shopcharlottesweb.com/products/ccl-heathered-ribbed-robe",
-          "price": 124,
-          "original_price": null,
-          "why": "Plush, machine-washable robe for slow weekend mornings and easy evenings in.",
-          "checked": "2026-11-30",
-          "image": "/gifts/mom-relax-barefoot-dreams-cozychic-lite-ribbed-robe.webp",
-          "image_kind": "cut"
-        },
-        {
           "name": "Let's Celebrate Bath Gift Set",
           "brand": "ULTA Beauty Collection",
           "store": "Ulta",
@@ -81,7 +69,7 @@
         },
         {
           "name": "Warming Joy Luxury Gift Set",
-          "brand": "Tea Forté",
+          "brand": "Tea Fort\u00e9",
           "store": "Tea Forte",
           "url": "https://teaforte.com/products/tea-gifts-warming-joy-luxury-gift-set-610995",
           "price": 45,
@@ -284,18 +272,6 @@
       "blurb": "Blankets, slippers and long nights in.",
       "icon": "M4 11l8-7 8 7v9H4zM10 20v-5h4v5",
       "gifts": [
-        {
-          "name": "Book Nook Reading Valet, Original",
-          "brand": "Uncommon Goods",
-          "store": "Uncommon Goods",
-          "url": "https://www.uncommongoods.com/product/book-nook-reading-valet",
-          "price": 39.99,
-          "original_price": 50,
-          "why": "Holds a book, glasses, drink and phone for reading in bed or a chair.",
-          "checked": "2026-11-30",
-          "image": "/gifts/homebody-uncommon-goods-book-nook-reading-valet-original.webp",
-          "image_kind": "cut"
-        },
         {
           "name": "Personalized Book Nook Reading Valet",
           "brand": "Uncommon Goods",

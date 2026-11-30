@@ -11,3 +11,8 @@ Every Black Friday deal in one searchable place: search, guide pills, category /
 ## Setup
 1. `npm install` then `npm run dev`.
 2. Set `ANTHROPIC_API_KEY` in Vercel (Project → Settings → Environment Variables) for live search, and as a GitHub Actions secret for the daily hunt.
+
+## Gift guide (/gifts)
+- `data/gift-guide.json`: who the default guide is for, with links or short ideas per person (`skip` leaves out a gift by name).
+- `scripts/gifts.mjs` (workflow **Gift guide**): opens every gift's product page and keeps it only if the price is printed there, makes the product picture's plain backdrop transparent (`public/gifts/`), and asks the AI gift finder to fill gaps. The daily run only re-checks (free); run it by hand to find new gifts.
+- `/api/gifts`: the live gift finder (same bot limits as live search, via `lib/limits.mjs`). Pictures go through `/api/gift-image`, which only serves signed links.

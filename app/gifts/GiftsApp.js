@@ -40,7 +40,7 @@ function Gift({ g }) {
   return (
     <article className="gift">
       <a className="gift-pic stretch" href={g.url} target="_blank" rel="noopener noreferrer" aria-label={`${g.name} at ${g.store}`}>
-        {g.image ? <img src={g.image} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} /> : null}
+        <span className="gift-frame">{g.image ? <img src={g.image} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} /> : null}</span>
         {pct ? <span className="gift-off">-{pct}%</span> : null}
       </a>
       <div className="gift-body">

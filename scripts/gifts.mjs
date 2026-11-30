@@ -42,8 +42,10 @@ async function confirmAll(cands, person) {
   return ok;
 }
 
+let skipNames = [];
 function addUnique(list, more) {
   for (const g of more) {
+    if (skipNames.some((s) => String(g.name).toLowerCase().includes(s.toLowerCase()))) continue;
     if (list.length >= MAX) break;
     if (list.some((x) => x.url === g.url || nameKey(x.name) === nameKey(g.name))) continue;
     list.push(g);
@@ -66,6 +68,7 @@ for (const person of guide.people) {
   if (ONLY.length && !ONLY.includes(person.id)) { if (before) out.people.push(before); continue; }
   console.log(`\n== ${person.title}`);
   const gifts = [];
+  skipNames = person.skip || [];
   // Ideas whose page we can't open are dropped before checking.
   const checkable = (g) => !UNCHECKABLE.some((d) => (cleanUrl(g.url) || "").includes(d));
   // 1. Nina's own links first, then gifts already in the guide (re-checked, free).
