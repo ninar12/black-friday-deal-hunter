@@ -172,6 +172,19 @@ function SharedList({ list, onSave, onClose }) {
   );
 }
 
+// "Make it more…" box: nudges a guide ("he's more into traveling") and gets a sharper one.
+function Tweak({ onTweak, left, busy, label = "Make it more specific", hint = "e.g. they’re more into traveling" }) {
+  const [t, setT] = useState("");
+  const go = (e) => { e.preventDefault(); if (t.trim().length >= 3 && !busy) { onTweak(t.trim()); setT(""); } };
+  return (
+    <form className="tweak" onSubmit={go}>
+      <input value={t} onChange={(e) => setT(e.target.value)} maxLength={120} placeholder={hint} aria-label={label} />
+      <button type="submit" className="mini" disabled={busy || t.trim().length < 3}>{label}</button>
+      {left != null ? <span className="tweak-left">{left} {left === 1 ? "tweak" : "tweaks"} left</span> : null}
+    </form>
+  );
+}
+
 export default function GiftsApp({ people = [], updated }) {
   const [who, setWho] = useState("");
   const [budget, setBudget] = useState("any");
@@ -186,6 +199,7 @@ export default function GiftsApp({ people = [], updated }) {
   const closeShared = () => { setShared(null); const u = new URL(window.location.href); u.searchParams.delete("list"); window.history.replaceState(null, "", u.pathname + u.search + u.hash); };
   const [ownerKey, setOwnerKey] = useState("");
   const [used, setUsed] = useState(false);
+  const [tweaksLeft, setTweaksLeft] = useState(3);
   const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
   useEffect(() => {
     setExamples([...EXAMPLES].sort(() => Math.random() - 0.5).slice(0, 5));
@@ -195,32 +209,37 @@ export default function GiftsApp({ people = [], updated }) {
     if (k) { store.set("bfh-owner-key", k); url.searchParams.delete("key"); window.history.replaceState(null, "", url.pathname + url.search + url.hash); }
     setOwnerKey(k || store.get("bfh-owner-key") || "");
     setUsed(store.get("bfh-gift-used") === "1");
+    const tl = store.get("bfh-gift-tweaks"); if (tl != null && !Number.isNaN(Number(tl))) setTweaksLeft(Number(tl));
     const sl = url.searchParams.get("list");
     if (sl) setShared(readShared(sl));
     // Bring back the visitor's saved gift guide.
-    try { const saved = JSON.parse(store.get("bfh-gift-guide") || "null"); if (saved?.gifts?.length) setState({ status: "done", gifts: saved.gifts, asked: saved.asked, error: "" }); } catch {}
+    try { const saved = JSON.parse(store.get("bfh-gift-guide") || "null"); if (saved?.gifts?.length) setState({ status: "done", gifts: saved.gifts, asked: saved.asked, base: saved.base || saved.asked, error: "" }); } catch {}
   }, []);
   const locked = used && !ownerKey;
+  const canTweak = !!ownerKey || !used || tweaksLeft > 0;
 
-  async function find(text = who, b = budget) {
+  async function find(text = who, b = budget, refine = "") {
     const q = text.trim();
-    if (q.length < 3 || state.status === "loading" || locked) return;
-    setWho(q);
-    setState({ status: "loading", gifts: [], asked: q, error: "" });
+    if (q.length < 3 || state.status === "loading" || (refine ? !canTweak : locked)) return;
+    const asked = refine ? `${q}, ${refine}` : q;
+    if (!refine) setWho(q);
+    const prev = state;
+    setState({ status: "loading", gifts: [], asked, base: q, error: "" });
     setTimeout(() => results.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
     try {
-      const r = await fetch("/api/gifts", { method: "POST", headers: { "content-type": "application/json", ...(ownerKey ? { "x-owner-key": ownerKey } : {}) }, body: JSON.stringify({ who: q, budget: b }) });
+      const r = await fetch("/api/gifts", { method: "POST", headers: { "content-type": "application/json", ...(ownerKey ? { "x-owner-key": ownerKey } : {}) }, body: JSON.stringify({ who: q, budget: b, refine }) });
       const j = await r.json().catch(() => ({}));
       if (j.used) { setUsed(true); store.set("bfh-gift-used", "1"); }
+      if (typeof j.refinesLeft === "number") { setTweaksLeft(j.refinesLeft); store.set("bfh-gift-tweaks", String(j.refinesLeft)); }
       if (j.gifts?.length) {
-        setState({ status: "done", gifts: j.gifts, asked: q, error: "" });
-        store.set("bfh-gift-guide", JSON.stringify({ asked: q, gifts: j.gifts }));
+        setState({ status: "done", gifts: j.gifts, asked, base: q, error: "" });
+        store.set("bfh-gift-guide", JSON.stringify({ asked, base: q, gifts: j.gifts }));
         if (!j.owner) { setUsed(true); store.set("bfh-gift-used", "1"); }
       } else if (j.used) {
         // Already used: keep showing their saved guide, with the note.
-        setState((s) => ({ ...s, status: "done", error: j.error }));
+        setState(prev.gifts?.length ? { ...prev, status: "done", error: j.error } : { status: "done", gifts: [], asked, base: q, error: j.error });
       } else {
-        setState({ status: "done", gifts: [], asked: q, error: j.error || "" });
+        setState({ status: "done", gifts: [], asked, base: q, error: j.error || "" });
       }
     } catch {
       setState({ status: "done", gifts: [], asked: q, error: "The gift finder hit a snag. Try again in a minute." });
@@ -285,7 +304,9 @@ export default function GiftsApp({ people = [], updated }) {
               <h2>Gifts for “{state.asked}”</h2>
               <p>{state.gifts.length ? `${state.gifts.length} ${state.gifts.length === 1 ? "gift" : "gifts"}, each with its product page and a checked price.` : state.error || "We couldn’t confirm a price on any product page for that one. Try describing them another way, or pick a different budget."}</p>
             </div>
+            {state.gifts.length && state.error ? <p className="gift-status">{state.error}</p> : null}
             {state.gifts.length ? <div className="grid gift-grid">{state.gifts.map((g) => <Gift key={g.url} g={g} saved={L.isSaved(g.url)} onSave={heart} />)}</div> : null}
+            {state.gifts.length && canTweak ? <Tweak onTweak={(t) => find(state.asked, budget, t)} left={ownerKey ? null : used ? tweaksLeft : null} busy={state.status === "loading"} /> : null}
           </>
         ) : null}
       </section>
@@ -297,6 +318,7 @@ export default function GiftsApp({ people = [], updated }) {
             <p>{p.blurb}</p>
             {locked ? null : <button type="button" className="mini more" onClick={() => find(p.title.replace(/^For /, ""))}>More ideas like this</button>}
           </div>
+          {canTweak ? <Tweak onTweak={(t) => find(p.title.replace(/^For /, ""), budget, t)} left={ownerKey ? null : used ? tweaksLeft : null} busy={state.status === "loading"} label="Make it more" /> : null}
           <div className="grid gift-grid">{p.gifts.map((g) => <Gift key={g.url} g={g} saved={L.isSaved(g.url)} onSave={heart} />)}</div>
         </section>
       ))}

@@ -410,3 +410,12 @@ h3.quiet { height: 0; margin: 0; padding: 0; overflow: visible; font-size: 0; li
 @media (max-width: 640px) { .gifts-page .go-at { display: none; } }
 .pick-dot { font-style: normal; }
 @media (max-width: 640px) { .pick-dot { display: none; } .gifts-page .gift-results .for-head h2 { font-size: 18px; } }
+/* "Make it more…" tweak box under a guide */
+.tweak { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: -4px 0 18px; padding: 0 16px; }
+.tweak .mini { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.tweak input { flex: 1 1 220px; max-width: 360px; font: inherit; font-size: 14px; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 6px 2px; outline: none; }
+.tweak input:focus { border-bottom-color: var(--ink); }
+.tweak .mini[disabled] { opacity: .45; text-decoration: none; cursor: default; }
+.tweak-left { font-size: 11px; color: var(--mute); }
+.gift-results .tweak { margin-top: 18px; }
+@media (max-width: 640px) { .tweak { margin: 0 0 12px; gap: 8px; padding: 0 10px; } .tweak input { flex-basis: 100%; max-width: none; font-size: 16px; } }

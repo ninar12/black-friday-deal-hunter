@@ -308,6 +308,124 @@
       ]
     },
     {
+      "id": "working-woman",
+      "title": "For the working woman",
+      "blurb": "Polished, practical and a little treat for the 9 to 5.",
+      "icon": "M4 8h16v11H4zM9 8V5h6v3",
+      "gifts": [
+        {
+          "name": "Avenue Tote Bundle Espresso Suede",
+          "brand": "Poppy & Peonies US",
+          "store": "Poppy & Peonies",
+          "url": "https://us.poppyandpeonies.com/products/avenue-tote-bundle-espresso-suede",
+          "price": 75,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/working-woman-poppy-peonies-us-avenue-tote-bundle-espresso-suede.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Incipio Portable Lap Desk (Oak)",
+          "brand": "Incipio",
+          "store": "Incipio",
+          "url": "https://incipio.com/products/icpca1527-gry",
+          "price": 29.99,
+          "original_price": null,
+          "why": "Oak finish, cushion base, built-in mouse pad and tablet slots.",
+          "checked": "2026-11-30",
+          "want": "Incipio portable lap desk with cushion base, oak (or the same lap desk from a store we can check)",
+          "image": "/gifts/working-woman-incipio-incipio-portable-lap-desk-oak.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "Hollywood Superstar Glow Kit, Blush and Glow Gift Set",
+          "brand": "Charlotte Tilbury",
+          "store": "Ulta",
+          "url": "https://www.ulta.com/p/hollywood-superstar-glow-kit-blush-glow-gift-set-pimprod2062304?sku=2662328",
+          "price": 22.4,
+          "original_price": 32,
+          "why": "A quick blush and highlight set for a polished look on busy mornings.",
+          "checked": "2026-11-30",
+          "image": "/gifts/working-woman-charlotte-tilbury-hollywood-superstar-glow-kit-blu.webp",
+          "image_kind": "cut"
+        }
+      ]
+    },
+    {
+      "id": "home-spa",
+      "title": "For the home spa lover",
+      "blurb": "Facials, glow and quiet time without leaving the house.",
+      "icon": "M12 3c3 4 5 7 5 10a5 5 0 01-10 0c0-3 2-6 5-10z",
+      "gifts": [
+        {
+          "name": "TheraFace Mask Glo LED light mask",
+          "brand": "Therabody",
+          "store": "Therabody",
+          "url": "https://www.therabody.com/products/theraface-mask-glo-led-light-mask",
+          "price": 279.99,
+          "original_price": 379.99,
+          "why": "Buying direct from the maker, with a 30-day return window and 1-year warranty.",
+          "checked": "2026-11-30",
+          "want": "TheraFace Mask Glo by Therabody, from therabody.com",
+          "image": "/gifts/home-spa-therabody-theraface-mask-glo-led-light-mask.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "TheraFace Depuffing Wand, White",
+          "brand": "Therabody",
+          "store": "Therabody",
+          "url": "https://www.therabody.com/products/theraface-depuffing-wand",
+          "price": 119.99,
+          "original_price": 169.99,
+          "why": "Cold and heat settings for puffy eyes, with a travel cap for trips.",
+          "checked": "2026-11-30",
+          "image": "/gifts/home-spa-therabody-theraface-depuffing-wand-white.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "Ice Roller & Gua Sha Set",
+          "brand": "Plantifique",
+          "store": "Plantifique",
+          "url": "https://plantifique.com/products/ice-roller-gua-sha-set",
+          "price": 22.95,
+          "original_price": 32.99,
+          "why": "Stainless steel duo for cooling puffiness and a sculpting facial massage.",
+          "checked": "2026-11-30",
+          "image": "/gifts/home-spa-plantifique-ice-roller-gua-sha-set.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "LED Light Therapy Face Mask, 7 Mode",
+          "brand": "Lovery",
+          "store": "Lovery",
+          "url": "https://lovery.com/products/led-light-therapy-face-mask",
+          "price": 99.5,
+          "original_price": 199,
+          "why": "Hands-free light therapy mask that fits a full home facial routine.",
+          "checked": "2026-11-30",
+          "image": "/gifts/home-spa-lovery-led-light-therapy-face-mask-7-mode.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Terry Cloth Spa Wrap - White",
+          "brand": "Luxury Spa Robes",
+          "store": "Luxury Spa Robes",
+          "url": "https://luxurysparobes.com/products/terry-cloth-spa-wrap-white?_psid=7cdafd54b",
+          "price": 58,
+          "original_price": null,
+          "why": "Lightweight terry wrap for after the bath, while the face mask sets.",
+          "checked": "2026-11-30",
+          "image": "/gifts/home-spa-luxury-spa-robes-terry-cloth-spa-wrap-white.webp",
+          "image_kind": "plain"
+        }
+      ]
+    },
+    {
       "id": "good-smells",
       "title": "For the one who loves good smells",
       "blurb": "A home that smells like a nice hotel.",
@@ -603,6 +721,19 @@
           "pick": true
         },
         {
+          "name": "Sur La Table Pastry Blender and Cutter",
+          "brand": "Sur La Table",
+          "store": "Sur La Table",
+          "url": "https://www.surlatable.com/product/sur-la-table-pastry-blender-and-cutter/7210669",
+          "price": 21.95,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/baker-sur-la-table-sur-la-table-pastry-blender-and-cutte.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
           "name": "Kale & Herb Razor",
           "brand": null,
           "store": "Uncommon Goods",
@@ -612,6 +743,34 @@
           "why": null,
           "checked": "2026-11-30",
           "image": "/gifts/baker-kale-herb-razor.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "Sur La Table Stainless Steel Bench Scraper",
+          "brand": "Sur La Table",
+          "store": "Sur La Table",
+          "url": "https://www.surlatable.com/product/sur-la-table-stainless-steel-bench-scraper/289637",
+          "price": 12.86,
+          "original_price": 12.95,
+          "why": "Sturdy 6 by 4 inch blade, well reviewed, and a good everyday dough tool.",
+          "checked": "2026-11-30",
+          "want": "a stainless steel bench scraper (e.g. OXO Good Grips or Sur La Table)",
+          "image": "/gifts/baker-sur-la-table-sur-la-table-stainless-steel-bench-sc.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "FRP-1 Maple French Rolling Pin, 20.5 in",
+          "brand": "J.K. Adams",
+          "store": "Kitchen & Company",
+          "url": "https://kitchenandcompany.com/products/j-k-adams-20-5-french-rolling-pin",
+          "price": 19.99,
+          "original_price": null,
+          "why": "The classic French dowel from a Vermont maker, favored by bakers for generations.",
+          "checked": "2026-11-30",
+          "want": "a wooden French rolling pin (e.g. J.K. Adams or Sur La Table)",
+          "image": "/gifts/baker-j-k-adams-frp-1-maple-french-rolling-pin-20-5-in.webp",
           "image_kind": "plain",
           "pick": true
         },
@@ -649,30 +808,6 @@
           "why": "A proven loaf setup: double Dutch oven, scrub brush and heat-safe potholders.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-lodge-bread-baking-set.webp",
-          "image_kind": "plain"
-        },
-        {
-          "name": "10.35 Inch Enameled Cast Iron Bread Oven, Oyster",
-          "brand": "Lodge",
-          "store": "Lodge Cast Iron",
-          "url": "https://www.lodgecastiron.com/products/enameled-cast-iron-bread-oven",
-          "price": 79.9,
-          "original_price": 99.95,
-          "why": "A round enameled oven that holds steam for a crisp, bakery-style crust.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-lodge-10-35-inch-enameled-cast-iron-bread-oven-oys.webp",
-          "image_kind": "plain"
-        },
-        {
-          "name": "Heritage 3-Piece Rectangular Baking Dish Set",
-          "brand": "Le Creuset",
-          "store": "Lecreusetusa",
-          "url": "https://lecreusetusa.com/product/heritage-3-piece-rectangular-baking-dish-set-le-creuset-st0098/",
-          "price": 62.1,
-          "original_price": 207,
-          "why": "Stoneware set for pies, cakes and roasts, with a nonstick glaze.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-le-creuset-heritage-3-piece-rectangular-baking-dis.webp",
           "image_kind": "plain"
         }
       ]
