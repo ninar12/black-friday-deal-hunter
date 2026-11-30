@@ -368,3 +368,45 @@ h3.quiet { height: 0; margin: 0; padding: 0; overflow: visible; font-size: 0; li
 @media (max-width: 640px) { .tb-left, .tb-right { gap: 14px; } .ml-new input { width: 150px; } }
 .tb-list { white-space: nowrap; }
 @media (max-width: 640px) { .tb-right .tb-wide { display: none; } }
+.gift-results .for-head { position: relative; padding-right: 44px; }
+.close-x { position: absolute; top: 0; right: 16px; z-index: 2; width: 32px; height: 32px; font-size: 26px; line-height: 1; color: var(--mute); }
+.close-x:hover { color: var(--ink); }
+.gift-go .reopen { display: block; margin: 12px auto 0; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Gift guide on phones: one-line scrollers, tighter type, compact cards. */
+@media (max-width: 640px) {
+  .gifts-page .hero { padding: 24px 16px 12px; }
+  .gifts-page .eyebrow { font-size: 11px; margin-bottom: 10px; }
+  .gifts-page .search input { font-size: 22px; padding: 10px 32px 10px 0; }
+  .gifts-page .budgets, .gifts-page .pills, .gifts-page .for-nav, .ml-tabs {
+    flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none;
+    margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px;
+  }
+  .gifts-page .budgets::-webkit-scrollbar, .gifts-page .pills::-webkit-scrollbar, .gifts-page .for-nav::-webkit-scrollbar, .ml-tabs::-webkit-scrollbar { display: none; }
+  .gifts-page .budgets { gap: 18px; margin-top: 12px; }
+  .gifts-page .budgets .chip, .gifts-page .pill, .gifts-page .for-nav a, .ml-tabs .chip { flex: 0 0 auto; white-space: nowrap; }
+  .gifts-page .pill { font-size: 13px; padding: 6px 12px; }
+  .gifts-page .gift-go { margin-top: 14px; }
+  .gifts-page .for-nav { gap: 18px; margin-top: 18px; padding-top: 12px; padding-bottom: 4px; }
+  .gifts-page .for-nav a { font-size: 12px; }
+  .gifts-page .for { margin-top: 28px; }
+  .gifts-page .for-head { flex-direction: column; align-items: flex-start; gap: 4px; padding-bottom: 10px; }
+  .gifts-page .for-head h2 { font-size: 20px; gap: 8px; }
+  .gifts-page .for-head h2 .caticon { width: 18px; height: 18px; }
+  .gifts-page .for-head p { margin: 0; font-size: 14px; }
+  .gifts-page .gift-results .for-head { padding-right: 52px; }
+  .close-x { top: -4px; width: 40px; height: 40px; }
+  .gifts-page .gift-why { display: none; }
+  .gifts-page .gift-store { font-size: 11px; }
+  .gifts-page .gift-pick { display: block; }
+  .gifts-page .gift .go { font-size: 12px; }
+  .gift-heart { top: 6px; right: 6px; padding: 6px; }
+  .gift-off { top: 8px; left: 8px; font-size: 11px; }
+  .my-list { margin-top: 20px; }
+  .ml-head h2 { font-size: 20px; }
+  .ml-bar { flex-direction: column; align-items: flex-start; }
+  .add-gift { margin: 20px 16px 0; }
+}
+@media (max-width: 640px) { .gifts-page .go-at { display: none; } }
+.pick-dot { font-style: normal; }
+@media (max-width: 640px) { .pick-dot { display: none; } .gifts-page .gift-results .for-head h2 { font-size: 18px; } }

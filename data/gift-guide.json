@@ -12,6 +12,7 @@
         "https://www.amazon.com/dp/B09GKQFTBC",
         "https://pura.com/products/pura-plus",
         "must: a Negative Underwear sleep or lounge piece on sale (e.g. a robe, slip, or pajama set), from negativeunderwear.com",
+        "must: a well-reviewed shiatsu foot massager with heat (e.g. Cloud Massage, Renpho, Nekteck, Medisana, Homedics, Brookstone), from a store we can check",
         "a 100% mulberry silk pillowcase (e.g. Slip or Blissy)",
         "a plush robe (e.g. Barefoot Dreams CozyChic robe or Parachute cloud cotton robe)",
         "a calming candle or bath soak set"
@@ -37,14 +38,17 @@
     {
       "id": "beauty-lover",
       "title": "For the beauty lover",
-      "blurb": "Cult favorites in giftable sets.",
+      "blurb": "Allure Best of Beauty winners, in giftable sizes.",
       "icon": "M10 3h4v6h-4zM8 9h8v12H8z",
-      "brief": "someone who loves skincare, makeup and fragrance",
+      "brief": "someone who loves skincare, makeup and fragrance; only pick products that won Allure's 2026 Best of Beauty awards",
       "items": [
-        "Laneige Lip Sleeping Mask or a lip set",
-        "a Sol de Janeiro fragrance mist gift set",
-        "a Rare Beauty Soft Pinch liquid blush",
-        "a heatless curling or hair tool set"
+        "must: an Allure Best of Beauty 2026 winning lip product (balm, gloss, oil or lipstick), sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning face moisturizer or serum, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning fragrance or body mist, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning hair care or hair tool, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning blush, bronzer or highlighter, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning mascara or eye makeup, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: an Allure Best of Beauty 2026 winning body care (body wash, lotion or oil), sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)"
       ]
     },
     {
@@ -56,10 +60,24 @@
       "items": [
         "must: Pura Home Plus smart home fragrance diffuser, from pura.com",
         "must: Hotel Collection Cabana scent (the diffuser oil or a Cabana candle/diffuser set), from hotelcollection.com",
-        "must: Missing Person body oil, from the brand's own site",
         "a luxury candle (e.g. Boy Smells, Diptyque, Otherland, Homesick)",
         "a reed diffuser or room spray",
         "a perfume discovery or sampler set"
+      ],
+      "hand": [
+        {
+          "name": "Missing Person Body Oil",
+          "brand": "Phlur",
+          "store": "Free People",
+          "url": "https://www.freepeople.com/shop/phlur-body-oil/",
+          "price": 45,
+          "original_price": null,
+          "why": "Phlur's cult skin-scent in a 4 oz body oil: soft, warm and close to the skin. Pick the Missing Person scent.",
+          "checked": "2026-11-30",
+          "images": [
+            "https://images.urbndata.com/is/image/FreePeople/96975388_002_b"
+          ]
+        }
       ]
     },
     {
@@ -87,7 +105,7 @@
       "icon": "M3 18v-6h18v6M3 14h18M6 12V9h5v3",
       "brief": "someone always lounging in bed, or who needs better sleep",
       "items": [
-        "must: SKIMS long sleeve pajama or sleep set, from skims.com",
+        "https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-blue-quartz-snowflake",
         "must: memory foam mattress topper (well reviewed, e.g. Tempur-Pedic, Tuft & Needle, ViscoSoft, Sleep Number, Lucid, Linenspa, Brooklinen)",
         "a silk sleep mask or weighted eye mask",
         "a sunrise alarm clock or sound machine (e.g. Hatch, Loftie)",
@@ -95,7 +113,8 @@
         "a breakfast-in-bed tray or bed reading pillow"
       ],
       "skip": [
-        "Women's Bamboo Stretch-Knit Long Sleeve Pajama Set"
+        "Women's Bamboo Stretch-Knit Long Sleeve Pajama Set",
+        "SKIMS Sleep Long Sleeve Button Up Set in Onyx"
       ]
     },
     {

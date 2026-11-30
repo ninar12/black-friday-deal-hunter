@@ -50,13 +50,13 @@ function Gift({ g, saved, onSave }) {
         </button>
       ) : null}
       <div className="gift-body">
-        <p className="gift-store">{g.brand && !sameName(g.brand, g.store) ? <>{g.brand} <span>at {g.store}</span></> : g.store}{g.pick ? <span className="gift-pick"> · ★ Nina’s pick</span> : null}</p>
+        <p className="gift-store">{g.brand && !sameName(g.brand, g.store) ? <>{g.brand} <span>at {g.store}</span></> : g.store}{g.pick ? <span className="gift-pick"><i className="pick-dot"> · </i>★ Nina’s pick</span> : null}</p>
         <h3 className="gift-name">{g.name}</h3>
         {g.why ? <p className="gift-why">{g.why}</p> : null}
         <p className="gift-price"><b>{money(g.price)}</b>{g.original_price ? <s>{money(g.original_price)}</s> : null}</p>
         <div className="card-foot">
-          <span className="go">Shop at {g.store} <span aria-hidden="true">→</span></span>
-          <span className="mini" title="We opened the product page and found this price on it.">Price checked {fmtDay(g.checked)}</span>
+          <span className="go">Shop<span className="go-at"> at {g.store}</span> <span aria-hidden="true">→</span></span>
+          {g.hand ? <span className="mini" title="This store blocks our price check, so this is the price Nina saw.">Price as of {fmtDay(g.checked)}</span> : <span className="mini" title="We opened the product page and found this price on it.">Price checked {fmtDay(g.checked)}</span>}
         </div>
       </div>
     </article>
@@ -258,6 +258,7 @@ export default function GiftsApp({ people = [], updated }) {
           <button type="button" className="find" disabled={locked || who.trim().length < 3 || state.status === "loading"} onClick={() => find()}>
             {state.status === "loading" ? <span className="dots">Shopping around</span> : locked ? "One guide per person for now" : "Find gifts"}
           </button>
+          {state.status === "closed" && state.gifts.length ? <button type="button" className="mini reopen" onClick={() => { setState((s) => ({ ...s, status: "done" })); setTimeout(() => results.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 50); }}>Show my gift guide</button> : null}
         </div>
         <div className="pills">
           {locked ? null : examples.map((x) => (<button key={x} type="button" className="pill" onClick={() => find(x)}>{x}</button>))}
@@ -280,8 +281,9 @@ export default function GiftsApp({ people = [], updated }) {
         {state.status === "done" ? (
           <>
             <div className="for-head">
+              <button type="button" className="close-x" aria-label="Close this gift guide" title="Close" onClick={() => setState((s) => ({ ...s, status: "closed" }))}>×</button>
               <h2>Gifts for “{state.asked}”</h2>
-              <p>{state.gifts.length ? `${state.gifts.length} gifts, each with its product page and a checked price.` : state.error || "We couldn’t confirm a price on any product page for that one. Try describing them another way, or pick a different budget."}</p>
+              <p>{state.gifts.length ? `${state.gifts.length} ${state.gifts.length === 1 ? "gift" : "gifts"}, each with its product page and a checked price.` : state.error || "We couldn’t confirm a price on any product page for that one. Try describing them another way, or pick a different budget."}</p>
             </div>
             {state.gifts.length ? <div className="grid gift-grid">{state.gifts.map((g) => <Gift key={g.url} g={g} saved={L.isSaved(g.url)} onSave={heart} />)}</div> : null}
           </>
