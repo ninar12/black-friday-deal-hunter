@@ -98,7 +98,8 @@ Search first. Return ${need + 3} to ${need + 5} gifts.`;
   const done = [];
   for (const g of gifts) {
     const pic = await picture(g, person);
-    if (!pic) { skips.push({ person: person.id, name: g.name, url: g.url, why: "no usable picture" }); continue; }
+    // Busy lifestyle photos don't fit the clean look: only plain-backdrop pictures.
+    if (!pic || pic.image_kind === "photo") { skips.push({ person: person.id, name: g.name, url: g.url, why: "no clean product picture" }); continue; }
     const { images, seed, old, ...rest } = g;
     done.push({ ...rest, ...pic, seed });
   }
