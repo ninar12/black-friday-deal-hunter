@@ -36,7 +36,7 @@ async function confirmAll(cands, person) {
   const res = await pool(cands, 6, (g) => confirmGift(g, { timeoutMs: 12000, today }));
   const ok = [];
   res.forEach((r, i) => {
-    if (r?.gift) ok.push({ ...r.gift, why: r.gift.why || cands[i].why || null, seed: !!cands[i].seed, old: cands[i].old || null });
+    if (r?.gift) ok.push({ ...r.gift, why: r.gift.why || cands[i].why || null, seed: !!cands[i].seed, want: cands[i].want || undefined, old: cands[i].old || null });
     else skips.push({ person: person.id, name: cands[i].name || cands[i].url, url: cleanUrl(cands[i].url) || cands[i].url, why: r?.skip || "error" });
   });
   return ok;
@@ -83,10 +83,20 @@ for (const person of guide.people) {
     try { found = await findGiftIdeas(`Find this exact product on its brand's own US site or another US store (not ${new URL(seed.url).hostname.replace(/^www\./, "")}): "${words}". Search first. Return 1 to 3 product pages for it.`, { maxSearches: 3, maxTokens: 16000, fast: false }); } catch {}
     addUnique(gifts, (await confirmAll(found.filter(checkable).map((g) => ({ ...g, seed: true })), person)).slice(0, 1));
   }
-  const kept = (before?.gifts || []).filter((g) => !gifts.some((x) => x.url === g.url) && !/\bused\b/i.test(g.name) && !UNCHECKABLE.some((d) => g.url.includes(d))).map((g) => ({ ...g, old: g, seed: !!g.pick }));
+  // "must: ..." ideas are Nina's requests: find the best product for each once, then keep re-checking it.
+  for (const want of person.items.filter((x) => /^must:/i.test(x)).map((x) => x.replace(/^must:\s*/i, ""))) {
+    const had = (before?.gifts || []).find((g) => g.want === want);
+    if (had) { addUnique(gifts, await confirmAll([{ ...had, old: had, seed: true, want }], person)); if (gifts.some((g) => g.want === want)) continue; }
+    if (!canAsk) continue;
+    let found = [];
+    try { found = await findGiftIdeas(`Find the best, most loved and well-reviewed ${want} you can buy in the US right now, sold on the brand's own site or a store we can check. Search first. Return your top 3 picks, best first, each with its product page.`, { maxSearches: 4, maxTokens: 16000, fast: false }); } catch {}
+    const ok = await confirmAll(found.filter(checkable).map((g) => ({ ...g, seed: true, want })), person);
+    addUnique(gifts, ok.slice(0, 1));
+  }
+  const kept = (before?.gifts || []).filter((g) => !gifts.some((x) => x.url === g.url) && !/\bused\b/i.test(g.name) && !UNCHECKABLE.some((d) => g.url.includes(d))).filter((g) => !g.want).map((g) => ({ ...g, old: g, seed: !!g.pick }));
   addUnique(gifts, await confirmAll(kept, person));
   // 2. Ask the gift finder for the rest.
-  const ideas = person.items.filter((x) => !/^https?:\/\//.test(x));
+  const ideas = person.items.filter((x) => !/^https?:\/\//.test(x) && !/^must:/i.test(x));
   const blocked = new Set();
   for (let round = 0; round < 3 && gifts.length < TARGET && canAsk; round++) {
     const need = TARGET - gifts.length;

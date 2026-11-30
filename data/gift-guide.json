@@ -1,5 +1,5 @@
 {
-  "_about": "The default gift guide. Each person gets the gifts listed here (a link, or a short description the gift finder turns into a real product page), topped up to 'target' with its own ideas. Edit freely; scripts/gifts.mjs rebuilds data/gifts.json and only keeps gifts whose product page opens and shows the price. 'skip' lists gift names to leave out (e.g. a picture that doesn't cut out well).",
+  "_about": "The default gift guide. Each person gets the gifts listed here (a link, or a short description the gift finder turns into a real product page), topped up to 'target' with its own ideas. Edit freely; scripts/gifts.mjs rebuilds data/gifts.json and only keeps gifts whose product page opens and shows the price. 'skip' lists gift names to leave out (e.g. a picture that doesn't cut out well). Items starting with 'must:' are always found (the best one) and kept.",
   "target": 6,
   "people": [
     {
@@ -53,6 +53,7 @@
       "brief": "a homebody who loves being cozy, reading and staying in",
       "items": [
         "https://frankiesbikinis.com/products/x-barefoot-dreams-sunrise-knit-tank-top-cotton-candy",
+        "must: wearable heated blanket",
         "Barefoot Dreams CozyChic throw blanket",
         "UGG Tasman or Scuffette slippers",
         "Kindle Paperwhite",
