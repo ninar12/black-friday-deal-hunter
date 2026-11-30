@@ -362,6 +362,40 @@
       ]
     },
     {
+      "id": "sleep",
+      "title": "For the one who lives in bed",
+      "blurb": "Better sleep and slow mornings.",
+      "icon": "M3 18v-6h18v6M3 14h18M6 12V9h5v3",
+      "gifts": [
+        {
+          "name": "Serenity by Tempur-Pedic 3 Inch Memory Foam Mattress Topper",
+          "brand": "Tempur-Pedic",
+          "store": "Costco Wholesale",
+          "url": "https://www.costco.com/p/-/serenity-by-tempur-pedic-3-memory-foam-mattress-topper/4000310278",
+          "price": 139.99,
+          "original_price": null,
+          "why": "A lower-cost Tempur-Pedic option that suits most mattresses and sleep styles.",
+          "checked": "2026-11-30",
+          "want": "memory foam mattress topper (well reviewed, e.g. Tempur-Pedic, Tuft & Needle, ViscoSoft, Sleep Number, Lucid, Linenspa, Brooklinen)",
+          "image": "/gifts/sleep-tempur-pedic-serenity-by-tempur-pedic-3-inch-memor.webp",
+          "image_kind": "photo",
+          "pick": true
+        },
+        {
+          "name": "Restore 3 Smart Sunrise Alarm Clock in Cocoa",
+          "brand": "Hatch",
+          "store": "Ulta",
+          "url": "https://www.ulta.com/p/restore-3-smart-sunrise-alarm-clock-pimprod2053905?sku=2647371",
+          "price": 135.99,
+          "original_price": 169.99,
+          "why": "Sunrise wake-up light and sound machine that helps someone ease out of bed.",
+          "checked": "2026-11-30",
+          "image": "/gifts/sleep-hatch-restore-3-smart-sunrise-alarm-clock-in-cocoa.webp",
+          "image_kind": "cut"
+        }
+      ]
+    },
+    {
       "id": "baker",
       "title": "For the friend who bakes",
       "blurb": "Tools that earn their counter space.",
