@@ -8,6 +8,33 @@
       "icon": "M4 18c3-6 13-6 16 0M8 10a4 4 0 008 0 4 4 0 00-8 0",
       "gifts": [
         {
+          "name": "Pura Home Plus",
+          "brand": "Pura",
+          "store": "Pura",
+          "url": "https://pura.com/products/pura-plus",
+          "price": 55.99,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-pura-pura-home-plus.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Eclipse Washable Silk Mini Robe in Fizz",
+          "brand": "Negative Underwear",
+          "store": "Negative",
+          "url": "https://negativeunderwear.com/products/fizz-eclipse-washable-silk-mini-robe",
+          "price": 210,
+          "original_price": 298,
+          "why": "Washable silk kimono robe that drapes well over any sleep set. Final sale.",
+          "checked": "2026-11-30",
+          "want": "a Negative Underwear sleep or lounge piece on sale (e.g. a robe, slip, or pajama set), from negativeunderwear.com",
+          "image": "/gifts/mom-relax-negative-underwear-eclipse-washable-silk-mini-robe.webp",
+          "image_kind": "photo",
+          "pick": true
+        },
+        {
           "name": "Let's Celebrate Bath Gift Set",
           "brand": "ULTA Beauty Collection",
           "store": "Ulta",
@@ -452,6 +479,20 @@
       "icon": "M3 18v-6h18v6M3 14h18M6 12V9h5v3",
       "gifts": [
         {
+          "name": "SKIMS Sleep Long Sleeve Button Up Set in Onyx",
+          "brand": "SKIMS",
+          "store": "Skims",
+          "url": "https://skims.com/products/skims-sleep-long-sleeve-button-up-set-onyx",
+          "price": 68.6,
+          "original_price": 98,
+          "why": "The flagship oversized button-up set, with a chest pocket and a soft, stretchy drawcord waist.",
+          "checked": "2026-11-30",
+          "want": "SKIMS long sleeve pajama or sleep set, from skims.com",
+          "image": "/gifts/sleep-skims-skims-sleep-long-sleeve-button-up-set-in-ony.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
           "name": "Serenity by Tempur-Pedic 3 Inch Memory Foam Mattress Topper",
           "brand": "Tempur-Pedic",
           "store": "Costco Wholesale",
@@ -499,18 +540,6 @@
           "why": "Cooling bamboo pillowcases that suit a hot sleeper who stays in bed.",
           "checked": "2026-11-30",
           "image": "/gifts/sleep-cozy-earth-bamboo-pillowcases.webp",
-          "image_kind": "cut"
-        },
-        {
-          "name": "Women's Bamboo Stretch-Knit Long Sleeve Pajama Set",
-          "brand": "Cozy Earth",
-          "store": "Cozy Earth",
-          "url": "https://cozyearth.com/products/womens-bamboo-stretch-knit-long-sleeve-pajama-set?_psid=ca3c6753a",
-          "price": 154,
-          "original_price": null,
-          "why": "Soft, breathable pajamas for someone who lives in bed and runs warm.",
-          "checked": "2026-11-30",
-          "image": "/gifts/sleep-cozy-earth-women-s-bamboo-stretch-knit-long-sleeve.webp",
           "image_kind": "cut"
         },
         {
