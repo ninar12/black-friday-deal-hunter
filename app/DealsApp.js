@@ -149,9 +149,16 @@ export default function DealsApp({ initialDeals, sites = {}, picks = [], images 
   const photoOf = (d) => (isItem(d) && d.image) || null;
   const money = (n) => "$" + (Number.isInteger(+n) ? +n : (+n).toFixed(2));
   const pickRank = (d) => (isPick(d) ? 1 : 0); // a pick's own-site sale beats a single item at Amazon
-  // Brands this visitor follows, kept in their browser (no sign-up).
+  // Brands this visitor follows, kept in their browser (no sign-up). The heart is per card:
+  // tapping it fills only that card and adds its brand to My brands. The brand stays
+  // followed while at least one of its cards is hearted.
   const [following, setFollowing] = useState([]);
-  useEffect(() => { try { setFollowing(JSON.parse(localStorage.getItem("bfh-follow") || "[]")); } catch {} }, []);
+  const [liked, setLiked] = useState([]);
+  const likeKey = (d) => `${d.retailer}|${d.via || ""}|${d.title}`.toLowerCase();
+  useEffect(() => {
+    try { setFollowing(JSON.parse(localStorage.getItem("bfh-follow") || "[]")); } catch {}
+    try { setLiked(JSON.parse(localStorage.getItem("bfh-liked") || "[]")); } catch {}
+  }, []);
   // Last visit: deals from followed brands first seen after it count as new for you.
   const [lastVisit, setLastVisit] = useState(null);
   useEffect(() => {
@@ -160,12 +167,20 @@ export default function DealsApp({ initialDeals, sites = {}, picks = [], images 
       localStorage.setItem("bfh-visit", new Date().toISOString().slice(0, 10));
     } catch {}
   }, []);
-  const toggleFollow = (brand) => setFollowing((list) => {
-    const k = brand.toLowerCase();
-    const next = list.includes(k) ? list.filter((x) => x !== k) : [...list, k];
-    try { localStorage.setItem("bfh-follow", JSON.stringify(next)); } catch {}
-    return next;
-  });
+  const toggleLike = (d) => {
+    const k = likeKey(d), brand = d.retailer.toLowerCase();
+    const isOn = liked.includes(k);
+    const nextLiked = isOn ? liked.filter((x) => x !== k) : [...liked, k];
+    const brandStillLiked = nextLiked.some((x) => x.split("|")[0] === brand);
+    const nextFollow = isOn
+      ? (brandStillLiked ? following : following.filter((x) => x !== brand))
+      : (following.includes(brand) ? following : [...following, brand]);
+    setLiked(nextLiked); setFollowing(nextFollow);
+    try {
+      localStorage.setItem("bfh-liked", JSON.stringify(nextLiked));
+      localStorage.setItem("bfh-follow", JSON.stringify(nextFollow));
+    } catch {}
+  };
   // A random mix of popular searches, picked after load so every visit differs.
   const [pills, setPills] = useState(() => POPULAR.slice(0, 8));
   const shufflePills = () => setPills([...POPULAR].sort(() => Math.random() - 0.5).slice(0, 8));
@@ -460,7 +475,7 @@ export default function DealsApp({ initialDeals, sites = {}, picks = [], images 
                 <span className="cat">{isPick(d) ? <><CatIcon cat={d.category} />{d.category}<span className="pick">· ★ Nina’s pick</span></> : <><CatIcon cat={d.category} />{d.category}</>}</span>
                 <span className="hero-right">
                   {d.ends === today ? <span className="flag">Ends tonight</span> : d.fresh ? <em className="new">New</em> : null}
-                  <button className={`heart ${following.includes(d.retailer.toLowerCase()) ? "on" : ""}`} onClick={() => toggleFollow(d.retailer)} aria-pressed={following.includes(d.retailer.toLowerCase())} title={following.includes(d.retailer.toLowerCase()) ? `Unfollow ${d.retailer}` : `Follow ${d.retailer}`}>
+                  <button className={`heart ${liked.includes(likeKey(d)) ? "on" : ""}`} onClick={() => toggleLike(d)} aria-pressed={liked.includes(likeKey(d))} title={liked.includes(likeKey(d)) ? `Unlike` : `Like and follow ${d.retailer}`}>
                     <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" /></svg>
                   </button>
                 </span>
