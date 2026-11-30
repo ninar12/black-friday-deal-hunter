@@ -97,7 +97,12 @@ for (const person of guide.people) {
       addUnique(gifts, ok.slice(0, 1));
     }
   }
-  const kept = (before?.gifts || []).filter((g) => !gifts.some((x) => x.url === g.url) && !/\bused\b/i.test(g.name) && !UNCHECKABLE.some((d) => g.url.includes(d))).filter((g) => !g.want).map((g) => ({ ...g, old: g, seed: !!g.pick }));
+  // "hand": Nina's picks whose store blocks our checker. Shown as she gave them (price not re-checked).
+  for (const h of person.hand || []) {
+    const had = (before?.gifts || []).find((g) => g.url === h.url);
+    addUnique(gifts, [{ ...h, images: h.images || [], checked: h.checked || today, seed: true, hand: true, old: had || null }]);
+  }
+  const kept = (before?.gifts || []).filter((g) => !g.hand && !gifts.some((x) => x.url === g.url) && !/\bused\b/i.test(g.name) && !UNCHECKABLE.some((d) => g.url.includes(d))).filter((g) => !g.want).map((g) => ({ ...g, old: g, seed: !!g.pick }));
   addUnique(gifts, await confirmAll(kept, person));
   // 2. Ask the gift finder for the rest.
   const ideas = person.items.filter((x) => !/^https?:\/\//.test(x) && !/^must:/i.test(x));

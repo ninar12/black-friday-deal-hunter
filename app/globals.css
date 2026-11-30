@@ -368,3 +368,7 @@ h3.quiet { height: 0; margin: 0; padding: 0; overflow: visible; font-size: 0; li
 @media (max-width: 640px) { .tb-left, .tb-right { gap: 14px; } .ml-new input { width: 150px; } }
 .tb-list { white-space: nowrap; }
 @media (max-width: 640px) { .tb-right .tb-wide { display: none; } }
+.gift-results .for-head { position: relative; padding-right: 44px; }
+.close-x { position: absolute; top: 0; right: 16px; z-index: 2; width: 32px; height: 32px; font-size: 26px; line-height: 1; color: var(--mute); }
+.close-x:hover { color: var(--ink); }
+.gift-go .reopen { display: block; margin: 12px auto 0; text-decoration: underline; text-underline-offset: 3px; }

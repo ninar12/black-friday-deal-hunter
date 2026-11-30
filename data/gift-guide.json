@@ -57,12 +57,26 @@
       "icon": "M12 3c2 3 4 5 4 8a4 4 0 01-8 0c0-3 2-5 4-8zM8 21h8",
       "brief": "someone who loves candles, home fragrance and perfume",
       "items": [
-        "https://www.freepeople.com/shop/phlur-missing-person-body-oil",
         "must: Pura Home Plus smart home fragrance diffuser, from pura.com",
         "must: Hotel Collection Cabana scent (the diffuser oil or a Cabana candle/diffuser set), from hotelcollection.com",
         "a luxury candle (e.g. Boy Smells, Diptyque, Otherland, Homesick)",
         "a reed diffuser or room spray",
         "a perfume discovery or sampler set"
+      ],
+      "hand": [
+        {
+          "name": "Missing Person Body Oil",
+          "brand": "Phlur",
+          "store": "Free People",
+          "url": "https://www.freepeople.com/shop/phlur-body-oil/",
+          "price": 45,
+          "original_price": null,
+          "why": "Phlur's cult skin-scent in a 4 oz body oil: soft, warm and close to the skin. Pick the Missing Person scent.",
+          "checked": "2026-11-30",
+          "images": [
+            "https://images.urbndata.com/is/image/FreePeople/96975388_002_b"
+          ]
+        }
       ]
     },
     {
