@@ -20,18 +20,6 @@
           "image_kind": "cut"
         },
         {
-          "name": "Nodpod Mineralized Silk Gentle Pressure Sleep Mask (Willow)",
-          "brand": "nodpod",
-          "store": "Autastic®",
-          "url": "https://www.autastic.com/product/nodpod-weighted-silk-sleep-mask/",
-          "price": 51,
-          "original_price": null,
-          "why": "Gentle weighted pressure helps her unwind after a busy day.",
-          "checked": "2026-11-30",
-          "image": "/gifts/mom-relax-nodpod-nodpod-mineralized-silk-gentle-pressure-sle.webp",
-          "image_kind": "cut"
-        },
-        {
           "name": "Let's Celebrate Bath Gift Set",
           "brand": "ULTA Beauty Collection",
           "store": "Ulta",
@@ -66,6 +54,54 @@
           "checked": "2026-11-30",
           "image": "/gifts/mom-relax-uncommongoods-acupressure-neck-relief-cushion.webp",
           "image_kind": "cut"
+        },
+        {
+          "name": "Ultimate Aromatherapy Diffuser with 10 Essential Oils Set",
+          "brand": "Pure Daily Care",
+          "store": "Pure Daily Care",
+          "url": "https://puredailycare.com/products/ultimate-aromatherapy-diffuser-amp-essential-oil-set",
+          "price": 39.95,
+          "original_price": 69.95,
+          "why": "A calming home diffuser with ten oils for winding down each evening.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-pure-daily-care-ultimate-aromatherapy-diffuser-wit.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Nodpod Mineralized Silk Gentle Pressure Sleep Mask (Willow)",
+          "brand": "nodpod",
+          "store": "Autastic",
+          "url": "https://www.autastic.com/product/nodpod-weighted-silk-sleep-mask/",
+          "price": 51,
+          "original_price": null,
+          "why": "Gentle weighted pressure helps her unwind after a busy day.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-nodpod-nodpod-mineralized-silk-gentle-pressure-sle.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Warming Joy Luxury Gift Set",
+          "brand": "Tea Forté",
+          "store": "Tea Forte",
+          "url": "https://teaforte.com/products/tea-gifts-warming-joy-luxury-gift-set-610995",
+          "price": 45,
+          "original_price": null,
+          "why": "A limited-edition tea set with a cup and tray for slow evening rituals.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-tea-fort-warming-joy-luxury-gift-set.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Layla Weighted Blanket",
+          "brand": "Layla",
+          "store": "Layla Sleep",
+          "url": "https://laylasleep.com/product/weighted-blanket/",
+          "price": 122,
+          "original_price": 244,
+          "why": "A weighted blanket that helps her settle and sleep after busy days.",
+          "checked": "2026-11-30",
+          "image": "/gifts/mom-relax-layla-layla-weighted-blanket.webp",
+          "image_kind": "photo"
         }
       ]
     },
@@ -78,7 +114,7 @@
         {
           "name": "Theragun Mini 3rd Gen (Black)",
           "brand": "Therabody",
-          "store": "Therabody US",
+          "store": "Therabody",
           "url": "https://www.therabody.com/products/theragun-mini-gen-3-black",
           "price": 154.99,
           "original_price": 219.99,
@@ -86,6 +122,78 @@
           "checked": "2026-11-30",
           "image": "/gifts/dad-workout-therabody-theragun-mini-3rd-gen-black.webp",
           "image_kind": "cut"
+        },
+        {
+          "name": "Hypervolt 3 massage gun",
+          "brand": "Hyperice",
+          "store": "Hyperice",
+          "url": "https://hyperice.com/products/hypervolt-3",
+          "price": 199,
+          "original_price": 249,
+          "why": "Everyday percussion with a heated head attachment for tight muscles before and after training.",
+          "checked": "2026-11-30",
+          "image": "/gifts/dad-workout-hyperice-hypervolt-3-massage-gun.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Theragun Prime 6th Gen Deep Tissue Massage Gun (Black)",
+          "brand": "Therabody",
+          "store": "Therabody",
+          "url": "https://www.therabody.com/products/theragun-prime-gen-6-massage-gun",
+          "price": 329.99,
+          "original_price": null,
+          "why": "A tougher, drop-resistant gun for heavy training days and post-lift soreness.",
+          "checked": "2026-11-30",
+          "image": "/gifts/dad-workout-therabody-theragun-prime-6th-gen-deep-tissue-massa.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "FIT KING Premium Full Leg Massager with Heat (FT-076A)",
+          "brand": "FIT KING",
+          "store": "Fit King",
+          "url": "https://www.fitkingshop.com/products/ft-076a-full-leg-massager-with-heat",
+          "price": 132.99,
+          "original_price": 249.99,
+          "why": "Air compression and heat for legs after squats, runs, and long training weeks.",
+          "checked": "2026-11-30",
+          "image": "/gifts/dad-workout-fit-king-fit-king-premium-full-leg-massager-with-h.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "FIT KING Professional 5-Chamber Cordless Compression Recovery Boots (FT-130A)",
+          "brand": "FIT KING",
+          "store": "Fit King",
+          "url": "https://www.fitkingshop.com/products/fit-king-professional-5-chamber-cordless-compression-recovery-boots-ft-130a",
+          "price": 559.99,
+          "original_price": 799.99,
+          "why": "Cordless boots with 11 pressure levels for a customizable post-workout recovery routine.",
+          "checked": "2026-11-30",
+          "image": "/gifts/dad-workout-fit-king-fit-king-professional-5-chamber-cordless-.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Relief EPP Foam Roller",
+          "brand": "Retrospec",
+          "store": "Retrospec",
+          "url": "https://retrospec.com/products/relief-epp-foam-roller",
+          "price": 23.99,
+          "original_price": null,
+          "why": "An extra-firm, shape-keeping roller for mobility work and sore muscles, at a low price.",
+          "checked": "2026-11-30",
+          "image": "/gifts/dad-workout-retrospec-relief-epp-foam-roller.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "CINCOM Precision 6-Zone Compression Recovery Boots (CM-098A)",
+          "brand": "CINCOM",
+          "store": "CINCOM",
+          "url": "https://cincomshop.com/products/6-zone-air-recovery-boots-cm-098a",
+          "price": 399.99,
+          "original_price": null,
+          "why": "Selectable compression zones let him target calves, thighs, or feet after training.",
+          "checked": "2026-11-30",
+          "image": "/gifts/dad-workout-cincom-cincom-precision-6-zone-compression-recover.webp",
+          "image_kind": "plain"
         }
       ]
     },
@@ -165,7 +273,7 @@
           "why": "Firming day cream for someone building a firmer, anti-aging routine.",
           "checked": "2026-11-30",
           "image": "/gifts/beauty-lover-first-aid-beauty-ultra-repair-firming-day-cream-1-.webp",
-          "image_kind": "cut"
+          "image_kind": "plain"
         }
       ]
     },
@@ -175,18 +283,6 @@
       "blurb": "Blankets, slippers and long nights in.",
       "icon": "M4 11l8-7 8 7v9H4zM10 20v-5h4v5",
       "gifts": [
-        {
-          "name": "Barefoot Dreams CozyChic Throw, 54\" x 72\"",
-          "brand": "Barefoot Dreams",
-          "store": "Zappos.com",
-          "url": "https://www.zappos.com/p/barefoot-dreams-cozychic-throw/product/9487594",
-          "price": 158,
-          "original_price": null,
-          "why": "Oversized, machine washable throw for long afternoons on the couch with a book.",
-          "checked": "2026-11-30",
-          "image": "/gifts/homebody-barefoot-dreams-barefoot-dreams-cozychic-throw-54-.webp",
-          "image_kind": "cut"
-        },
         {
           "name": "Book Nook Reading Valet, Original",
           "brand": "Uncommon Goods",
@@ -212,6 +308,30 @@
           "image_kind": "cut"
         },
         {
+          "name": "Striped Plush Lounge Calf Sock, Hibiscus Stripe",
+          "brand": "Cozy Earth",
+          "store": "Cozy Earth",
+          "url": "https://cozyearth.com/products/striped-plush-lounge-calf-sock",
+          "price": 15.4,
+          "original_price": 22,
+          "why": "A cheerful pair of warm, ribbed socks for slow reading nights.",
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-cozy-earth-striped-plush-lounge-calf-sock-hibiscus.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Barefoot Dreams CozyChic Throw, 54\" x 72\"",
+          "brand": "Barefoot Dreams",
+          "store": "Zappos",
+          "url": "https://www.zappos.com/p/barefoot-dreams-cozychic-throw/product/9487594",
+          "price": 158,
+          "original_price": null,
+          "why": "Oversized, machine washable throw for long afternoons on the couch with a book.",
+          "checked": "2026-11-30",
+          "image": "/gifts/homebody-barefoot-dreams-barefoot-dreams-cozychic-throw-54-.webp",
+          "image_kind": "plain"
+        },
+        {
           "name": "No Blue Book Light, Rechargeable Amber",
           "brand": "BlockBlueLight",
           "store": "BlockBlueLight",
@@ -221,7 +341,7 @@
           "why": "Clip-on amber light for reading in bed without disturbing sleep.",
           "checked": "2026-11-30",
           "image": "/gifts/homebody-blockbluelight-no-blue-book-light-rechargeable-amb.webp",
-          "image_kind": "cut"
+          "image_kind": "plain"
         },
         {
           "name": "Women's Plush Lounge Calf Sock 3-Pack, Dusty Rose, Rouge, Burgundy",
@@ -233,19 +353,7 @@
           "why": "Soft bamboo-blend socks for lounging around the house all evening.",
           "checked": "2026-11-30",
           "image": "/gifts/homebody-cozy-earth-women-s-plush-lounge-calf-sock-3-pack-d.webp",
-          "image_kind": "cut"
-        },
-        {
-          "name": "Striped Plush Lounge Calf Sock, Hibiscus Stripe",
-          "brand": "Cozy Earth",
-          "store": "Cozy Earth",
-          "url": "https://cozyearth.com/products/striped-plush-lounge-calf-sock",
-          "price": 15.4,
-          "original_price": 22,
-          "why": "A cheerful pair of warm, ribbed socks for slow reading nights.",
-          "checked": "2026-11-30",
-          "image": "/gifts/homebody-cozy-earth-striped-plush-lounge-calf-sock-hibiscus.webp",
-          "image_kind": "cut"
+          "image_kind": "plain"
         }
       ]
     },
@@ -265,7 +373,7 @@
           "why": "A proven loaf setup: double Dutch oven, scrub brush and heat-safe potholders.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-lodge-bread-baking-set.webp",
-          "image_kind": "cut"
+          "image_kind": "plain"
         },
         {
           "name": "10.35 Inch Enameled Cast Iron Bread Oven, Oyster",
@@ -277,7 +385,7 @@
           "why": "A round enameled oven that holds steam for a crisp, bakery-style crust.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-lodge-10-35-inch-enameled-cast-iron-bread-oven-oys.webp",
-          "image_kind": "cut"
+          "image_kind": "plain"
         },
         {
           "name": "Heritage 3-Piece Rectangular Baking Dish Set",
@@ -289,7 +397,7 @@
           "why": "Stoneware set for pies, cakes and roasts, with a nonstick glaze.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-le-creuset-heritage-3-piece-rectangular-baking-dis.webp",
-          "image_kind": "cut"
+          "image_kind": "plain"
         },
         {
           "name": "Perfectly Tender Flatbread Mix Kit",
@@ -301,12 +409,12 @@
           "why": "Yeast, flour and za'atar blend in one kit for quick flatbread.",
           "checked": "2026-11-30",
           "image": "/gifts/baker-king-arthur-baking-company-perfectly-tender-flatbr.webp",
-          "image_kind": "cut"
+          "image_kind": "plain"
         },
         {
           "name": "Classic Pie Dish, Flame",
           "brand": "Le Creuset",
-          "store": "Lecreuset",
+          "store": "Le Creuset",
           "url": "https://www.lecreuset.com/classic-pie-dish-flame-9-in/71109022090005.html",
           "price": 60,
           "original_price": null,
@@ -348,18 +456,6 @@
       "icon": "M12 3a7 7 0 00-7 7v11l2-2 2 2 3-2 3 2 2-2 2 2V10a7 7 0 00-7-7zM9 10h.01M15 10h.01",
       "gifts": [
         {
-          "name": "It (Special Edition): A Novel (used, like new hardcover)",
-          "brand": "Scribner",
-          "store": "Abebooks",
-          "url": "https://www.abebooks.com/Special-Edition-Novel-King-Stephen-Scribner/32491244161/bd",
-          "price": 55,
-          "original_price": null,
-          "why": "Stephen King's 40th anniversary hardcover of It, with new cover art and stained edges.",
-          "checked": "2026-11-30",
-          "image": "/gifts/horror-fan-scribner-it-special-edition-a-novel-used-like-new-.webp",
-          "image_kind": "cut"
-        },
-        {
           "name": "Death for Dinner Horror Movie Cookbook",
           "brand": "Rock Point",
           "store": "Uncommon Goods",
@@ -382,6 +478,42 @@
           "checked": "2026-11-30",
           "image": "/gifts/horror-fan-uncommon-goods-cocktails-from-the-crypt-horror-fil.webp",
           "image_kind": "cut"
+        },
+        {
+          "name": "100 Horror Movies Scratch Off Chart",
+          "brand": "Ben Gibson and Patrick Mulligan",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/100-horror-movies-scratch-off-chart",
+          "price": 25,
+          "original_price": null,
+          "why": "Lets them scratch off 100 horror films they've watched.",
+          "checked": "2026-11-30",
+          "image": "/gifts/horror-fan-ben-gibson-and-patrick-mulligan-100-horror-movies-.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Hidden Horror Jump Scare Jigsaw Puzzle",
+          "brand": "Spark Plug Publishing",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/hidden-horror-jump-scare-jigsaw-puzzle",
+          "price": 22,
+          "original_price": null,
+          "why": "A 500-piece puzzle with a hidden scare for a fan who likes art and suspense.",
+          "checked": "2026-11-30",
+          "image": "/gifts/horror-fan-spark-plug-publishing-hidden-horror-jump-scare-jig.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Murdle Mystery Jigsaw Puzzle",
+          "brand": "Murdle",
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/murdle-mystery-jigsaw-puzzle",
+          "price": 20,
+          "original_price": null,
+          "why": "A whodunit puzzle with a maze and logic grids for a horror mystery fan.",
+          "checked": "2026-11-30",
+          "image": "/gifts/horror-fan-murdle-murdle-mystery-jigsaw-puzzle.webp",
+          "image_kind": "cut"
         }
       ]
     },
@@ -391,18 +523,6 @@
       "blurb": "Small tech that makes the trip better.",
       "icon": "M4 5h16v11H4zM2 19h20",
       "gifts": [
-        {
-          "name": "AirPods Pro 3",
-          "brand": "Apple",
-          "store": "Apple",
-          "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
-          "price": 249,
-          "original_price": null,
-          "why": "Strong noise cancelling and an in-ear fit for long, noisy commutes.",
-          "checked": "2026-11-30",
-          "image": "/gifts/commuter-apple-airpods-pro-3.webp",
-          "image_kind": "cut"
-        },
         {
           "name": "Anker MagGo 2 Pro Magnetic Power Bank (10K, Qi2 25W, Active Cooling)",
           "brand": "Anker",
@@ -416,6 +536,54 @@
           "image_kind": "cut"
         },
         {
+          "name": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand)",
+          "brand": "Anker",
+          "store": "Anker",
+          "url": "https://www.anker.com/products/a25x7-anker-prime-qi2-wireless-charging-station-25w-3-in-1-stand",
+          "price": 132.99,
+          "original_price": 229.99,
+          "why": "Charges phone, earbuds and watch from one cooled stand on the desk at home.",
+          "checked": "2026-11-30",
+          "image": "/gifts/commuter-anker-anker-prime-wireless-charging-station-3-in-1.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Anker MagGo Wireless Charging Station (3-in-1, Dock Stand)",
+          "brand": "Anker",
+          "store": "Anker",
+          "url": "https://www.anker.com/products/a25m4",
+          "price": 89.99,
+          "original_price": null,
+          "why": "Simple magnetic dock for iPhone, Apple Watch and earbuds on a nightstand.",
+          "checked": "2026-11-30",
+          "image": "/gifts/commuter-anker-anker-maggo-wireless-charging-station-3-in-1.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Bose QuietComfort Headphones",
+          "brand": "Bose",
+          "store": "Bose",
+          "url": "https://www.bose.com/p/noise-cancelling-headphones/quietcomfort-acoustic-noise-cancelling-headphones/QC-HEADPHONEARN-IBLU-WW.html",
+          "price": 169,
+          "original_price": 359,
+          "why": "Comfortable wireless noise cancelling that suits daily train and bus commutes.",
+          "checked": "2026-11-30",
+          "image": "/gifts/commuter-bose-bose-quietcomfort-headphones.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "AirPods Pro 3",
+          "brand": "Apple",
+          "store": "Apple",
+          "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
+          "price": 249,
+          "original_price": null,
+          "why": "Strong noise cancelling and an in-ear fit for long, noisy commutes.",
+          "checked": "2026-11-30",
+          "image": "/gifts/commuter-apple-airpods-pro-3.webp",
+          "image_kind": "plain"
+        },
+        {
           "name": "Peak Design Tech Pouch Small (Coyote X-Pac)",
           "brand": "Peak Design",
           "store": "The Camera Company",
@@ -425,7 +593,7 @@
           "why": "Keeps chargers, cables and earbud cases tidy in a work bag.",
           "checked": "2026-11-30",
           "image": "/gifts/commuter-peak-design-peak-design-tech-pouch-small-coyote-x-.webp",
-          "image_kind": "cut"
+          "image_kind": "plain"
         }
       ]
     }
