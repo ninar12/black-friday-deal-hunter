@@ -287,6 +287,20 @@
           "pick": true
         },
         {
+          "name": "Cabana Diffuser Oil",
+          "brand": "Hotel Collection",
+          "store": "Hotel Collection",
+          "url": "https://www.hotelcollection.com/collections/fragrance-oil/products/cabana",
+          "price": 54.95,
+          "original_price": null,
+          "why": "Most-reviewed Cabana pick at 4.9 stars; refills your own diffuser.",
+          "checked": "2026-11-30",
+          "want": "Hotel Collection Cabana scent (the diffuser oil or a Cabana candle/diffuser set), from hotelcollection.com",
+          "image": "/gifts/good-smells-hotel-collection-cabana-diffuser-oil.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
           "name": "Paris Collection Reed Diffuser Duo",
           "brand": "Hotel Collection",
           "store": "Hotel Collection",
@@ -832,6 +846,74 @@
           "why": "Keeps chargers, cables and earbud cases tidy in a work bag.",
           "checked": "2026-11-30",
           "image": "/gifts/commuter-peak-design-peak-design-tech-pouch-small-coyote-x-.webp",
+          "image_kind": "plain"
+        }
+      ]
+    },
+    {
+      "id": "prepared",
+      "title": "For the one who's never prepared",
+      "blurb": "The kit they'll be glad they had.",
+      "icon": "M4 8h16v12H4zM9 8V5h6v3M12 11v6M9 14h6",
+      "gifts": [
+        {
+          "name": "MyFAK Standard First Aid Kit by MyMedic (Black)",
+          "brand": "MyMedic",
+          "store": "H3R Performance",
+          "url": "https://www.h3rperformance.com/products/myfak-standard-first-aid-kit-black",
+          "price": 170,
+          "original_price": null,
+          "why": "A full, ready-to-use kit for a household that never plans ahead.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-mymedic-myfak-standard-first-aid-kit-by-mymedic-bl.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Ultralight/Watertight Medical Kit - .5",
+          "brand": "Adventure Medical Kits",
+          "store": "Adventure Medical Kits",
+          "url": "https://adventuremedicalkits.com/products/ultralight-watertight-medical-kit-5?_psid=892d4c470",
+          "price": 31.99,
+          "original_price": null,
+          "why": "Small, waterproof kit that fits a glovebox, bag, or backpack.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-adventure-medical-kits-ultralight-watertight-medic.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "American Red Cross | Blackout Buddy H20 | Water Activated Flashlight",
+          "brand": "Eton",
+          "store": "Etón E",
+          "url": "https://etoncorp.com/products/american-red-cross-blackout-buddy-h20-water-activated-flashlight?_psid=663dc55ef",
+          "price": 14.99,
+          "original_price": null,
+          "why": "Plugs in or charges up, and lights the way automatically during a blackout.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-eton-american-red-cross-blackout-buddy-h20-water-a.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "MOLLE Bag Trauma Kit 0.5 (Black Bag)",
+          "brand": "Adventure Medical Kits",
+          "store": "Adventure Medical Kits",
+          "url": "https://adventuremedicalkits.com/products/molle-bag-trauma-kit-0-5-black-bag",
+          "price": 57.49,
+          "original_price": null,
+          "why": "Belt-clip trauma kit for bleeding control on the road or trail.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-adventure-medical-kits-molle-bag-trauma-kit-0-5-bl.webp",
+          "image_kind": "plain"
+        },
+        {
+          "name": "Sportsman Series Medical Kit - 100",
+          "brand": "Adventure Medical Kits",
+          "store": "Adventure Medical Kits",
+          "url": "https://adventuremedicalkits.com/products/sportsman-series-medical-kit-100?_psid=768ea9d50",
+          "price": 45.99,
+          "original_price": null,
+          "why": "A sturdy, larger kit to keep at home or in the car.",
+          "checked": "2026-11-30",
+          "image": "/gifts/prepared-adventure-medical-kits-sportsman-series-medical-ki.webp",
           "image_kind": "plain"
         }
       ]
