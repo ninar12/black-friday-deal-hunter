@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "people": [
     {
       "id": "mom-relax",
@@ -715,7 +715,7 @@
           "price": 48,
           "original_price": 117,
           "why": null,
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/baker-recipes-by-mail-subscription.webp",
           "image_kind": "cut",
           "pick": true
@@ -728,21 +728,8 @@
           "price": 21.95,
           "original_price": null,
           "why": null,
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/baker-sur-la-table-sur-la-table-pastry-blender-and-cutte.webp",
-          "image_kind": "plain",
-          "pick": true
-        },
-        {
-          "name": "Kale & Herb Razor",
-          "brand": null,
-          "store": "Uncommon Goods",
-          "url": "https://www.uncommongoods.com/product/kale-herb-razor",
-          "price": 16,
-          "original_price": null,
-          "why": null,
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-kale-herb-razor.webp",
           "image_kind": "plain",
           "pick": true
         },
@@ -754,7 +741,7 @@
           "price": 12.86,
           "original_price": 12.95,
           "why": "Sturdy 6 by 4 inch blade, well reviewed, and a good everyday dough tool.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "want": "a stainless steel bench scraper (e.g. OXO Good Grips or Sur La Table)",
           "image": "/gifts/baker-sur-la-table-sur-la-table-stainless-steel-bench-sc.webp",
           "image_kind": "plain",
@@ -768,23 +755,25 @@
           "price": 19.99,
           "original_price": null,
           "why": "The classic French dowel from a Vermont maker, favored by bakers for generations.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "want": "a wooden French rolling pin (e.g. J.K. Adams or Sur La Table)",
           "image": "/gifts/baker-j-k-adams-frp-1-maple-french-rolling-pin-20-5-in.webp",
           "image_kind": "plain",
           "pick": true
         },
         {
-          "name": "Uncommon Cookie Collection",
-          "brand": "Uncommon Goods",
-          "store": "Uncommon Goods",
-          "url": "https://www.uncommongoods.com/product/uncommon-cookie-collection",
-          "price": 38,
+          "name": "OXO Good Grips Everyday Glass Food Scale (11lbs / 5kg)",
+          "brand": "OXO",
+          "store": "everythingkitchens",
+          "url": "https://www.everythingkitchens.com/oxo-good-grips-everyday-glass-food-scale-11lb-5kg.html",
+          "price": 28.95,
           "original_price": null,
-          "why": "Six gourmet cookies to taste-test flavors from another baker's kitchen.",
-          "checked": "2026-11-30",
-          "image": "/gifts/baker-uncommon-goods-uncommon-cookie-collection.webp",
-          "image_kind": "cut"
+          "why": "Stain-resistant glass top and 11 lb capacity from a trusted kitchen brand.",
+          "checked": "2026-12-01",
+          "want": "a digital kitchen scale for baking (e.g. OXO Good Grips or Escali, from the brand site)",
+          "image": "/gifts/baker-oxo-oxo-good-grips-everyday-glass-food-scale-11lbs.webp",
+          "image_kind": "plain",
+          "pick": true
         },
         {
           "name": "Cookie Shot Gift Set",
@@ -794,7 +783,7 @@
           "price": 60,
           "original_price": null,
           "why": "Edible cookie cups in four flavors, a playful treat for a dessert lover.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/baker-uncommon-goods-cookie-shot-gift-set.webp",
           "image_kind": "cut"
         },
@@ -806,7 +795,7 @@
           "price": 79.95,
           "original_price": 99.95,
           "why": "A proven loaf setup: double Dutch oven, scrub brush and heat-safe potholders.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/baker-lodge-bread-baking-set.webp",
           "image_kind": "plain"
         }
@@ -829,6 +818,19 @@
           "checked": "2026-11-30",
           "image": "/gifts/host-tunisian-tiled-snack-tray.webp",
           "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Kale & Herb Razor",
+          "brand": null,
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/kale-herb-razor",
+          "price": 16,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-12-01",
+          "image": "/gifts/baker-kale-herb-razor.webp",
+          "image_kind": "plain",
           "pick": true
         },
         {

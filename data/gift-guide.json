@@ -163,11 +163,14 @@
         "must: a stainless steel bench scraper (e.g. OXO Good Grips or Sur La Table)",
         "must: a wooden French rolling pin (e.g. J.K. Adams or Sur La Table)",
         "https://www.uncommongoods.com/product/recipes-by-mail-subscription",
-        "https://www.uncommongoods.com/product/kale-herb-razor",
         "a Le Creuset stoneware pie dish",
-        "a digital kitchen scale (e.g. OXO or Escali)",
+        "must: a digital kitchen scale for baking (e.g. OXO Good Grips or Escali, from the brand site)",
         "a heavy rimmed baking sheet (e.g. Nordic Ware or Great Jones Holy Sheet)",
         "a KitchenAid stand mixer or mini mixer"
+      ],
+      "skip": [
+        "Uncommon Cookie Collection",
+        "Kale & Herb Razor"
       ]
     },
     {
@@ -178,6 +181,7 @@
       "brief": "someone who loves hosting dinner parties and having friends over",
       "items": [
         "https://www.uncommongoods.com/product/tunisian-tiled-snack-tray",
+        "https://www.uncommongoods.com/product/kale-herb-razor",
         "a beautiful cheese board or serving board set",
         "a cocktail or mocktail kit",
         "a set of nice wine or cocktail glasses",
