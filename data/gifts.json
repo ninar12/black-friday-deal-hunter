@@ -600,6 +600,20 @@
       "icon": "M4 11l8-7 8 7v9H4zM10 20v-5h4v5",
       "gifts": [
         {
+          "name": "No. 005 Chaff blanket (Medium)",
+          "brand": "Cocoon",
+          "store": "Cocoon",
+          "url": "https://www.cocoonblanket.com/products/chaff",
+          "price": 191.25,
+          "original_price": 255,
+          "why": "A heavy, textured throw made for curling up. Medium shown; Small and Large on the same page.",
+          "checked": "2026-12-01",
+          "hand": true,
+          "image": "/gifts/homebody-cocoon-no-005-chaff-blanket-medium.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
+        {
           "name": "x Barefoot Dreams Sunrise Knit Tank Top - Cotton Candy",
           "brand": "Frankies Bikinis",
           "store": "Frankies Bikinis",
