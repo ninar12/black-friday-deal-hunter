@@ -734,19 +734,6 @@
           "pick": true
         },
         {
-          "name": "Kale & Herb Razor",
-          "brand": null,
-          "store": "Uncommon Goods",
-          "url": "https://www.uncommongoods.com/product/kale-herb-razor",
-          "price": 16,
-          "original_price": null,
-          "why": null,
-          "checked": "2026-12-01",
-          "image": "/gifts/baker-kale-herb-razor.webp",
-          "image_kind": "plain",
-          "pick": true
-        },
-        {
           "name": "Sur La Table Stainless Steel Bench Scraper",
           "brand": "Sur La Table",
           "store": "Sur La Table",
@@ -831,6 +818,19 @@
           "checked": "2026-11-30",
           "image": "/gifts/host-tunisian-tiled-snack-tray.webp",
           "image_kind": "cut",
+          "pick": true
+        },
+        {
+          "name": "Kale & Herb Razor",
+          "brand": null,
+          "store": "Uncommon Goods",
+          "url": "https://www.uncommongoods.com/product/kale-herb-razor",
+          "price": 16,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-12-01",
+          "image": "/gifts/baker-kale-herb-razor.webp",
+          "image_kind": "plain",
           "pick": true
         },
         {
