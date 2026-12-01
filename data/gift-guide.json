@@ -165,9 +165,12 @@
         "https://www.uncommongoods.com/product/recipes-by-mail-subscription",
         "https://www.uncommongoods.com/product/kale-herb-razor",
         "a Le Creuset stoneware pie dish",
-        "a digital kitchen scale (e.g. OXO or Escali)",
+        "must: a digital kitchen scale for baking (e.g. OXO Good Grips or Escali, from the brand site)",
         "a heavy rimmed baking sheet (e.g. Nordic Ware or Great Jones Holy Sheet)",
         "a KitchenAid stand mixer or mini mixer"
+      ],
+      "skip": [
+        "Uncommon Cookie Collection"
       ]
     },
     {
