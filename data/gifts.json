@@ -600,20 +600,6 @@
       "icon": "M4 11l8-7 8 7v9H4zM10 20v-5h4v5",
       "gifts": [
         {
-          "name": "No. 005 Chaff blanket (Medium)",
-          "brand": "Cocoon",
-          "store": "Cocoon",
-          "url": "https://www.cocoonblanket.com/products/chaff",
-          "price": 191.25,
-          "original_price": 255,
-          "why": "A heavy, textured throw made for curling up. Medium shown; Small and Large on the same page.",
-          "checked": "2026-12-01",
-          "hand": true,
-          "image": "/gifts/homebody-cocoon-no-005-chaff-blanket-medium.webp",
-          "image_kind": "cut",
-          "pick": true
-        },
-        {
           "name": "x Barefoot Dreams Sunrise Knit Tank Top - Cotton Candy",
           "brand": "Frankies Bikinis",
           "store": "Frankies Bikinis",
@@ -708,6 +694,20 @@
       "blurb": "Better sleep and slow mornings.",
       "icon": "M3 18v-6h18v6M3 14h18M6 12V9h5v3",
       "gifts": [
+        {
+          "name": "No. 005 Chaff blanket (Medium)",
+          "brand": "Cocoon",
+          "store": "Cocoon",
+          "url": "https://www.cocoonblanket.com/products/chaff",
+          "price": 191.25,
+          "original_price": 255,
+          "why": "A heavy, textured throw made for curling up. Medium shown; Small and Large on the same page.",
+          "checked": "2026-12-01",
+          "hand": true,
+          "image": "/gifts/homebody-cocoon-no-005-chaff-blanket-medium.webp",
+          "image_kind": "cut",
+          "pick": true
+        },
         {
           "name": "SKIMS Sleep Lace Cami and Pant Sleep Set, Blue Quartz Snowflake",
           "brand": "SKIMS",
