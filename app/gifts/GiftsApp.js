@@ -26,7 +26,7 @@ const EXAMPLES = [
   "a brother who plays golf",
 ];
 
-const money = (n) => (n == null ? "" : `$${Number(n).toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`);
+const money = (n, cur) => (n == null ? "" : `${cur === "AUD" ? "A$" : "$"}${Number(n).toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`);
 const fmtDay = (s) => (s ? new Date(`${s}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "");
 
 function Icon({ d }) {
@@ -53,7 +53,7 @@ function Gift({ g, saved, onSave }) {
         <p className="gift-store">{g.brand && !sameName(g.brand, g.store) ? <>{g.brand} <span>at {g.store}</span></> : g.store}{g.pick ? <span className="gift-pick"><i className="pick-dot"> · </i>★ Nina’s pick</span> : null}</p>
         <h3 className="gift-name">{g.name}</h3>
         {g.why ? <p className="gift-why">{g.why}</p> : null}
-        <p className="gift-price"><b>{money(g.price)}</b>{g.original_price ? <s>{money(g.original_price)}</s> : null}</p>
+        <p className="gift-price"><b>{money(g.price, g.currency)}</b>{g.original_price ? <s>{money(g.original_price, g.currency)}</s> : null}</p>
         <div className="card-foot">
           <span className="go">Shop<span className="go-at"> at {g.store}</span> <span aria-hidden="true">→</span></span>
           {g.hand ? <span className="mini" title="This store blocks our price check, so this is the price Nina saw.">Price as of {fmtDay(g.checked)}</span> : <span className="mini" title="We opened the product page and found this price on it.">Price checked {fmtDay(g.checked)}</span>}

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 const KEY = "bfh-gift-lists";
-const FIELDS = ["name", "store", "url", "price", "original_price", "image", "brand", "checked", "hand"];
+const FIELDS = ["name", "store", "url", "price", "original_price", "image", "brand", "checked", "hand", "currency"];
 const slim = (g) => Object.fromEntries(FIELDS.map((f) => [f, g[f] ?? null]));
 const newId = () => Math.random().toString(36).slice(2, 9);
 

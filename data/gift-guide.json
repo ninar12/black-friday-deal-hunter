@@ -47,8 +47,11 @@
         "must: an Allure Best of Beauty 2026 winning fragrance or body mist, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
         "must: an Allure Best of Beauty 2026 winning hair care or hair tool, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
         "must: an Allure Best of Beauty 2026 winning blush, bronzer or highlighter, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
-        "must: an Allure Best of Beauty 2026 winning mascara or eye makeup, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: Kiss Me Heroine Make Long Up Mascara Super Waterproof (by Isehan / KissMe)",
         "must: an Allure Best of Beauty 2026 winning body care (body wash, lotion or oil), sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)"
+      ],
+      "skip": [
+        "Tube Job Lash Augmenting Tubing Mascara"
       ]
     },
     {
@@ -62,8 +65,23 @@
         "must: Incipio portable lap desk with cushion base, oak (or the same lap desk from a store we can check)",
         "must: a Quince gift card, from quince.com",
         "https://rstyle.me/+Z68Qr5oa39pM5nB-HWlImg",
-        "https://go.shopmy.us/p-101994651",
-        "https://shop.minimaldesksetups.com/products/flow-timer"
+        "https://go.shopmy.us/p-101994651"
+      ],
+      "hand": [
+        {
+          "name": "Flow Timer, physical pomodoro timer",
+          "brand": "Minimal Desk Setups",
+          "store": "Minimal Desk Setups",
+          "url": "https://shop.minimaldesksetups.com/products/flow-timer",
+          "price": 98.1,
+          "original_price": 109,
+          "currency": "AUD",
+          "why": "A flip-to-start desk timer for focus sprints, no phone needed. Ships from Australia; price is in Australian dollars.",
+          "checked": "2026-12-01",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0583/1471/9425/files/Grey1.png?v=1794276559"
+          ]
+        }
       ]
     },
     {
