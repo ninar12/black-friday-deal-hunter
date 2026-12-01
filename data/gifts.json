@@ -496,7 +496,7 @@
           "price": 55.99,
           "original_price": 79.99,
           "why": "Rated highly by thousands of owners, built for large open-concept rooms and vaulted ceilings.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "want": "Pura Home Plus smart home fragrance diffuser, from pura.com",
           "image": "/gifts/good-smells-pura-pura-home-plus-smart-home-fragrance-diffuser.webp",
           "image_kind": "cut",
@@ -510,7 +510,7 @@
           "price": 54.95,
           "original_price": null,
           "why": "Most-reviewed Cabana pick at 4.9 stars; refills your own diffuser.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "want": "Hotel Collection Cabana scent (the diffuser oil or a Cabana candle/diffuser set), from hotelcollection.com",
           "image": "/gifts/good-smells-hotel-collection-cabana-diffuser-oil.webp",
           "image_kind": "cut",
@@ -531,6 +531,19 @@
           "pick": true
         },
         {
+          "name": "Liquid Laundry Detergent *choose your scent*",
+          "brand": "Chubby Star",
+          "store": "Chubby Star",
+          "url": "https://shopchubbystar.com/products/liquid-laundry-detergent-choose-your-scent",
+          "price": 28,
+          "original_price": null,
+          "why": null,
+          "checked": "2026-12-01",
+          "image": "/gifts/good-smells-chubby-star-liquid-laundry-detergent-choose-your-s.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
           "name": "Paris Collection Reed Diffuser Duo",
           "brand": "Hotel Collection",
           "store": "Hotel Collection",
@@ -538,7 +551,7 @@
           "price": 79.95,
           "original_price": null,
           "why": "A budget-friendly reed diffuser that fills a room with a lasting scent.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/good-smells-hotel-collection-paris-collection-reed-diffuser-du.webp",
           "image_kind": "cut"
         },
@@ -550,7 +563,7 @@
           "price": 120,
           "original_price": null,
           "why": "Five iconic Diptyque scents in one limited holiday set for discovering favorites.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/good-smells-diptyque-holiday-edition-set-of-5-miniature-candle.webp",
           "image_kind": "plain"
         },
@@ -562,7 +575,7 @@
           "price": 72,
           "original_price": null,
           "why": "A giftable trio of mini candles that feels special without a large spend.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/good-smells-diptyque-holiday-mini-candle-surprise-set.webp",
           "image_kind": "plain"
         },
@@ -574,7 +587,7 @@
           "price": 55,
           "original_price": null,
           "why": "Ten plant-based samples for a perfume lover who likes to experiment.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/good-smells-heretic-parfum-discovery-set.webp",
           "image_kind": "plain"
         }
