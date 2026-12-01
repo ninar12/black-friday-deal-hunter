@@ -170,6 +170,21 @@
       "skip": [
         "Women's Bamboo Stretch-Knit Long Sleeve Pajama Set",
         "SKIMS Sleep Long Sleeve Button Up Set in Onyx"
+      ],
+      "hand": [
+        {
+          "name": "No. 005 Chaff blanket (Medium)",
+          "brand": "Cocoon",
+          "store": "Cocoon",
+          "url": "https://www.cocoonblanket.com/products/chaff",
+          "price": 191.25,
+          "original_price": 255,
+          "why": "A heavy, textured throw made for curling up. Medium shown; Small and Large on the same page.",
+          "checked": "2026-12-01",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0747/0032/4916/files/Chaff_finallll_flatlay.jpg?v=1783000562"
+          ]
+        }
       ]
     },
     {
