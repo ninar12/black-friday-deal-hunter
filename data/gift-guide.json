@@ -47,8 +47,11 @@
         "must: an Allure Best of Beauty 2026 winning fragrance or body mist, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
         "must: an Allure Best of Beauty 2026 winning hair care or hair tool, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
         "must: an Allure Best of Beauty 2026 winning blush, bronzer or highlighter, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
-        "must: an Allure Best of Beauty 2026 winning mascara or eye makeup, sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)",
+        "must: Kiss Me Heroine Make Long Up Mascara Super Waterproof (by Isehan / KissMe)",
         "must: an Allure Best of Beauty 2026 winning body care (body wash, lotion or oil), sold on the brand's own site (confirm it is on allure.com's Best of Beauty 2026 list)"
+      ],
+      "skip": [
+        "Tube Job Lash Augmenting Tubing Mascara"
       ]
     },
     {
