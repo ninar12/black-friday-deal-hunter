@@ -335,7 +335,7 @@
           "price": 75,
           "original_price": null,
           "why": null,
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/working-woman-poppy-peonies-us-avenue-tote-bundle-espresso-suede.webp",
           "image_kind": "cut",
           "pick": true
@@ -348,10 +348,24 @@
           "price": 29.99,
           "original_price": null,
           "why": "Oak finish, cushion base, built-in mouse pad and tablet slots.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "want": "Incipio portable lap desk with cushion base, oak (or the same lap desk from a store we can check)",
           "image": "/gifts/working-woman-incipio-incipio-portable-lap-desk-oak.webp",
           "image_kind": "plain",
+          "pick": true
+        },
+        {
+          "name": "Heather Grey Mongolian Cashmere Full-Zip Hoodie",
+          "brand": "Quince",
+          "store": "Quince",
+          "url": "https://www.quince.com/shop/cashmere",
+          "price": 119.9,
+          "original_price": null,
+          "why": "A best-selling, 4.9-rated cashmere layer for everyday cold-weather wear.",
+          "checked": "2026-12-01",
+          "want": "a Quince gift card, from quince.com",
+          "image": "/gifts/working-woman-quince-heather-grey-mongolian-cashmere-full-zip-ho.webp",
+          "image_kind": "photo",
           "pick": true
         },
         {
@@ -362,7 +376,7 @@
           "price": 22.4,
           "original_price": 32,
           "why": "A quick blush and highlight set for a polished look on busy mornings.",
-          "checked": "2026-11-30",
+          "checked": "2026-12-01",
           "image": "/gifts/working-woman-charlotte-tilbury-hollywood-superstar-glow-kit-blu.webp",
           "image_kind": "cut"
         }
