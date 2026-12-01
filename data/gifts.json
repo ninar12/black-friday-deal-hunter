@@ -355,6 +355,21 @@
           "pick": true
         },
         {
+          "name": "Flow Timer, physical pomodoro timer",
+          "brand": "Minimal Desk Setups",
+          "store": "Minimal Desk Setups",
+          "url": "https://shop.minimaldesksetups.com/products/flow-timer",
+          "price": 98.1,
+          "original_price": 109,
+          "currency": "AUD",
+          "why": "A flip-to-start desk timer for focus sprints, no phone needed. Ships from Australia; price is in Australian dollars.",
+          "checked": "2026-12-01",
+          "hand": true,
+          "image": "/gifts/working-woman-minimal-desk-setups-flow-timer-physical-pomodoro-t.webp",
+          "image_kind": "plain",
+          "pick": true
+        },
+        {
           "name": "Heather Grey Mongolian Cashmere Full-Zip Hoodie",
           "brand": "Quince",
           "store": "Quince",
@@ -378,6 +393,18 @@
           "why": "A quick blush and highlight set for a polished look on busy mornings.",
           "checked": "2026-12-01",
           "image": "/gifts/working-woman-charlotte-tilbury-hollywood-superstar-glow-kit-blu.webp",
+          "image_kind": "cut"
+        },
+        {
+          "name": "Catchall Tray Mini",
+          "brand": "Oakywood",
+          "store": "Oakywood",
+          "url": "https://oakywood.shop/products/catchall-tray-mini?_psid=06835297a&variant=41918163320893",
+          "price": 26,
+          "original_price": null,
+          "why": "A solid wood tray that keeps keys, rings and cards tidy on the desk.",
+          "checked": "2026-12-01",
+          "image": "/gifts/working-woman-oakywood-catchall-tray-mini.webp",
           "image_kind": "cut"
         }
       ]
