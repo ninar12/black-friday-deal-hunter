@@ -309,25 +309,6 @@
     "price_note": null
   },
   {
-    "retailer": "Lovevery",
-    "via": null,
-    "category": "Toys & Kids",
-    "title": "Lovevery spend more save more sitewide Black Friday sale",
-    "discount_pct": 25,
-    "original_price": null,
-    "sale_price": null,
-    "code": null,
-    "starts": "2026-11-23",
-    "ends": "2026-12-20",
-    "link": "https://shopping.yahoo.com/toys-games/articles/save-25-lovevery-black-friday-132936922.html",
-    "source": "https://shopping.yahoo.com/toys-games/articles/save-25-lovevery-black-friday-132936922.html",
-    "last_checked": "2026-12-16",
-    "notes": null,
-    "found_by": "ai",
-    "first_seen": "2026-12-16",
-    "item": false
-  },
-  {
     "retailer": "YETI",
     "category": "Outdoor",
     "title": "YETI Black Friday sale, coolers and tumblers up to 40% off",
@@ -6881,25 +6862,6 @@
     "first_seen": "2026-12-03"
   },
   {
-    "retailer": "Suunto",
-    "via": null,
-    "category": "Tech",
-    "title": "Suunto up to 46% off sitewide through 12/20",
-    "item": false,
-    "discount_pct": 46,
-    "original_price": null,
-    "sale_price": null,
-    "code": null,
-    "starts": null,
-    "ends": "2026-12-20",
-    "link": "https://hiconsumption.com/tech/best-black-friday-tech-deals-2026/",
-    "source": "https://hiconsumption.com/tech/best-black-friday-tech-deals-2026/",
-    "last_checked": "2026-12-18",
-    "notes": null,
-    "found_by": "ai",
-    "first_seen": "2026-12-18"
-  },
-  {
     "retailer": "Melissa & Doug",
     "via": "Amazon",
     "category": "Toys & Kids",
@@ -12550,25 +12512,6 @@
     "notes": null,
     "found_by": "ai",
     "first_seen": "2026-12-19"
-  },
-  {
-    "retailer": "Rocky Talkie",
-    "via": null,
-    "category": "Tech",
-    "title": "Rocky Talkie sitewide 20% off",
-    "item": false,
-    "discount_pct": 20,
-    "original_price": null,
-    "sale_price": null,
-    "code": null,
-    "starts": null,
-    "ends": "2026-12-20",
-    "link": "https://hiconsumption.com/tech/best-black-friday-tech-deals-2026/",
-    "source": "https://hiconsumption.com/tech/best-black-friday-tech-deals-2026/",
-    "last_checked": "2026-12-15",
-    "notes": null,
-    "found_by": "ai",
-    "first_seen": "2026-12-15"
   },
   {
     "retailer": "Nomad",
